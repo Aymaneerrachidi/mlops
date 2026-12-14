@@ -1,0 +1,6 @@
+outs:
+- md5: a497b353da04fd1264ce2a6da9ac69b4.dir
+  size: 160390250
+  nfiles: 4
+  hash: md5
+  path: nyc_tlc_yellow_2024_q1

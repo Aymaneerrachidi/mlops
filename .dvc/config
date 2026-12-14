@@ -1,0 +1,7 @@
+[core]
+    analytics = false
+    remote = rustfs
+['remote "rustfs"']
+    url = s3://dini-meak-dvc
+    endpointurl = http://127.0.0.1:9000
+    region = us-east-1

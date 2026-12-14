@@ -1,0 +1,10 @@
+name: dini_meak_ml
+group_id: org.dinimeak
+description: Dini Meak NYC split audit
+long_description: Verifies the fixed chronological TLC partitions prepared by DVC. Experimental NYC data only.
+version: 0.1.0
+author: Dini Meak university project
+vendor: Dini Meak
+license_file: LICENSE.TXT
+pixi_toml_path: pixi.toml
+extension_module: ./src/extension

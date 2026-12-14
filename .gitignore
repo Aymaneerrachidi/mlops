@@ -1,0 +1,16 @@
+.env
+**/.env
+**/node_modules/
+**/dist/
+**/.expo/
+**/.expo-check/
+**/__pycache__/
+**/.venv/
+**/.pytest_cache/
+**/*.pyc
+*.db
+ml/.venv/
+ml/mlruns/
+ml/*.db
+ml/artifacts/
+ml/knime/config.local.yml

@@ -1,0 +1,69 @@
+schema: '2.0'
+stages:
+  prepare_nyc:
+    cmd: uv run --project ml python ml/prepare.py
+    deps:
+    - path: data/raw/nyc_tlc_yellow_2024_q1
+      hash: md5
+      md5: a497b353da04fd1264ce2a6da9ac69b4.dir
+      size: 160390250
+      nfiles: 4
+    - path: ml/params.yaml
+      hash: md5
+      md5: e7c7a7d1b1aaed27d2e8b775e5288293
+      size: 482
+    - path: ml/prepare.py
+      hash: md5
+      md5: e51c6cb43aab3fd99dc8d255ddcd7d0b
+      size: 4609
+    outs:
+    - path: data/processed/nyc_tlc_yellow_2024_q1
+      hash: md5
+      md5: e9c5dbe533c07f6482feaf04a8835e36.dir
+      size: 413041
+      nfiles: 4
+  train_nyc:
+    cmd: uv run --project ml python ml/train.py
+    deps:
+    - path: data/processed/nyc_tlc_yellow_2024_q1
+      hash: md5
+      md5: e9c5dbe533c07f6482feaf04a8835e36.dir
+      size: 413041
+      nfiles: 4
+    - path: ml/params.yaml
+      hash: md5
+      md5: e7c7a7d1b1aaed27d2e8b775e5288293
+      size: 482
+    - path: ml/train.py
+      hash: md5
+      md5: 2af1198ef9d232287ee1199551c548fa
+      size: 11828
+    outs:
+    - path: ml/reports
+      hash: md5
+      md5: d931daf7d603343656bab35468641a4b.dir
+      size: 1600195
+      nfiles: 8
+    - path: ml/serving
+      hash: md5
+      md5: 6a617955d8af6bd745a7100ac97c6388.dir
+      size: 3232653
+      nfiles: 3
+  visual_inputs:
+    cmd: uv run --project ml python ml/export_visual.py
+    deps:
+    - path: data/processed/nyc_tlc_yellow_2024_q1
+      hash: md5
+      md5: e9c5dbe533c07f6482feaf04a8835e36.dir
+      size: 413041
+      nfiles: 4
+    - path: ml/export_visual.py
+      hash: md5
+      md5: 2220ad0e3e1173644cba3680e016f462
+      size: 1052
+    outs:
+    - path: data/visual/nyc_tlc_yellow_2024_q1
+      hash: md5
+      md5: 830a7cd5796ac5c1ffa1584978dbb65d.dir
+      size: 1648433
+      nfiles: 6

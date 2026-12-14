@@ -1,0 +1,59 @@
+{
+  "tool": "Orange 3.41.0",
+  "domain": "NYC_TLC",
+  "validated_for_morocco": false,
+  "note": "Orange learners use their own preprocessing; scores are not interchangeable with Python/MLflow runs. Mean baseline differs from Python median baseline.",
+  "split_rows": {
+    "train": 18000,
+    "validation": 6000,
+    "test": 6000
+  },
+  "target": "duree_reelle_minutes",
+  "selection_rule": "lowest validation MAE in minutes",
+  "selected_by_validation": "random_forest",
+  "models": [
+    {
+      "model": "mean_reference",
+      "validation_mae_min": 9.544606111111111,
+      "test_mae_min": 9.811813580246914
+    },
+    {
+      "model": "linear_regression",
+      "validation_mae_min": 8.161779558351295,
+      "test_mae_min": 8.4536671742584
+    },
+    {
+      "model": "random_forest",
+      "validation_mae_min": 7.9973764083536,
+      "test_mae_min": 8.192068528656405
+    },
+    {
+      "model": "gradient_boosting",
+      "validation_mae_min": 8.152041511999009,
+      "test_mae_min": 8.429066261914137
+    }
+  ],
+  "exploration": {
+    "train": {
+      "rows": 18000,
+      "target_min_minutes": 0.05,
+      "target_median_minutes": 11.583333333333334,
+      "target_max_minutes": 1436.6833333333334,
+      "missing_target": 0
+    },
+    "validation": {
+      "rows": 6000,
+      "target_min_minutes": 0.016666666666666666,
+      "target_median_minutes": 12.033333333333333,
+      "target_max_minutes": 1439.1166666666666,
+      "missing_target": 0
+    },
+    "test": {
+      "rows": 6000,
+      "target_min_minutes": 0.06666666666666667,
+      "target_median_minutes": 12.575,
+      "target_max_minutes": 1438.6333333333334,
+      "missing_target": 0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@dini/web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {"@dini/contracts":"*","react":"^19.0.0","react-dom":"^19.0.0"},
+  "devDependencies": {"@types/react":"^19.0.0","@types/react-dom":"^19.0.0","typescript":"~6.0.3","vite":"^8.4.0"}
+}

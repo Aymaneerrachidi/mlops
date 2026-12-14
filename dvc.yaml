@@ -1,0 +1,25 @@
+stages:
+  prepare_nyc:
+    cmd: uv run --project ml python ml/prepare.py
+    deps:
+      - ml/prepare.py
+      - ml/params.yaml
+      - data/raw/nyc_tlc_yellow_2024_q1
+    outs:
+      - data/processed/nyc_tlc_yellow_2024_q1
+  train_nyc:
+    cmd: uv run --project ml python ml/train.py
+    deps:
+      - ml/train.py
+      - ml/params.yaml
+      - data/processed/nyc_tlc_yellow_2024_q1
+    outs:
+      - ml/reports
+      - ml/serving
+  visual_inputs:
+    cmd: uv run --project ml python ml/export_visual.py
+    deps:
+      - ml/export_visual.py
+      - data/processed/nyc_tlc_yellow_2024_q1
+    outs:
+      - data/visual/nyc_tlc_yellow_2024_q1

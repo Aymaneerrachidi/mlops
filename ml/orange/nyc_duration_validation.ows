@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scheme version="2.0" title="Dini Meak — NYC duration, validation" description="Experimental NYC TLC data only. Select train.tab and validation.tab from data/visual/nyc_tlc_yellow_2024_q1 in the two File widgets. Test &amp; Score uses separate validation data; do not change to random cross-validation. This visual comparison does not validate transfer to Morocco.">
+  <nodes>
+    <node id="0" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="Train — select train.tab" position="(80.0, 130.0)" />
+    <node id="1" name="File" qualified_name="Orange.widgets.data.owfile.OWFile" project_name="Orange3" version="" title="Validation — select validation.tab" position="(80.0, 300.0)" />
+    <node id="2" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="Inspect train rows" position="(310.0, 40.0)" />
+    <node id="3" name="Distributions" qualified_name="Orange.widgets.visualize.owdistributions.OWDistributions" project_name="Orange3" version="" title="Explore target and features" position="(310.0, 110.0)" />
+    <node id="4" name="Box Plot" qualified_name="Orange.widgets.visualize.owboxplot.OWBoxPlot" project_name="Orange3" version="" title="Duration by zone / hour" position="(310.0, 180.0)" />
+    <node id="5" name="Constant" qualified_name="Orange.widgets.model.owconstant.OWConstant" project_name="Orange3" version="" title="Simple reference" position="(370.0, 300.0)" />
+    <node id="6" name="Linear Regression" qualified_name="Orange.widgets.model.owlinearregression.OWLinearRegression" project_name="Orange3" version="" title="Linear regression" position="(370.0, 370.0)" />
+    <node id="7" name="Random Forest" qualified_name="Orange.widgets.model.owrandomforest.OWRandomForest" project_name="Orange3" version="" title="Random Forest" position="(370.0, 440.0)" />
+    <node id="8" name="Gradient Boosting" qualified_name="Orange.widgets.model.owgradientboosting.OWGradientBoosting" project_name="Orange3" version="" title="Gradient boosting" position="(370.0, 510.0)" />
+    <node id="9" name="Test and Score" qualified_name="Orange.widgets.evaluate.owtestandscore.OWTestAndScore" project_name="Orange3" version="" title="Chronological validation — MAE" position="(650.0, 320.0)" />
+    <node id="10" name="Data Table" qualified_name="Orange.widgets.data.owtable.OWTable" project_name="Orange3" version="" title="Selected predictions" position="(880.0, 320.0)" />
+  </nodes>
+  <links>
+    <link id="0" source_node_id="0" sink_node_id="2" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+    <link id="1" source_node_id="0" sink_node_id="3" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+    <link id="2" source_node_id="0" sink_node_id="4" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="data" />
+    <link id="3" source_node_id="0" sink_node_id="9" source_channel="Data" sink_channel="Data" enabled="true" source_channel_id="data" sink_channel_id="train_data" />
+    <link id="4" source_node_id="1" sink_node_id="9" source_channel="Data" sink_channel="Test Data" enabled="true" source_channel_id="data" sink_channel_id="test_data" />
+    <link id="5" source_node_id="5" sink_node_id="9" source_channel="Learner" sink_channel="Learner" enabled="true" source_channel_id="learner" sink_channel_id="learner" />
+    <link id="6" source_node_id="6" sink_node_id="9" source_channel="Learner" sink_channel="Learner" enabled="true" source_channel_id="learner" sink_channel_id="learner" />
+    <link id="7" source_node_id="7" sink_node_id="9" source_channel="Learner" sink_channel="Learner" enabled="true" source_channel_id="learner" sink_channel_id="learner" />
+    <link id="8" source_node_id="8" sink_node_id="9" source_channel="Learner" sink_channel="Learner" enabled="true" source_channel_id="learner" sink_channel_id="learner" />
+    <link id="9" source_node_id="9" sink_node_id="10" source_channel="Predictions" sink_channel="Data" enabled="true" source_channel_id="predictions" sink_channel_id="data" />
+  </links>
+  <annotations>
+    <text id="0" type="text/plain" rect="(55.0, 25.0, 310.0, 70.0)" font-family="Helvetica" font-size="13">Select the DVC-exported .tab files in the two File widgets. NYC experimental data only.</text>
+    <text id="1" type="text/plain" rect="(615.0, 220.0, 285.0, 75.0)" font-family="Helvetica" font-size="13">Test &amp; Score is configured for separate test data. Compare MAE in minutes. Python/MLflow remains the authoritative experiment.</text>
+  </annotations>
+  <thumbnail />
+  <node_properties>
+    <properties node_id="9" format="literal">{'resampling': 5, '__version__': 4}</properties>
+  </node_properties>
+</scheme>

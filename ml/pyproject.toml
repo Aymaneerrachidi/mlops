@@ -1,0 +1,18 @@
+[project]
+name = "dini-meak-ml"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "boto3>=1.35,<2",
+  "dvc[s3]>=3,<4",
+  "httpx>=0.28,<1",
+  "joblib>=1.4,<2",
+  "mlflow>=3,<4",
+  "numpy>=2,<3",
+  "pandas>=2.2,<4",
+  "pyarrow>=19,<25",
+  "scikit-learn==1.10.0",
+]
+
+[tool.uv]
+package = false
