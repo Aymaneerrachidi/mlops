@@ -1,5 +1,7 @@
 # Dini Meak — socle technique
 
+Le déploiement Docker Compose, la surveillance, la sauvegarde et le scénario de soutenance sont documentés dans [DEPLOIEMENT.md](DEPLOIEMENT.md). La matrice exigences/preuves et les limites vérifiées figurent dans [PREUVES_DEPLOIEMENT.md](PREUVES_DEPLOIEMENT.md).
+
 Le dépôt comprend le web React/TypeScript, le mobile Expo/TypeScript, une API FastAPI partagée, PostgreSQL/PostGIS et Alembic. L'identité, les véhicules, les **courses immédiates** et les **covoiturages** sont implémentés. La chaîne ML expérimentale sur des données de New York est décrite dans [ml/README.md](ml/README.md). Les courses programmées et les paiements appartiennent à d'autres étapes. Voir [CADRAGE.md](CADRAGE.md) et [AUDIT_DONNEES.md](AUDIT_DONNEES.md).
 
 ## Préparer l'environnement (Windows PowerShell)
@@ -92,7 +94,7 @@ La commande demande l'adresse, le nom et le mot de passe ; le mot de passe n'est
 
 Routes principales : `POST /vehicles`, `GET /vehicles/me`, `GET/PUT /driver/availability`, `POST /quotes`, `POST/GET /rides`, `GET /rides/available`, `GET /rides/{id}`, puis `POST /rides/{id}/accept|arrive|start|complete|cancel`. Les détails sont aussi visibles sur `/docs`.
 
-L'administrateur peut marquer un compte conducteur comme **simulé** avec `PATCH /admin/users/{id}/simulation` depuis la liste des comptes web/mobile. Ce champ est inscrit sur la course à l'acceptation et affiché aux deux participants. Les positions exemples sont marquées `simulated` dans le devis et restent signalées dans la course. Aucun conducteur simulé n'est créé automatiquement.
+L'administrateur peut marquer un compte conducteur comme **simulé** avec `PATCH /admin/users/{id}/simulation` depuis la liste des comptes web/mobile. Ce champ est inscrit sur la course à l'acceptation et affiché aux deux participants. Les positions exemples sont marquées `simulated` dans le devis et restent signalées dans la course. Le chargement facultatif `seed` décrit dans [DEPLOIEMENT.md](DEPLOIEMENT.md) crée un conducteur de démonstration explicitement simulé.
 
 ## Covoiturage
 

@@ -10,9 +10,11 @@ import joblib
 import pandas as pd
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, ConfigDict, Field
+from sqlalchemy.orm import Session
 
 from .auth_dependencies import current_user
-from .models import User
+from .db import get_db
+from .models import ModelPrediction, User
 
 router = APIRouter(prefix="/ml", tags=["ML expérimental"])
 SERVING = Path(__file__).resolve().parents[3] / "ml" / "serving"
@@ -65,7 +67,7 @@ def status(_: User = Depends(current_user)):
 
 
 @router.post("/nyc-duration/estimate")
-def estimate(data: EstimateIn, _: User = Depends(current_user)):
+def estimate(data: EstimateIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
     if data.pickup_at_utc.utcoffset() is None:
         raise HTTPException(422, "pickup_at_utc doit porter un fuseau ou Z")
     info = metadata()
@@ -96,9 +98,15 @@ def estimate(data: EstimateIn, _: User = Depends(current_user)):
             alternate_prediction = max(0.0, float(model.predict(alternate)[0]))
             changes.append({"feature": feature, "reference_value": info["reference_values"][feature],
                             "delta_minutes": prediction - alternate_prediction})
-    return {"predicted_minutes": prediction, "source": source, "model_name": model_name,
+    served_version = str(info["registry_version"]) if source == "registered_model_snapshot" else f"sha256:{info['fallback_sha256'][:12]}"
+    saved = ModelPrediction(user_id=user.id, domain="NYC_TLC", source=source,
+                            served_version=served_version, features=row.iloc[0].to_dict(),
+                            predicted_minutes=round(prediction, 4))
+    db.add(saved)
+    db.commit()
+    return {"prediction_id": str(saved.id), "predicted_minutes": prediction, "source": source, "model_name": model_name,
             "registry_name": info["registry_name"], "registry_version": info["registry_version"],
-            "served_version": str(info["registry_version"]) if source == "registered_model_snapshot" else f"sha256:{info['fallback_sha256'][:12]}",
+            "served_version": served_version,
             "domain": "NYC_TLC", "validated_for_morocco": False,
             "fallback_reason": fallback_reason,
             "explanation": {"method": "one_feature_at_a_time_reference_replacement" if changes else "constant_median",

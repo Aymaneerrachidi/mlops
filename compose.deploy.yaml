@@ -1,0 +1,84 @@
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?Run scripts/init-env.ps1}
+      POSTGRES_USER: ${POSTGRES_USER:?Run scripts/init-env.ps1}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/init-env.ps1}
+    ports:
+      - "127.0.0.1:55432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+  migrate:
+    image: dinimeak-api:latest
+    build:
+      context: .
+      dockerfile: services/api/Dockerfile
+    environment: &api_env
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      JWT_SECRET: ${JWT_SECRET:?Run scripts/init-env.ps1}
+      CORS_ORIGINS: ${CORS_ORIGINS:?Run scripts/init-env.ps1}
+      OSRM_BASE_URL: ${OSRM_BASE_URL:-https://router.project-osrm.org}
+    command: ["alembic", "upgrade", "head"]
+    depends_on:
+      db: {condition: service_healthy}
+  api:
+    image: dinimeak-api:latest
+    build:
+      context: .
+      dockerfile: services/api/Dockerfile
+    environment: *api_env
+    ports:
+      - "0.0.0.0:8000:8000"
+    volumes:
+      - ./ml/serving:/app/ml/serving:ro
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+      args:
+        VITE_API_URL: ${API_PUBLIC_URL:?Set API_PUBLIC_URL to the PC LAN URL}
+    ports:
+      - "0.0.0.0:5173:80"
+    depends_on:
+      api: {condition: service_healthy}
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.path=/prometheus"]
+    ports:
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - ./ops/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./ops/alerts.yml:/etc/prometheus/alerts.yml:ro
+      - prometheus_data:/prometheus
+    depends_on:
+      api: {condition: service_healthy}
+  seed:
+    image: dinimeak-api:latest
+    build:
+      context: .
+      dockerfile: services/api/Dockerfile
+    profiles: ["demo"]
+    environment:
+      <<: *api_env
+      DEMO_CREDENTIALS_PATH: /demo-private/credentials.json
+    volumes:
+      - ./demo-private:/demo-private
+    command: ["python", "-m", "app.seed_demo"]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+volumes:
+  postgres_data:
+  prometheus_data:

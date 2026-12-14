@@ -246,3 +246,19 @@ class CarpoolRating(Base):
     score: Mapped[int] = mapped_column(Integer)
     comment: Mapped[str | None] = mapped_column(String(1000), nullable=True)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class ModelPrediction(Base):
+    __tablename__ = "model_predictions"
+    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    user_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    domain: Mapped[str] = mapped_column(String(32))
+    served_version: Mapped[str] = mapped_column(String(80))
+    source: Mapped[str] = mapped_column(String(40))
+    features: Mapped[dict] = mapped_column(JSONB)
+    predicted_minutes: Mapped[Decimal] = mapped_column(Numeric(12, 4))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now(), index=True)
+    actual_minutes: Mapped[Decimal | None] = mapped_column(Numeric(12, 4), nullable=True)
+    actual_kind: Mapped[str | None] = mapped_column(String(20), nullable=True)
+    actual_source_note: Mapped[str | None] = mapped_column(String(240), nullable=True)
+    observed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)

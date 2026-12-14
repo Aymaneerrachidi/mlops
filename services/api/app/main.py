@@ -114,3 +114,7 @@ from .engagement import router as engagement_router  # noqa: E402
 from .administration import router as administration_router  # noqa: E402
 app.include_router(engagement_router)
 app.include_router(administration_router)
+
+from .monitoring import router as monitoring_router, instrument  # noqa: E402
+app.include_router(monitoring_router)
+app.middleware("http")(instrument)

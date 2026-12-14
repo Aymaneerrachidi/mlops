@@ -28,6 +28,7 @@ if (Test-Path -LiteralPath $envPath) {
         "DATABASE_URL=postgresql+psycopg://dini_meak:$password@localhost:55432/dini_meak",
         "JWT_SECRET=$jwt",
         "CORS_ORIGINS=http://localhost:5173,http://127.0.0.1:5173,http://${LanIp}:5173",
+        "API_PUBLIC_URL=http://${LanIp}:8000",
         'ACCESS_TOKEN_MINUTES=15',
         'REFRESH_TOKEN_DAYS=14',
         'OSRM_BASE_URL=https://router.project-osrm.org'
@@ -36,6 +37,10 @@ if (Test-Path -LiteralPath $envPath) {
     Write-Host '.env créé avec secrets aléatoires (valeurs non affichées).'
 }
 
+$existing = [System.IO.File]::ReadAllText($envPath)
+if ($existing -notmatch '(?m)^API_PUBLIC_URL=') {
+    [System.IO.File]::AppendAllText($envPath, "`nAPI_PUBLIC_URL=http://${LanIp}:8000`n")
+}
 [System.IO.File]::WriteAllText((Join-Path $root 'apps/web/.env'), "VITE_API_URL=http://${LanIp}:8000`n")
 [System.IO.File]::WriteAllText((Join-Path $root 'apps/mobile/.env'), "EXPO_PUBLIC_API_URL=http://${LanIp}:8000`n")
 Write-Host 'Web et mobile configurés pour la même API LAN.'
