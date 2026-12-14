@@ -1,10 +1,13 @@
-import { useEffect, useState } from 'react'
+/* eslint-disable react-hooks/refs -- session refs are read only when an action runs */
+import { useEffect, useRef, useState } from 'react'
 import { ActivityIndicator, Alert, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Switch, Text, TextInput, View } from 'react-native'
 import { StatusBar } from 'expo-status-bar'
 import * as SecureStore from 'expo-secure-store'
 import { ApiError, createApi, type Role, type Tokens, type User } from '@dini/contracts'
 import { RidePanel } from './RidePanel'
 import { CarpoolPanel } from './CarpoolPanel'
+import { ActivityPanel } from './ActivityPanel'
+import { AdminPanel } from './AdminPanel'
 
 const url = process.env.EXPO_PUBLIC_API_URL || ''
 const api = createApi(url)
@@ -12,6 +15,8 @@ const key = 'dini-meak-session'
 
 export default function App() {
   const [tokens, setTokens] = useState<Tokens | null>(null)
+  const tokensRef = useRef<Tokens | null>(null)
+  const refreshing = useRef<Promise<Tokens> | null>(null)
   const [user, setUser] = useState<User | null>(null)
   const [booting, setBooting] = useState(true)
   const [mode, setMode] = useState<'login' | 'register'>('login')
@@ -25,6 +30,7 @@ export default function App() {
   const [adminUsers, setAdminUsers] = useState<User[] | null>(null)
 
   async function save(value: Tokens | null) {
+    tokensRef.current = value
     setTokens(value); setUser(value?.user || null)
     if (value) await SecureStore.setItemAsync(key, JSON.stringify(value))
     else await SecureStore.deleteItemAsync(key)
@@ -39,7 +45,7 @@ export default function App() {
         const stored = JSON.parse(raw) as Tokens
         try {
           const current = await api.me(stored.access_token)
-          if (live) { setTokens(stored); setUser(current); setName(current.full_name); setPhone(current.phone || '') }
+          if (live) { tokensRef.current = stored; setTokens(stored); setUser(current); setName(current.full_name); setPhone(current.phone || '') }
         } catch (error) {
           if (!(error instanceof ApiError) || error.status !== 401) throw error
           const next = await api.refresh(stored.refresh_token)
@@ -47,7 +53,7 @@ export default function App() {
         }
       } catch (error) {
         if (error instanceof ApiError && error.status === 0) setMessage(error.message)
-        else if (live) await save(null)
+        else if (live) { await save(null); setMessage('Session expirée. Reconnectez-vous.') }
       } finally { if (live) setBooting(false) }
     }
     restore()
@@ -55,12 +61,19 @@ export default function App() {
   }, [])
 
   async function withSession<T>(operation: (access: string) => Promise<T>): Promise<T> {
-    if (!tokens) throw new Error('Session absente')
-    try { return await operation(tokens.access_token) }
+    const current = tokensRef.current
+    if (!current) throw new ApiError(401, 'Session expirée. Reconnectez-vous.')
+    try { return await operation(current.access_token) }
     catch (error) {
       if (!(error instanceof ApiError) || error.status !== 401) throw error
-      const next = await api.refresh(tokens.refresh_token)
-      await save(next)
+      const latest = tokensRef.current
+      if (!latest) throw new ApiError(401, 'Session expirée. Reconnectez-vous.')
+      let next = latest
+      if (latest.refresh_token === current.refresh_token) {
+        if (!refreshing.current) refreshing.current = api.refresh(latest.refresh_token).then(async value => { await save(value); return value }).finally(() => { refreshing.current = null })
+        try { next = await refreshing.current }
+        catch { await save(null); throw new ApiError(401, 'Session expirée. Reconnectez-vous.') }
+      }
       return operation(next.access_token)
     }
   }
@@ -150,7 +163,7 @@ export default function App() {
         {user.roles.includes('admin') && <>{action('Afficher les comptes', loadAdmin)}{adminUsers?.map(item => <View key={item.id}><Text style={styles.list}>{item.full_name} · {item.email} {item.is_simulated ? '· SIMULÉ' : ''}</Text>{item.roles.includes('driver') && action(item.is_simulated ? 'Retirer le marquage' : 'Marquer simulé', () => markSimulation(item))}</View>)}</>}
         {action('Déconnexion', signOut)}
       </View>}
-      {user && <><RidePanel user={user} withSession={withSession} /><CarpoolPanel user={user} withSession={withSession} /></>}
+      {user && <><RidePanel user={user} withSession={withSession} /><CarpoolPanel user={user} withSession={withSession} /><ActivityPanel user={user} withSession={withSession} />{user.roles.includes('admin') && <AdminPanel withSession={withSession} />}</>}
       {!!message && <Text accessibilityRole="alert" style={styles.message}>{message}</Text>}
       <Text style={styles.footer}>API partagée · UTC · Africa/Casablanca</Text>
     </ScrollView>

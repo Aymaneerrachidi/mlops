@@ -105,3 +105,28 @@ L'administrateur peut marquer un compte conducteur comme **simulé** avec `PATCH
 Routes : `POST /carpools`, `GET /carpools/search`, `GET /carpools/mine`, `GET /carpools/bookings/mine`, `GET /carpools/{id}`, `POST /carpools/{id}/bookings`, `POST /carpools/{id}/cancel`, puis `POST /carpool-bookings/{id}/accept|refuse|cancel`. Les permissions sont contrôlées côté API.
 
 Pour essayer depuis le web ou le mobile : connecter un conducteur, créer son véhicule, publier un trajet futur avec les positions d'exemple ; connecter deux passagers et rechercher ces points avec un rayon de 3 km ; demander une place depuis chacun ; accepter une demande, vérifier les places restantes, annuler cette réservation, puis accepter l'autre. L'actualisation des listes affiche les nouveaux états et l'historique. Depuis PowerShell, après `uv run alembic upgrade head`, lancer `cd services\api; uv run pytest tests/test_carpools.py -q` pour vérifier aussi les demandes répétées, les acceptations simultanées et les annulations. La disponibilité d'une API sur le PC ne remplace pas l'essai sur un téléphone physique.
+
+## Échanges, suivi et administration
+
+Appliquer les migrations `0005_engagement_admin` et `0006_carpool_completion` avec `cd services\api; uv run alembic upgrade head`. Les conversations sont liées à une **course acceptée** ou à une **réservation de covoiturage** ; seuls le passager et le conducteur concernés peuvent lire et envoyer des messages. Une conversation refusée ou annulée reste lisible, mais fermée à l'envoi. Les notifications sont enregistrées en base lors des messages et des changements d'état, puis consultées et marquées comme lues dans les deux clients. Il s'agit de **notifications dans l'application**, actualisées à la demande ; aucune notification push n'est annoncée.
+
+Chaque participant peut évaluer **une fois** l'autre après la fin d'une course à la demande. Le conducteur peut déclarer un covoiturage terminé après l'heure prévue du départ : les réservations acceptées deviennent `completed`, les demandes restées en attente sont refusées et les deux participants des réservations terminées peuvent ensuite s'évaluer une fois. Cette déclaration du conducteur **ne vérifie pas indépendamment** que le trajet a eu lieu. L'historique affiche courses, réservations et trajets publiés récents. Le récapitulatif d'une course terminée reprend le devis enregistré et celui d'une réservation acceptée ou terminée reprend la contribution publiée. Tous deux indiquent `payment_status=not_recorded` : **ce ne sont pas des preuves de paiement ni des tarifs officiels**. Le web peut imprimer le récapitulatif affiché.
+
+Le tableau administrateur montre les comptes, véhicules, réservations et indicateurs calculés sur les lignes de la base. Il permet de créer une version inactive de paramètres de devis, puis de l'activer ; les versions et anciens devis ne sont pas modifiés. Les relevés carburant contiennent date UTC, type, prix MAD/L, source et nature **observée, déclarée ou simulée**. Le formulaire demande une date UTC et l'affichage utilise `Africa/Casablanca`. Les relevés ne sont pas injectés automatiquement dans les devis. La désactivation d'un véhicule utilisé par une course active ou un covoiturage futur est refusée. Toutes ces routes vérifient le rôle administrateur côté API.
+
+Pour vérifier les parcours avec comptes passager, conducteur et administrateur, et les refus d'accès :
+
+```powershell
+cd services\api
+uv run alembic upgrade head
+uv run pytest tests/test_engagement_admin.py -q
+uv run pytest -q
+uv run alembic check
+cd ..\..
+npm run build:web
+npm run check:mobile
+cd apps\mobile
+npx expo lint
+```
+
+Le test d'intégration crée des comptes temporaires, exerce les routes et nettoie ses données. L'administrateur du test reçoit son rôle directement en base, jamais par inscription publique. Les interfaces affichent chargement, liste vide, erreur réseau, permission refusée et session expirée ; un renouvellement simultané est partagé entre requêtes. Un essai manuel des interactions web et sur téléphone reste nécessaire avant une démonstration publique.

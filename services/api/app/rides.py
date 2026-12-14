@@ -10,7 +10,7 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from .db import get_db
-from .models import DriverAvailability, PricingParameters, Ride, RideEvent, RideQuote, Role, User, Vehicle
+from .models import DriverAvailability, Notification, PricingParameters, Ride, RideEvent, RideQuote, Role, User, Vehicle
 from .routing import calculate_route
 from .auth_dependencies import current_user, require_role
 
@@ -121,6 +121,9 @@ def event(db: Session, ride: Ride, actor: User, new_status: str, reason: str | N
     ride.status = new_status
     db.add(RideEvent(ride_id=ride.id, actor_id=actor.id, from_status=old_status,
                      to_status=new_status, reason=reason))
+    for recipient in {ride.passenger_id, ride.driver_id} - {None, actor.id}:
+        db.add(Notification(user_id=recipient, kind="ride_status", title=f"Course : {new_status}",
+                            target_type="ride", target_id=ride.id))
 
 
 def locked_ride(db: Session, ride_id: uuid.UUID) -> Ride:

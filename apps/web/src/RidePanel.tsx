@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react'
-import { createApi, type Availability, type Position, type Quote, type Ride, type User, type Vehicle } from '@dini/contracts'
+import { apiErrorMessage, createApi, type Availability, type Position, type Quote, type Ride, type User, type Vehicle } from '@dini/contracts'
 
 const api = createApi(import.meta.env.VITE_API_URL || 'http://localhost:8000')
 type Authed = <T>(operation: (access: string) => Promise<T>) => Promise<T>
@@ -27,6 +27,8 @@ export function RidePanel({ user, withSession }: { user: User; withSession: Auth
   const [driverLon, setDriverLon] = useState('')
   const [driverSource, setDriverSource] = useState<'manual' | 'simulated'>('manual')
   const [busy, setBusy] = useState(false)
+  const [loaded, setLoaded] = useState(false)
+  const [loadFailed, setLoadFailed] = useState(false)
   const [message, setMessage] = useState('')
 
   async function reload() {
@@ -39,13 +41,15 @@ export function RidePanel({ user, withSession }: { user: User; withSession: Auth
       setDriverLon(current => current || (ready.longitude === null ? '' : String(ready.longitude)))
       if (ready.position_source) setDriverSource(ready.position_source)
     }
+    setLoaded(true)
+    setLoadFailed(false)
   }
-  useEffect(() => { reload().catch(error => setMessage(error instanceof Error ? error.message : 'Erreur')) }, [user.id])
+  useEffect(() => { void reload().catch(error => { setLoaded(true); setLoadFailed(true); setMessage(apiErrorMessage(error)) }) }, [user.id])
 
   async function act(operation: () => Promise<unknown>, success: string) {
     setBusy(true); setMessage('')
     try { await operation(); await reload(); setMessage(success) }
-    catch (error) { setMessage(error instanceof Error ? error.message : 'Erreur') }
+    catch (error) { setMessage(apiErrorMessage(error)) }
     finally { setBusy(false) }
   }
 
@@ -104,11 +108,11 @@ export function RidePanel({ user, withSession }: { user: User; withSession: Auth
         <p><small>Position : {driverSource === 'simulated' ? 'simulée' : 'saisie manuellement'}. Aucun suivi GPS en direct.</small></p>
         <button disabled={busy || (!availability?.is_available && (!vehicleId || !driverLat || !driverLon))} onClick={() => act(() => withSession(access => api.setAvailability({ is_available: !availability?.is_available, vehicle_id: vehicleId || null, latitude: availability?.is_available ? null : Number(driverLat), longitude: availability?.is_available ? null : Number(driverLon), position_source: availability?.is_available ? null : driverSource }, access)), 'Disponibilité mise à jour')}>{availability?.is_available ? 'Passer hors ligne' : 'Se rendre disponible'}</button>
       </div>
-      <h4>Demandes ouvertes</h4>{openRides.length === 0 && <p>Aucune demande ouverte.</p>}
+      <h4>Demandes ouvertes</h4>{!loaded ? <p>Chargement…</p> : !loadFailed && openRides.length === 0 && <p>Aucune demande ouverte.</p>}
       {openRides.map(ride => <div className="ride-item" key={ride.id}>{routeDetails(ride.quote)}<p><b>{money(ride.quote.pricing.total_mad)}</b> · estimation non officielle</p><button disabled={busy || !availability?.is_available} onClick={() => transition(ride, 'accept')}>Accepter</button></div>)}
     </div>}
 
-    <div className="ride-box"><h3>Mes courses</h3>{rides.length === 0 && <p>Aucune course enregistrée.</p>}
+    <div className="ride-box"><h3>Mes courses</h3>{!loaded ? <p>Chargement…</p> : !loadFailed && rides.length === 0 && <p>Aucune course enregistrée.</p>}
       {rides.map(ride => <div className="ride-item" key={ride.id}><p><span className="tag">{statusLabel[ride.status]}</span> {ride.quote.origin.label} → {ride.quote.destination.label}</p>
         <p>{money(ride.quote.pricing.total_mad)} · {date(ride.created_at)}</p>
         {ride.driver_name && <p>Conducteur : {ride.driver_name} {ride.driver_is_simulated && <span className="tag">simulé</span>}</p>}

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native'
-import { createApi, type Availability, type Position, type Quote, type Ride, type User, type Vehicle } from '@dini/contracts'
+import { apiErrorMessage, createApi, type Availability, type Position, type Quote, type Ride, type User, type Vehicle } from '@dini/contracts'
 
 const api = createApi(process.env.EXPO_PUBLIC_API_URL || '')
 type Authed = <T>(operation: (access: string) => Promise<T>) => Promise<T>
@@ -29,6 +29,8 @@ export function RidePanel({ user, withSession }: { user: User; withSession: Auth
   const [driverSource, setDriverSource] = useState<'manual' | 'simulated'>('manual')
   const [cancelReason, setCancelReason] = useState('')
   const [busy, setBusy] = useState(false)
+  const [loaded, setLoaded] = useState(false)
+  const [loadFailed, setLoadFailed] = useState(false)
   const [message, setMessage] = useState('')
 
   async function reload() {
@@ -41,9 +43,11 @@ export function RidePanel({ user, withSession }: { user: User; withSession: Auth
       setDriverLon(current => current || (ready.longitude === null ? '' : String(ready.longitude)))
       if (ready.position_source) setDriverSource(ready.position_source)
     }
+    setLoaded(true)
+    setLoadFailed(false)
   }
   useEffect(() => {
-    const timer = setTimeout(() => { void reload().catch(error => setMessage(error instanceof Error ? error.message : 'Erreur')) }, 0)
+    const timer = setTimeout(() => { void reload().catch(error => { setLoaded(true); setLoadFailed(true); setMessage(apiErrorMessage(error)) }) }, 0)
     return () => clearTimeout(timer)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [user.id])
@@ -51,7 +55,7 @@ export function RidePanel({ user, withSession }: { user: User; withSession: Auth
   async function act(operation: () => Promise<unknown>, success: string) {
     setBusy(true); setMessage('')
     try { await operation(); await reload(); setMessage(success) }
-    catch (error) { setMessage(error instanceof Error ? error.message : 'Erreur') }
+    catch (error) { setMessage(apiErrorMessage(error)) }
     finally { setBusy(false) }
   }
 
@@ -122,11 +126,11 @@ export function RidePanel({ user, withSession }: { user: User; withSession: Auth
       {button('Utiliser une position simulée', () => { setDriverLat('34.02088'); setDriverLon('-6.84165'); setDriverSource('simulated') })}
       <Text style={styles.note}>Position : {driverSource === 'simulated' ? 'simulée' : 'saisie manuellement'}. Aucun GPS en direct.</Text>
       {button(availability?.is_available ? 'Passer hors ligne' : 'Se rendre disponible', () => act(() => withSession(access => api.setAvailability({ is_available: !availability?.is_available, vehicle_id: vehicleId || null, latitude: availability?.is_available ? null : Number(driverLat), longitude: availability?.is_available ? null : Number(driverLon), position_source: availability?.is_available ? null : driverSource }, access)), 'Disponibilité mise à jour'), !availability?.is_available && (!vehicleId || !driverLat || !driverLon), true)}
-      <Text style={styles.heading}>Demandes ouvertes</Text>{openRides.length === 0 && <Text>Aucune demande ouverte.</Text>}
+      <Text style={styles.heading}>Demandes ouvertes</Text>{!loaded ? <Text>Chargement…</Text> : !loadFailed && openRides.length === 0 && <Text>Aucune demande ouverte.</Text>}
       {openRides.map(ride => <View style={styles.inner} key={ride.id}>{route(ride.quote)}<Text style={styles.strong}>{money(ride.quote.pricing.total_mad)} · estimation non officielle</Text>{button('Accepter', () => transition(ride, 'accept'), !availability?.is_available)}</View>)}
     </View>}
 
-    <View style={styles.box}><Text style={styles.heading}>Mes courses</Text>{rides.length === 0 && <Text>Aucune course enregistrée.</Text>}
+    <View style={styles.box}><Text style={styles.heading}>Mes courses</Text>{!loaded ? <Text>Chargement…</Text> : !loadFailed && rides.length === 0 && <Text>Aucune course enregistrée.</Text>}
       {rides.map(ride => <View style={styles.inner} key={ride.id}><Text style={styles.strong}>{statusLabel[ride.status]} · {ride.quote.origin.label} → {ride.quote.destination.label}</Text>
         <Text>{money(ride.quote.pricing.total_mad)} · {date(ride.created_at)}</Text>
         {!!ride.driver_name && <Text>Conducteur : {ride.driver_name}{ride.driver_is_simulated ? ' · SIMULÉ' : ''}</Text>}

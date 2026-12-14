@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native'
-import { createApi, type CarpoolBooking, type CarpoolTrip, type Position, type User, type Vehicle } from '@dini/contracts'
+import { apiErrorMessage, createApi, type CarpoolBooking, type CarpoolTrip, type Position, type User, type Vehicle } from '@dini/contracts'
 
 const api = createApi(process.env.EXPO_PUBLIC_API_URL || '')
 type Authed = <T>(operation: (access: string) => Promise<T>) => Promise<T>
@@ -10,8 +10,8 @@ const sampleOrigin: Place = { label: 'Point exemple Rabat (simulé)', latitude: 
 const sampleDestination: Place = { label: 'Point exemple Salé (simulé)', latitude: '34.04380', longitude: '-6.79834', source: 'simulated' }
 const money = (value: number) => `${value.toFixed(2)} MAD`
 const localDate = (value: string) => new Intl.DateTimeFormat('fr-MA', { timeZone: 'Africa/Casablanca', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(value))
-const bookingStatus: Record<CarpoolBooking['status'], string> = { requested: 'En attente', accepted: 'Acceptée', refused: 'Refusée', cancelled: 'Annulée' }
-const eventLabel: Record<string, string> = { published: 'Trajet publié', trip_cancelled: 'Trajet annulé', requested: 'Demande envoyée', accepted: 'Réservation acceptée', refused: 'Demande refusée', cancelled: 'Réservation annulée', cancelled_by_driver: 'Annulée par le conducteur' }
+const bookingStatus: Record<CarpoolBooking['status'], string> = { requested: 'En attente', accepted: 'Acceptée', refused: 'Refusée', cancelled: 'Annulée', completed: 'Terminée' }
+const eventLabel: Record<string, string> = { published: 'Trajet publié', trip_cancelled: 'Trajet annulé', trip_completed: 'Trajet terminé', completed: 'Réservation terminée', refused_at_departure: 'Demande non acceptée avant le départ', requested: 'Demande envoyée', accepted: 'Réservation acceptée', refused: 'Demande refusée', cancelled: 'Réservation annulée', cancelled_by_driver: 'Annulée par le conducteur' }
 const toPosition = (place: Place): Position => ({ label: place.label.trim(), latitude: Number(place.latitude), longitude: Number(place.longitude), source: place.source })
 
 export function CarpoolPanel({ user, withSession }: { user: User; withSession: Authed }) {
@@ -36,6 +36,9 @@ export function CarpoolPanel({ user, withSession }: { user: User; withSession: A
   const [searched, setSearched] = useState(false)
   const [reasons, setReasons] = useState<Record<string, string>>({})
   const [busy, setBusy] = useState(false)
+  const [now, setNow] = useState(() => Date.now())
+  const [loaded, setLoaded] = useState(false)
+  const [loadFailed, setLoadFailed] = useState(false)
   const [message, setMessage] = useState('')
 
   async function reload() {
@@ -44,9 +47,12 @@ export function CarpoolPanel({ user, withSession }: { user: User; withSession: A
       setVehicles(fleet); setOwnTrips(trips); setVehicleId(current => current || fleet[0]?.id || '')
     }
     if (user.roles.includes('passenger')) setMyBookings(await withSession(api.myCarpoolBookings))
+    setNow(Date.now())
+    setLoaded(true)
+    setLoadFailed(false)
   }
   useEffect(() => {
-    const timer = setTimeout(() => { void reload().catch(error => setMessage(error instanceof Error ? error.message : 'Erreur')) }, 0)
+    const timer = setTimeout(() => { void reload().catch(error => { setLoaded(true); setLoadFailed(true); setMessage(apiErrorMessage(error)) }) }, 0)
     return () => clearTimeout(timer)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [user.id])
@@ -54,7 +60,7 @@ export function CarpoolPanel({ user, withSession }: { user: User; withSession: A
   async function act(operation: () => Promise<unknown>, success: string) {
     setBusy(true); setMessage('')
     try { await operation(); await reload(); setMessage(success) }
-    catch (error) { setMessage(error instanceof Error ? error.message : 'Erreur') }
+    catch (error) { setMessage(apiErrorMessage(error)) }
     finally { setBusy(false) }
   }
   function button(label: string, onPress: () => void, disabled = false, primary = false) {
@@ -98,13 +104,14 @@ export function CarpoolPanel({ user, withSession }: { user: User; withSession: A
       <Text>Conducteur : {trip.driver_name}{trip.driver_is_simulated ? ' · SIMULÉ' : ''}</Text>
       <Text style={styles.note}>Départ {trip.origin.source === 'simulated' ? 'simulé' : 'saisi manuellement'} · destination {trip.destination.source === 'simulated' ? 'simulée' : 'saisie manuellement'}. Proximité des points, sans calcul de détour.</Text>
       {!!trip.conditions && <Text>Conditions : {trip.conditions}</Text>}
-      <Text style={styles.note}>{trip.status === 'cancelled' ? 'Trajet annulé' : 'Trajet publié'}</Text>
+      <Text style={styles.note}>{trip.status === 'cancelled' ? 'Trajet annulé' : trip.status === 'completed' ? 'Trajet déclaré terminé' : 'Trajet publié'}</Text>
       {context === 'search' && trip.driver_id !== user.id && !mine && button('Demander une place', () => act(() => withSession(access => api.requestCarpool(trip.id, access)), 'Demande envoyée'))}
       {context === 'search' && mine && <Text>Votre réservation : {bookingStatus[mine.status]}</Text>}
-      {context === 'driver' && trip.status === 'published' && <>{reasonField(trip.id)}{button('Annuler le trajet', () => act(() => withSession(access => api.cancelCarpool(trip.id, (reasons[trip.id] || '').trim(), access)), 'Trajet annulé'), (reasons[trip.id] || '').trim().length < 3)}</>}
+      {context === 'driver' && trip.status === 'published' && new Date(trip.departure_at).getTime() > now && <>{reasonField(trip.id)}{button('Annuler le trajet', () => act(() => withSession(access => api.cancelCarpool(trip.id, (reasons[trip.id] || '').trim(), access)), 'Trajet annulé'), (reasons[trip.id] || '').trim().length < 3)}</>}
+      {context === 'driver' && trip.status === 'published' && new Date(trip.departure_at).getTime() <= now && button('Déclarer le trajet terminé', () => act(() => withSession(access => api.completeCarpool(trip.id, access)), 'Trajet déclaré terminé'))}
       {trip.bookings.map(booking => <View key={booking.id} style={styles.booking}><Text style={styles.strong}>{context === 'driver' ? booking.passenger_name : 'Ma réservation'} · {bookingStatus[booking.status]}</Text>
-        {context === 'driver' && trip.status === 'published' && booking.status === 'requested' && <>{button('Accepter', () => bookingAction(booking, 'accept'), trip.seats_remaining < 1)}{button('Refuser', () => bookingAction(booking, 'refuse'))}</>}
-        {trip.status === 'published' && ['requested', 'accepted'].includes(booking.status) && <>{reasonField(booking.id)}{button('Annuler la réservation', () => bookingAction(booking, 'cancel'), (reasons[booking.id] || '').trim().length < 3)}</>}
+        {context === 'driver' && trip.status === 'published' && new Date(trip.departure_at).getTime() > now && booking.status === 'requested' && <>{button('Accepter', () => bookingAction(booking, 'accept'), trip.seats_remaining < 1)}{button('Refuser', () => bookingAction(booking, 'refuse'))}</>}
+        {trip.status === 'published' && new Date(trip.departure_at).getTime() > now && ['requested', 'accepted'].includes(booking.status) && <>{reasonField(booking.id)}{button('Annuler la réservation', () => bookingAction(booking, 'cancel'), (reasons[booking.id] || '').trim().length < 3)}</>}
         <Text style={styles.note}>Historique : {booking.events.map(event => `${localDate(event.created_at)} ${eventLabel[event.action] || event.action}${event.reason ? ` (${event.reason})` : ''}`).join(' · ')}</Text>
       </View>)}
       <Text style={styles.note}>Historique du trajet : {trip.events.map(event => `${localDate(event.created_at)} ${eventLabel[event.action] || event.action}${event.reason ? ` (${event.reason})` : ''}`).join(' · ')}</Text>
@@ -128,7 +135,7 @@ export function CarpoolPanel({ user, withSession }: { user: User; withSession: A
         departure_local: `${departureDay}T${departureTime}`, seats: Number(seats), vehicle_id: vehicleId,
         estimated_cost_mad: Number(estimatedCost), contribution_mad: Number(contribution), conditions }, access)), 'Covoiturage publié'),
         !origin.label || !origin.latitude || !origin.longitude || !destination.label || !destination.latitude || !destination.longitude || !departureDay || !departureTime || !vehicleId || !estimatedCost || !contribution, true)}
-      <Text style={styles.heading}>Mes trajets</Text>{ownTrips.length === 0 && <Text>Aucun trajet publié.</Text>}{ownTrips.map(trip => tripCard(trip, 'driver'))}
+      <Text style={styles.heading}>Mes trajets</Text>{!loaded ? <Text>Chargement…</Text> : !loadFailed && ownTrips.length === 0 && <Text>Aucun trajet publié.</Text>}{ownTrips.map(trip => tripCard(trip, 'driver'))}
     </View>}
     {user.roles.includes('passenger') && <View style={styles.box}><Text style={styles.heading}>Rechercher</Text>
       <Text style={styles.note}>Les deux points doivent se trouver dans le rayon choisi. Aucun détour routier n’est calculé.</Text>
@@ -139,7 +146,7 @@ export function CarpoolPanel({ user, withSession }: { user: User; withSession: A
       {input('Rayon autour de chaque point (m)', radius, setRadius, true)}
       {button('Rechercher', () => { void search() }, !searchOrigin.latitude || !searchOrigin.longitude || !searchDestination.latitude || !searchDestination.longitude || !radius, true)}
       {searched && <><Text style={styles.heading}>Résultats</Text>{results.length === 0 && <Text>Aucun trajet trouvé.</Text>}{results.map(trip => tripCard(trip, 'search'))}</>}
-      <Text style={styles.heading}>Mes réservations</Text>{myBookings.length === 0 && <Text>Aucune réservation.</Text>}{myBookings.map(trip => tripCard(trip, 'passenger'))}
+      <Text style={styles.heading}>Mes réservations</Text>{!loaded ? <Text>Chargement…</Text> : !loadFailed && myBookings.length === 0 && <Text>Aucune réservation.</Text>}{myBookings.map(trip => tripCard(trip, 'passenger'))}
     </View>}
     {!!message && <Text accessibilityRole="alert" style={styles.message}>{message}</Text>}
   </View>

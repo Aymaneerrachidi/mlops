@@ -12,7 +12,7 @@ from sqlalchemy.orm import Session
 from .carpool_rules import SHARE_RULE_VERSION, maximum_contribution
 from .db import get_db
 from .auth_dependencies import current_user, require_role
-from .models import CarpoolBooking, CarpoolEvent, CarpoolTrip, Role, User, Vehicle
+from .models import CarpoolBooking, CarpoolEvent, CarpoolTrip, Notification, Role, User, Vehicle
 from .rides import PositionIn
 
 router = APIRouter(prefix="/carpools", tags=["Covoiturage"])
@@ -54,13 +54,17 @@ def local_to_utc(value: str) -> datetime:
 
 def accepted_count(db: Session, trip_id: uuid.UUID) -> int:
     return db.scalar(select(func.count()).select_from(CarpoolBooking).where(
-        CarpoolBooking.trip_id == trip_id, CarpoolBooking.status == "accepted")) or 0
+        CarpoolBooking.trip_id == trip_id, CarpoolBooking.status.in_(["accepted", "completed"]))) or 0
 
 
 def add_event(db: Session, trip: CarpoolTrip, actor: User, action: str,
               booking: CarpoolBooking | None = None, reason: str | None = None):
     db.add(CarpoolEvent(trip_id=trip.id, booking_id=booking.id if booking else None,
                         actor_id=actor.id, action=action, reason=reason))
+    if booking is not None:
+        recipient = trip.driver_id if actor.id == booking.passenger_id else booking.passenger_id
+        db.add(Notification(user_id=recipient, kind="carpool_status", title=f"Réservation : {action}",
+                            target_type="carpool", target_id=booking.id))
 
 
 def locked_trip(db: Session, trip_id: uuid.UUID) -> CarpoolTrip:
@@ -111,6 +115,7 @@ def trip_out(db: Session, trip: CarpoolTrip, viewer: User) -> dict:
                            "cost_source": "driver_declared", "kind": "cost_share_not_fare"},
             "conditions": trip.conditions, "status": trip.status, "created_at": trip.created_at.isoformat(),
             "cancelled_at": trip.cancelled_at.isoformat() if trip.cancelled_at else None,
+            "completed_at": trip.completed_at.isoformat() if trip.completed_at else None,
             "bookings": [booking_out(db, item) for item in bookings],
             "events": [{"action": event.action, "reason": event.reason,
                         "created_at": event.created_at.isoformat()} for event in events]}
@@ -219,7 +224,7 @@ def get_trip(trip_id: uuid.UUID, user: User = Depends(current_user), db: Session
     trip = db.get(CarpoolTrip, trip_id)
     if trip is None:
         raise HTTPException(404, "Covoiturage introuvable")
-    if trip.status == "cancelled" and user.id != trip.driver_id and not db.scalar(select(CarpoolBooking.id).where(
+    if trip.status != "published" and user.id != trip.driver_id and not db.scalar(select(CarpoolBooking.id).where(
             CarpoolBooking.trip_id == trip.id, CarpoolBooking.passenger_id == user.id)):
         raise HTTPException(403, "Accès refusé")
     return trip_out(db, trip, user)
@@ -266,6 +271,32 @@ def cancel_trip(trip_id: uuid.UUID, data: CancelIn, user: User = Depends(require
         booking.status = "cancelled"; booking.cancelled_at = now
         booking.cancellation_reason = data.reason.strip()
         add_event(db, trip, user, "cancelled_by_driver", booking, data.reason.strip())
+    db.commit(); db.refresh(trip)
+    return trip_out(db, trip, user)
+
+
+@router.post("/{trip_id}/complete")
+def complete_trip(trip_id: uuid.UUID, user: User = Depends(require_role(Role.driver)),
+                  db: Session = Depends(get_db)):
+    trip = locked_trip(db, trip_id)
+    if trip.driver_id != user.id:
+        raise HTTPException(403, "Seul le conducteur du trajet peut le terminer")
+    if trip.status != "published":
+        raise HTTPException(409, "Trajet non publié")
+    now = datetime.now(timezone.utc)
+    if trip.departure_at > now:
+        raise HTTPException(409, "Le départ est encore futur")
+    trip.status = "completed"; trip.completed_at = now
+    add_event(db, trip, user, "trip_completed")
+    bookings = db.scalars(select(CarpoolBooking).where(CarpoolBooking.trip_id == trip.id,
+                         CarpoolBooking.status.in_(["requested", "accepted"]))).all()
+    for booking in bookings:
+        if booking.status == "accepted":
+            booking.status = "completed"
+            add_event(db, trip, user, "completed", booking)
+        else:
+            booking.status = "refused"
+            add_event(db, trip, user, "refused_at_departure", booking, "Demande non acceptée avant le départ")
     db.commit(); db.refresh(trip)
     return trip_out(db, trip, user)
 

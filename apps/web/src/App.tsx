@@ -1,13 +1,17 @@
-import { useEffect, useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { ApiError, createApi, type Role, type Tokens, type User } from '@dini/contracts'
 import { RidePanel } from './RidePanel'
 import { CarpoolPanel } from './CarpoolPanel'
+import { ActivityPanel } from './ActivityPanel'
+import { AdminPanel } from './AdminPanel'
 
 const api = createApi(import.meta.env.VITE_API_URL || 'http://localhost:8000')
 const key = 'dini-meak-session'
 
 export function App() {
   const [tokens, setTokens] = useState<Tokens | null>(() => { try { return JSON.parse(localStorage.getItem(key) || 'null') as Tokens | null } catch { return null } })
+  const tokensRef = useRef<Tokens | null>(tokens)
+  const refreshing = useRef<Promise<Tokens> | null>(null)
   const [user, setUser] = useState<User | null>(tokens?.user || null)
   const [mode, setMode] = useState<'login' | 'register'>('login')
   const [email, setEmail] = useState('')
@@ -20,6 +24,7 @@ export function App() {
   const [adminUsers, setAdminUsers] = useState<User[] | null>(null)
 
   function save(value: Tokens | null) {
+    tokensRef.current = value
     setTokens(value); setUser(value?.user || null)
     if (value) localStorage.setItem(key, JSON.stringify(value)); else localStorage.removeItem(key)
   }
@@ -30,18 +35,25 @@ export function App() {
     api.me(tokens.access_token).then(value => { if (live) setUser(value) }).catch(async error => {
       if (!(error instanceof ApiError) || error.status !== 401) return
       try { const next = await api.refresh(tokens.refresh_token); if (live) save(next) }
-      catch { if (live) save(null) }
+      catch { if (live) { save(null); setMessage('Session expirée. Reconnectez-vous.') } }
     })
     return () => { live = false }
   }, [])
 
   async function withSession<T>(operation: (access: string) => Promise<T>): Promise<T> {
-    if (!tokens) throw new Error('Session absente')
-    try { return await operation(tokens.access_token) }
+    const current = tokensRef.current
+    if (!current) throw new ApiError(401, 'Session expirée. Reconnectez-vous.')
+    try { return await operation(current.access_token) }
     catch (error) {
       if (!(error instanceof ApiError) || error.status !== 401) throw error
-      const next = await api.refresh(tokens.refresh_token)
-      save(next)
+      const latest = tokensRef.current
+      if (!latest) throw new ApiError(401, 'Session expirée. Reconnectez-vous.')
+      let next = latest
+      if (latest.refresh_token === current.refresh_token) {
+        if (!refreshing.current) refreshing.current = api.refresh(latest.refresh_token).then(value => { save(value); return value }).finally(() => { refreshing.current = null })
+        try { next = await refreshing.current }
+        catch { save(null); throw new ApiError(401, 'Session expirée. Reconnectez-vous.') }
+      }
       return operation(next.access_token)
     }
   }
@@ -125,7 +137,7 @@ export function App() {
       </>}
       {message && <p role="status" className="message">{message}</p>}
     </section>
-    {user && <><RidePanel user={user} withSession={withSession} /><CarpoolPanel user={user} withSession={withSession} /></>}
+    {user && <><RidePanel user={user} withSession={withSession} /><CarpoolPanel user={user} withSession={withSession} /><ActivityPanel user={user} withSession={withSession} />{user.roles.includes('admin') && <AdminPanel withSession={withSession} />}</>}
     <footer>API partagée · Données stockées en UTC · Affichage Africa/Casablanca</footer>
   </main>
 }
