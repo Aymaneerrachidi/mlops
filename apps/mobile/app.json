@@ -4,22 +4,32 @@
     "slug": "dini-meak",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/dini.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true
     },
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-notifications",
+      ["expo-image-picker", {
+        "cameraPermission": "Photographier un QR Dini Meak pour le vérifier.",
+        "photosPermission": "Choisir une photo de profil, un justificatif ou un QR.",
+        "microphonePermission": false
+      }],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Dini Meak utilise votre position pour choisir un lieu ou, si vous conduisez, la partager pendant la course à votre demande."
+        }
+      ]
+    ],
+    "scheme": "dinimeak"
   }
 }

@@ -7,6 +7,8 @@ COPY packages/contracts/package.json packages/contracts/package.json
 RUN npm ci
 COPY apps/web apps/web
 COPY packages/contracts packages/contracts
+ARG VITE_PRIVATE_PILOT=false
+ENV VITE_PRIVATE_PILOT=$VITE_PRIVATE_PILOT
 ARG VITE_API_URL
 ENV VITE_API_URL=$VITE_API_URL
 RUN npm run build:web

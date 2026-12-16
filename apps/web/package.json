@@ -8,6 +8,18 @@
     "build": "tsc && vite build",
     "preview": "vite preview"
   },
-  "dependencies": {"@dini/contracts":"*","react":"^19.0.0","react-dom":"^19.0.0"},
-  "devDependencies": {"@types/react":"^19.0.0","@types/react-dom":"^19.0.0","typescript":"~6.0.3","vite":"^8.4.0"}
+  "dependencies": {
+    "@dini/contracts": "*",
+    "@fontsource-variable/manrope": "5.3.2",
+    "@resvg/resvg-js": "2.6.2",
+    "lucide-react": "^1.91.0",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.0"
+  }
 }

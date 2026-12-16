@@ -1,15 +1,17 @@
+import {moroccoZone} from '../../../packages/contracts/src/moroccoTime'
+import {backendUrl} from './backend'
 import { useEffect, useState, type FormEvent } from 'react'
 import { apiErrorMessage, createApi, type CarpoolBooking, type CarpoolTrip, type Position, type User, type Vehicle } from '@dini/contracts'
 import './carpool.css'
 
-const api = createApi(import.meta.env.VITE_API_URL || 'http://localhost:8000')
+const api = createApi(backendUrl)
 type Authed = <T>(operation: (access: string) => Promise<T>) => Promise<T>
 type Place = { label: string; latitude: string; longitude: string; source: Position['source'] }
 const blank = (): Place => ({ label: '', latitude: '', longitude: '', source: 'manual' })
 const sampleOrigin: Place = { label: 'Point exemple Rabat (simulé)', latitude: '34.02088', longitude: '-6.84165', source: 'simulated' }
 const sampleDestination: Place = { label: 'Point exemple Salé (simulé)', latitude: '34.04380', longitude: '-6.79834', source: 'simulated' }
 const money = (value: number) => `${value.toFixed(2)} MAD`
-const localDate = (value: string) => new Intl.DateTimeFormat('fr-MA', { timeZone: 'Africa/Casablanca', dateStyle: 'medium', timeStyle: 'short' }).format(new Date(value))
+const localDate = (value: string) => new Intl.DateTimeFormat('fr-MA', { timeZone: moroccoZone(value), dateStyle: 'medium', timeStyle: 'short' }).format(new Date(value))
 const bookingStatus: Record<CarpoolBooking['status'], string> = { requested: 'En attente', accepted: 'Acceptée', refused: 'Refusée', cancelled: 'Annulée', completed: 'Terminée' }
 const eventLabel: Record<string, string> = { published: 'Trajet publié', trip_cancelled: 'Trajet annulé', trip_completed: 'Trajet terminé', completed: 'Réservation terminée', refused_at_departure: 'Demande non acceptée avant le départ', requested: 'Demande envoyée', accepted: 'Réservation acceptée', refused: 'Demande refusée', cancelled: 'Réservation annulée', cancelled_by_driver: 'Annulée par le conducteur' }
 const toPosition = (place: Place): Position => ({ label: place.label.trim(), latitude: Number(place.latitude), longitude: Number(place.longitude), source: place.source })

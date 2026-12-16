@@ -1,3 +1,4 @@
+import {moroccoZone} from '../../packages/contracts/src/moroccoTime'
 import { useEffect, useState } from 'react'
 import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native'
 import { apiErrorMessage, createApi, type Availability, type Position, type Quote, type Ride, type User, type Vehicle } from '@dini/contracts'
@@ -9,7 +10,7 @@ const emptyPlace = (): PlaceForm => ({ label: '', latitude: '', longitude: '', s
 const money = (value: number) => `${value.toFixed(2)} MAD`
 const statusLabel: Record<Ride['status'], string> = { requested: 'Demandée', accepted: 'Acceptée', driver_arrived: 'Conducteur arrivé', in_progress: 'En cours', completed: 'Terminée', cancelled: 'Annulée' }
 const sourceLabel = (source: Position['source']) => source === 'simulated' ? 'simulée' : 'saisie manuellement'
-const date = (iso: string) => new Intl.DateTimeFormat('fr-MA', { timeZone: 'Africa/Casablanca', dateStyle: 'short', timeStyle: 'short' }).format(new Date(iso))
+const date = (iso: string) => new Intl.DateTimeFormat('fr-MA', { timeZone: moroccoZone(iso), dateStyle: 'short', timeStyle: 'short' }).format(new Date(iso))
 
 export function RidePanel({ user, withSession }: { user: User; withSession: Authed }) {
   const [origin, setOrigin] = useState<PlaceForm>(emptyPlace)

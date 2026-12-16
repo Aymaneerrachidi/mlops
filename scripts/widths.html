@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>Dini Meak · contrôle responsive</title>
+<style>body{background:#dce4df;margin:8px;display:flex;gap:10px;font:16px system-ui}iframe{border:none;transform-origin:0 0}</style>
+<script type="module">
+for(const width of [375,768,1440]){
+const box=document.createElement('div'), frame=document.createElement('iframe')
+const scale=Math.min(1,(innerWidth-48)/2583)
+box.style.width=width*scale+'px'
+box.textContent=width+' px'
+frame.width=width;frame.height=1100;frame.style.transform='scale('+scale+')'
+frame.src='http://127.0.0.1:5173/'
+box.append(frame);document.body.append(box)
+}
+</script>
