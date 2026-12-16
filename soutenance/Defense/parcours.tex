@@ -1,0 +1,106 @@
+\slide{BESOIN}{Une place libre sur le chemin du campus}{\shot{gratuit}{\topic{}{Un passager demande une place pour Agdal. Le conducteur suit déjà ce trajet.}\topic{}{L’étudiant vérifié peut demander une place offerte. Le conducteur garde la décision.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{PARCOURS}{Trois usages, trois règles}{\band{Course · immédiate ou programmée}{Un devis est calculé pour le trajet demandé.}\band{Covoiturage}{Le conducteur publie son propre départ et indique la participation aux frais.}\band{Solidarité campus}{Une offre volontaire réserve des places gratuites aux étudiants vérifiés.}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{INTERFACE}{Choisir un départ et une destination}{\shot{accueil}{\topic{}{Deux champs suffisent pour commencer. Les lieux récents accélèrent la saisie.}\topic{}{La carte garde le contexte. Le bouton principal propose la position actuelle.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{INTERFACE}{Une même logique sur petit écran}{\begin{minipage}{8.1cm}\centering\includegraphics[height=5.45cm]{figures/mobile-web.png}\hspace{6mm}\includegraphics[height=5.45cm]{figures/arabe.png}\end{minipage}\hfill\begin{minipage}{5.5cm}\raggedright\topic{}{Français, arabe et darija dans un sélecteur explicite.}\topic{}{Carte, formulaire et navigation se réorganisent selon la largeur.}\end{minipage}}{Web adaptatif à 390 px · Contrôle sur téléphone physique en attente}
+
+\slide{DEVIS}{Comparer les véhicules avant de choisir}{\shot{tarifs}{\topic{}{Voiture, moto 50 cm³ et taxi ont des paramètres distincts.}\topic{}{Les prix dépendent du trajet. La simulation de taxi ne constitue pas un tarif officiel.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{DEVIS}{Qui décide du montant ?}{\shot{devis}{\topic{}{32,24 DH pour cet exemple, avec une heure limite de validité.}\topic{}{Le serveur garde le détail et la version du barème. La demande référence le devis.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{COURSE}{Comparer les offres reçues}{\shot{offres}{\topic{}{La fiche regroupe la voiture, le profil et la distance d’approche.}\topic{}{Une seule offre peut être retenue pour une demande.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{COURSE}{Suivre l’approche du véhicule}{\shot{approche}{\topic{}{Le véhicule rejoint le point A. L’écran présente la distance restante.}\topic{}{Le passager peut consulter le détail ou annuler selon l’état de la course.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{COURSE}{L’arrivée précède le départ}{\shot{arrivee}{\topic{}{Le passager voit que le conducteur est au rendez-vous.}\topic{}{Dans le scénario simulé, il confirme sa présence à bord pour démarrer.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{COURSE}{Clôturer la course et recueillir un avis}{\shot{recu}{\topic{}{Le récapitulatif indique la destination et le montant estimé.}\topic{}{La notation devient disponible après la fin de la course.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{CAMPUS}{Demander un trajet qui manque}{\shot{pass}{\topic{}{Un étudiant choisit son campus, un point public et un horaire.}\topic{}{Les conducteurs peuvent répondre au besoin en publiant une offre gratuite.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{CAMPUS}{Publier une offre et gérer ses places}{\shot{conducteur}{\topic{}{Le conducteur renseigne le véhicule, le départ et la fréquence.}\topic{}{Une série peut proposer plusieurs dates. La capacité est gérée par départ.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{COVOITURAGE}{Accepter ou refuser une demande}{\shot{trajets}{\topic{}{Une demande en attente reste visible au conducteur.}\topic{}{Une acceptation consomme une place. Une annulation admissible la libère une seule fois.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\slide{ADMINISTRATION}{Contrôler les opérations}{\shot{admin}{\topic{}{L’administration suit les réservations, les véhicules, les tarifs et le carburant.}\topic{}{Les compteurs distinguent la collecte consentie de l’activité de démonstration.}}}{Rabat–Salé · Comptes et trajets de démonstration · Aucun paiement réel}
+
+\input{architecture}
+
+\slide{BASE DE DONNÉES}{Relier une demande à son historique}{\centering\begin{tikzpicture}[x=1cm,y=1cm,box/.style={draw=line,rounded corners=3pt,minimum height=1.32cm,minimum width=3.5cm,font=\sz{10}{13},align=center},edge/.style={-latex,leaf,line width=1pt},lab/.style={font=\sz{8}{10},text=muted,fill=white,inner sep=2pt}]
+\node[box] (u) at (0,1.5){\textbf{Utilisateurs}\\Passager ou conducteur};
+\node[box] (q) at (5,1.5){\textbf{Devis}\\Montant et validité};
+\node[box] (r) at (10,1.5){\textbf{Courses}\\État et conducteur};
+\node[box] (v) at (0,-1.5){\textbf{Véhicules}\\Propriétaire};
+\node[box] (t) at (5,-1.5){\textbf{Départs partagés}\\Horaire et capacité};
+\node[box] (b) at (10,-1.5){\textbf{Réservations}\\Passager et départ};
+\draw[edge] (u)--node[lab]{1 à N}(q);
+\draw[edge] (q)--node[lab]{0 ou 1}(r);
+\draw[edge] (u)--node[lab]{1 à N}(v);
+\draw[edge] (v)--node[lab]{1 à N}(t);
+\draw[edge] (t)--node[lab]{1 à N}(b);
+\draw[edge] (u.south east) -- ++(.6,-.84) --node[lab]{réserve des places} ++(5.25,0) -- (b.north west);
+\end{tikzpicture}}{Modèle simplifié · Seules les relations principales sont représentées}
+
+\slide{SÉCURITÉ}{Contrôler les droits à chaque requête}{\band{Identité}{Un compte peut réunir les rôles passager et conducteur. Le rôle administrateur ne peut pas être choisi à l’inscription.}\band{Session}{Après rotation, l’ancien jeton est refusé. La déconnexion invalide la session.}\band{Autorisation}{Le serveur vérifie rôle, propriétaire et état. Les tests distinguent une session absente et un accès interdit.}}{API FastAPI · Tests sur une base PostGIS isolée}
+
+\slide{CONCURRENCE}{Deux demandes pour la dernière place}{\band{Simultanéité}{Deux requêtes arrivent avant que l’interface ne puisse se mettre à jour.}\band{Transaction}{Le serveur verrouille le départ et revérifie sa capacité avant la décision.}\band{Résultat testé}{Une acceptation réussit. La seconde reçoit un conflit HTTP 409. La répétition d’une demande ne crée pas de doublon.}}{Dini Meak   /   concurrence   /   Oussama Essalhi}
+
+\slide{RÉSILIENCE}{Que se passe-t-il si le réseau tombe ?}{\band{Coupure provoquée}{Une adresse saisie dans le navigateur reste affichée. Une alerte signale la perte de connexion.}\band{Reprise vérifiée}{La sonde de santé détecte le retour du serveur. La session reste valide après rechargement.}\band{Écriture incertaine}{Consulter les trajets avant de renvoyer une demande. Aucune réservation n’est rejouée par la sonde.}}{Test Chromium · Saisie conservée pendant la coupure · Session active après rechargement}
+
+\slide{SAUVEGARDE}{Restaurer sans écraser la base active}{\band{Sauvegarde}{Un export PostgreSQL a été créé avec pg\_dump au format archive.}\band{Restauration}{pg\_restore a chargé une base de contrôle séparée. La migration 0014 était présente.}\band{Vérification}{12 comptes dans la source et 12 dans la copie. Ce comptage seul ne prouve pas l’intégrité de chaque relation.}}{Exercice local du 16 décembre 2026 · Base de contrôle distincte}
+
+\slide{DONNÉES}{Deux questions exigent deux jeux de données}{\band{Maroc · classification}{Peut-on proposer une région à partir du texte d’une adresse scolaire ? La cible est la région connue.}\band{New York · régression}{Combien de minutes dure un trajet ? La cible vient de deux horodatages observés.}\band{Rabat–Salé · pilote}{Des mesures locales consenties sont nécessaires pour évaluer les durées au Maroc.}}{Dini Meak   /   données   /   Oussama Essalhi}
+
+\slide{TRAÇABILITÉ}{Retrouver le code d’une expérience}{\shot{Git}{\topic{}{Git conserve les changements du code, des paramètres et des tests.}\topic{}{Les données privées et les exports volumineux restent hors du dépôt.}}}{Dini Meak   /   traçabilité   /   Oussama Essalhi}
+
+\slide{VERSIONNEMENT}{Retrouver les mêmes données avec DVC}{\shot{DVC-RustFS}{\topic{}{RustFS conserve les objets accessibles par le protocole S3.}\topic{}{Un dossier vide a récupéré les deux fichiers MENPS. Les empreintes SHA-256 concordent.}}}{Dini Meak   /   versionnement   /   Oussama Essalhi}
+
+\slide{PRÉPARATION}{Des écoles aux adresses exploitables}{\band{7 963 établissements}{Classeur du ministère marocain de l’Éducation nationale, juillet 2026. Source data.gov.ma, licence ODbL.}\band{7 594 adresses}{L’entrée est le texte latin de l’adresse. La cible est une des douze régions.}\band{Trois partitions}{5 315 exemples pour apprendre, 1 139 pour choisir, 1 140 pour évaluer. Le tirage est stratifié par région.}}{MENPS · Établissements publics primaires · data.gov.ma · ODbL 1.0}
+
+\slide{KNIME}{Douze régions présentes dans chaque partition}{\screen{KNIME-36}{\topic{}{Quatre nœuds exécutés lisent le CSV, filtrent les colonnes et retirent les doublons.}\topic{}{Les 36 couples distincts correspondent à 12 régions multipliées par 3 partitions.}}}{KNIME · Exécution graphique sur les données MENPS}
+
+\slide{ORANGE}{Pourquoi donner le même poids aux régions ?}{\shot{Orange-MENPS}{\topic{}{Les effectifs diffèrent sensiblement selon les régions.}\topic{}{Le F1 macro calcule un score par région, puis en fait la moyenne à poids égal.}}}{Dini Meak   /   orange   /   Oussama Essalhi}
+
+\slide{CLASSIFICATION}{Comment transformer une adresse en variables ?}{\band{Fragments}{Le texte est découpé en groupes de trois à cinq caractères. Deux orthographes proches partagent certains fragments.}\band{Pondération TF-IDF}{Un fragment fréquent dans une adresse mais rare dans le corpus reçoit davantage de poids.}\band{Décision LinearSVC}{Le modèle calcule une marge pour chaque région. La meilleure proposition reste modifiable.}}{Dini Meak   /   classification   /   Oussama Essalhi}
+
+\slide{MAROC}{LinearSVC arrive en tête sur la validation}{\meter{5 voisins}{4.693}{0,5866}{line!70!muted}\meter{Naive Bayes}{4.767}{0,5959}{line!70!muted}\meter{Logistique SGD}{5.087}{0,6359}{line!70!muted}\meter{LinearSVC · C = 1}{5.570}{0,6963}{line!70!muted}\meter{LinearSVC · C = 2}{5.577}{0,6971}{leaf}}{F1 macro sur 1 139 adresses • Même partition MENPS • Écart de 0,0008 entre les deux SVM}
+
+\slide{ÉVALUATION}{Que vaut la suggestion sur des adresses inédites ?}{\shot{MLflow-metriques}{\topic{}{Sur 1 140 adresses de test, le F1 macro atteint 0,6825 et l’exactitude 75,26~\%.}\topic{}{Après masquage, le F1 macro descend à 0,6531. Les indices textuels ont un effet mesurable.}}}{Dini Meak   /   évaluation   /   Oussama Essalhi}
+
+\slide{AUTOML}{Que proposent FLAML et H2O ?}{\shot{AutoML}{\topic{}{Prefect orchestre les deux essais sur une représentation réduite à 160 variables TF-IDF.}\topic{}{F1 macro de validation de 0,2129 pour FLAML et 0,3651 pour H2O.}}}{Essais limités à la validation · Aucun score de test AutoML}
+
+\slide{SHAP}{Pourquoi Casablanca-Settat ?}{\shot{SHAP}{\topic{}{Les fragments du nom Belyout contribuent à la décision pour cette adresse.}\topic{}{La référence de $-$0,93158 et les contributions de +1,25145 donnent une marge de 0,31986.}}}{Dini Meak   /   shap   /   Yousser Deraoui}
+
+\slide{LIME}{Une seconde lecture de la même adresse}{\shot{LIME}{\topic{}{LIME modifie localement le texte et ajuste une approximation sur 127 perturbations.}\topic{}{Le R² local de 0,9384 mesure la fidélité de cette approximation.}}}{Dini Meak   /   lime   /   Yousser Deraoui}
+
+\slide{DURÉE}{Quelles informations connaît-on au départ ?}{\band{Cible en minutes}{L’heure de dépose moins l’heure de prise en charge donne la durée observée. Les durées non positives sont écartées.}\band{Entrées au départ}{Zone de départ, zone de destination, heure et jour de la semaine.}\band{Fuites évitées}{L’heure de fin, la distance réellement parcourue, le prix final et le pourboire ne sont pas des entrées.}}{NYC TLC · Yellow Taxi · Premier trimestre 2024}
+
+\slide{PROTOCOLE}{Apprendre sur le passé, tester sur le futur}{\band{Janvier · 18 000 courses}{Apprentissage des transformations et des modèles.}\band{Février · 6 000 courses}{Choix du modèle selon la moyenne des écarts absolus en minutes, ou MAE.}\band{Mars · 6 000 courses}{Évaluation finale des candidats sur les mêmes observations, dans le même ordre.}}{30 000 observations · Partitions temporelles fixes}
+
+\slide{ORANGE}{Comparer visuellement les quatre méthodes}{\shot{Orange-NYC-validation}{\topic{}{Le widget de comparaison évalue les candidats sur février.}\topic{}{La forêt obtient la plus faible MAE dans cette expérience Orange.}}}{Orange · Validation de février · Prétraitements propres à chaque outil}
+
+\slide{RÉSULTATS}{La forêt réduit la MAE de 1,47 minute sur le test}{\centering\renewcommand{\arraystretch}{1.48}\begin{tabular*}{13.4cm}{@{\extracolsep{\fill}}lrr}
+  \textbf{Méthode}&\textbf{Validation}&\textbf{Test}\\\hline
+  Référence médiane &9,093&9,545\\
+  Régression linéaire&8,115&8,442\\
+  \textcolor{leaf}{\textbf{Forêt aléatoire}}&\textcolor{leaf}{\textbf{8,002}}&\textcolor{leaf}{\textbf{8,076}}\\
+  Gradient boosting&8,132&8,380\\\hline
+  \end{tabular*}}{Python · MAE en minutes · Modèle choisi en février et évalué en mars}
+
+\slide{LIMITES}{Une moyenne ne décrit pas tous les trajets}{\band{8,08 minutes}{Erreur absolue moyenne de la forêt sur les 6 000 courses de mars.}\band{5,34 minutes}{Erreur absolue médiane. Quelques erreurs de grande amplitude tirent la moyenne vers le haut.}\band{$-$1,82 minute}{Biais moyen. Les durées sont sous-estimées en moyenne dans cet échantillon.}}{NYC TLC · Les performances au Maroc restent à mesurer}
+
+\slide{MLFLOW}{Retrouver le modèle qui répond à une requête}{\shot{MLflow-registre}{\topic{}{Chaque expérience conserve paramètres, métriques et artefacts avec un identifiant.}\topic{}{Les modèles de région et de durée possèdent des registres séparés.}}}{Dini Meak   /   mlflow   /   Yousser Deraoui}
+
+\slide{DÉPLOIEMENT}{Reproduire les services avec Docker}{\shot{Docker}{\topic{}{Compose réunit le web, FastAPI et PostgreSQL avec PostGIS.}\topic{}{Les migrations Alembic préparent le schéma avant le démarrage de l’API.}}}{Dini Meak   /   déploiement   /   Yousser Deraoui}
+
+\slide{KUBERNETES}{Vérifier le service au-delà du conteneur}{\shot{Kubernetes}{\topic{}{Un Deployment local exécute le service MENPS. Un Service ClusterIP le rend joignable dans kind.}\topic{}{La requête de contrôle retourne la version 1, douze classes et Casablanca-Settat.}}}{Cluster local kind · Seul le service MENPS est déployé dans Kubernetes}
+
+\slide{CI/CD}{Bloquer le déploiement si un contrôle échoue}{\shot{CI-CD}{\topic{}{Validation TypeScript, Expo, web, modèles, règles Prometheus et tests FastAPI.}\topic{}{23 tests API réussis sur PostGIS isolé. Le déploiement local suit ces contrôles.}}}{Exécution locale · Aucune exécution distante de GitHub Actions revendiquée}
+
+\slide{SUPERVISION}{Quand pouvons-nous parler de dérive ?}{\shot{Monitoring}{\topic{}{Prometheus suit disponibilité, latence au 95e percentile et erreurs serveur.}\topic{}{La fenêtre NYC contient 2 prédictions pour un minimum de 200. Le PSI reste indisponible.}}}{Règles testées avec des signaux synthétiques · Aucune conclusion sur la dérive réelle}
+
+\slide{RETOUR ARRIÈRE}{Refuser un candidat et rétablir la version précédente}{\shot{Rollback}{\topic{}{Le laboratoire refuse Naive Bayes, dont le F1 macro de 0,5959 reste sous le seuil fixé à 0,65.}\topic{}{L’alias passe de la version 5 à la 6, puis revient à la 5. Le service est interrogé après chaque étape.}}}{Registre de laboratoire isolé · Version principale conservée}
+
+\slide{CONCLUSION}{Un pilote local pour mesurer la suite}{\band{Démontré}{Une course simulée de bout en bout, des places solidaires et deux expériences reproductibles.}\band{À vérifier}{Essais sur téléphones physiques, qualité des traductions et coupures réseau en pleine réservation.}\band{À mesurer}{Collecter des durées consenties à Rabat–Salé, exclure les simulations et comparer le futur modèle au routage.}}{Dini Meak   /   EMSI   /   Questions du jury}

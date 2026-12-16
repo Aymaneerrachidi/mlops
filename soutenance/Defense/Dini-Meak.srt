@@ -1,0 +1,60 @@
+1
+00:00:00,400 --> 00:00:09,830
+Bienvenue dans Dini Meak. Pour rejoindre Rabat depuis Salé, le passager choisit sa gare de
+départ, puis sa destination.
+
+2
+00:00:10,480 --> 00:00:20,030
+La carte trace le parcours. Voiture, taxi et moto ont des estimations différentes, selon les
+règles du service.
+
+3
+00:00:20,680 --> 00:00:29,590
+Le serveur calcule une estimation de trente-deux dirhams et vingt-quatre centimes. Le devis a
+une durée de validité.
+
+4
+00:00:30,240 --> 00:00:39,990
+La demande est envoyée. Les offres présentent le véhicule et le conducteur. Tous les profils
+de cette séquence sont simulés.
+
+5
+00:00:40,640 --> 00:00:51,310
+Le passager choisit Nabil. La voiture avance vers le point de rendez-vous. Pour cette
+démonstration, le déplacement est accéléré.
+
+6
+00:00:51,960 --> 00:00:59,990
+À son arrivée, le conducteur attend. Le passager confirme qu’il est à bord pour commencer la
+course.
+
+7
+00:01:00,640 --> 00:01:08,990
+La destination devient le point de référence. La distance restante et l’heure prévue évoluent
+pendant le trajet.
+
+8
+00:01:09,640 --> 00:01:18,470
+À destination, le passager peut noter la course et consulter son récapitulatif. Aucun paiement
+réel n’a lieu.
+
+9
+00:01:19,120 --> 00:01:27,630
+Un étudiant vérifié peut demander un trajet vers son campus, ou consulter les places offertes
+par des conducteurs volontaires.
+
+10
+00:01:28,280 --> 00:01:38,270
+Ici, deux places sont encore libres. L’étudiant peut en demander une. Le conducteur doit
+ensuite donner son accord.
+
+11
+00:01:38,920 --> 00:01:48,430
+Dans son espace, le conducteur publie ses départs et décide de chaque demande. Le serveur
+contrôle les places restantes.
+
+12
+00:01:49,080 --> 00:01:58,550
+Enfin, le tableau de bord regroupe les réservations et les contrôles. Les trajets simulés
+restent séparés des données du pilote.
+
