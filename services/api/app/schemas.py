@@ -7,6 +7,8 @@ from .models import Role
 
 
 class RegisterIn(BaseModel):
+    invitation: str | None = Field(default=None, max_length=64)
+    pilot_consent: bool = False
     email: EmailStr
     password: str = Field(min_length=12, max_length=128)
     full_name: str = Field(min_length=2, max_length=120)
@@ -28,6 +30,7 @@ class ProfilePatch(BaseModel):
 
 
 class UserOut(BaseModel):
+    private_pilot: bool = False
     id: UUID
     email: EmailStr
     full_name: str

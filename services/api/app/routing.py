@@ -1,4 +1,23 @@
 from typing import Any
+from threading import Lock
+from time import monotonic, sleep
+
+_gate = Lock()
+_next_request = 0.0
+
+
+def pace_demo_server(endpoint: str):
+    global _next_request
+    if endpoint != "https://router.project-osrm.org":
+        return
+    with _gate:
+        delay = _next_request - monotonic()
+        if delay > 3:
+            raise HTTPException(503, "Routeur occupé, réessayez dans quelques secondes")
+        _next_request = max(monotonic(), _next_request) + 1.05
+    if delay > 0:
+        sleep(delay)
+
 
 import httpx
 from fastapi import HTTPException
@@ -6,9 +25,12 @@ from fastapi import HTTPException
 from .config import settings
 
 
-def calculate_route(origin_lat: float, origin_lon: float, destination_lat: float, destination_lon: float) -> dict[str, Any]:
+def calculate_route(origin_lat: float, origin_lon: float, destination_lat: float, destination_lon: float, stops=()) -> dict[str, Any]:
     endpoint = settings().osrm_base_url.rstrip("/")
-    url = f"{endpoint}/route/v1/driving/{origin_lon},{origin_lat};{destination_lon},{destination_lat}"
+    pace_demo_server(endpoint)
+    points = [f"{origin_lon},{origin_lat}", *(f"{s.longitude},{s.latitude}" for s in stops),
+              f"{destination_lon},{destination_lat}"]
+    url = endpoint + "/route/v1/driving/" + ";".join(points)
     try:
         response = httpx.get(url, params={"overview": "full", "geometries": "geojson", "steps": "true"},
                              headers={"User-Agent": "DiniMeak-UniversityPilot/0.1"}, timeout=12)

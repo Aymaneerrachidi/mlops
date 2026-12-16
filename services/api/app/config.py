@@ -4,6 +4,8 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
+    private_pilot: bool = False
+    assignment_mode: str = "direct"
     database_url: str
     jwt_secret: str
     cors_origins: str = "http://localhost:5173"
@@ -22,4 +24,6 @@ def settings() -> Settings:
     value = Settings()
     if value.jwt_secret.startswith("CHANGE_ME") or len(value.jwt_secret) < 32:
         raise RuntimeError("JWT_SECRET must be replaced with at least 32 characters")
+    if value.assignment_mode != "direct":
+        raise RuntimeError("Only direct assignment is supported")
     return value

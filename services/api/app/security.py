@@ -15,7 +15,7 @@ password_hash = PasswordHash.recommended()
 
 
 def public_user(user: User) -> UserOut:
-    return UserOut(id=user.id, email=user.email, full_name=user.full_name, phone=user.phone,
+    return UserOut(private_pilot=settings().private_pilot, id=user.id, email=user.email, full_name=user.full_name, phone=user.phone,
                    roles=sorted((item.role for item in user.roles), key=lambda r: r.value),
                    is_active=user.is_active, is_simulated=user.is_simulated, created_at=user.created_at)
 

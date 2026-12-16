@@ -1,0 +1,47 @@
+rule_files: [alerts.yml]
+evaluation_interval: 1m
+tests:
+  - interval: 1m
+    input_series:
+      - series: 'up{job="dini_api"}'
+        values: '1 0 0 1'
+      - series: 'dini_monitoring_database_available'
+        values: '1 0 0 1'
+      - series: 'dini_model_input_psi'
+        values: '0.21+0x6 0.1'
+      - series: 'dini_api_requests_total{status="500"}'
+        values: '0+10x7'
+      - series: 'dini_api_requests_total{status="200"}'
+        values: '0+90x7'
+      - series: 'dini_api_request_duration_seconds_bucket{le="2"}'
+        values: '0+50x7'
+      - series: 'dini_api_request_duration_seconds_bucket{le="5"}'
+        values: '0+100x7'
+      - series: 'dini_api_request_duration_seconds_bucket{le="+Inf"}'
+        values: '0+100x7'
+    alert_rule_test:
+      - eval_time: 1m
+        alertname: DiniApiUnavailable
+        exp_alerts: []
+      - eval_time: 2m
+        alertname: DiniApiUnavailable
+        exp_alerts:
+          - exp_labels: {job: dini_api}
+      - eval_time: 3m
+        alertname: DiniApiUnavailable
+        exp_alerts: []
+      - eval_time: 2m
+        alertname: DiniMonitoringDatabaseUnavailable
+        exp_alerts: [{}]
+      - eval_time: 5m
+        alertname: DiniNycInputDrift
+        exp_alerts: [{}]
+      - eval_time: 7m
+        alertname: DiniNycInputDrift
+        exp_alerts: []
+      - eval_time: 6m
+        alertname: DiniApiHighErrorRate
+        exp_alerts: [{}]
+      - eval_time: 6m
+        alertname: DiniApiHighLatency
+        exp_alerts: [{}]

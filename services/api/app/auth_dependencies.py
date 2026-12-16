@@ -35,8 +35,9 @@ def current_user(credentials: HTTPAuthorizationCredentials | None = Depends(bear
         user = load_user(db, user_id)
     except (jwt.PyJWTError, ValueError, KeyError):
         raise HTTPException(status_code=401, detail="Session invalide") from None
-    if user is None or not user.is_active:
+    if user is None or not user.is_active or (settings().private_pilot and user.is_simulated):
         raise HTTPException(status_code=401, detail="Session invalide")
+    db.info["actor"] = user.id
     return user
 
 

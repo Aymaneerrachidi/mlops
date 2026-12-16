@@ -17,7 +17,35 @@ class Role(str, enum.Enum):
     admin = "admin"
 
 
+class PilotInvitation(Base):
+    __tablename__ = "pilot_invitations"
+    digest: Mapped[str] = mapped_column(String(64), primary_key=True)
+    allows_driver: Mapped[bool] = mapped_column(Boolean)
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    used_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+
+
+class Card(Base):
+    __tablename__ = "verification_cards"
+    owner = mapped_column(UUID(as_uuid=True), ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    purpose = mapped_column(String(16), primary_key=True)
+    digest = mapped_column(String(64), nullable=False, unique=True)
+    subject = mapped_column(UUID(as_uuid=True), nullable=True)
+    expires = mapped_column(DateTime(timezone=True), nullable=False)
+
+
 class User(Base):
+    avatar = mapped_column(Text, nullable=True, deferred=True)
+    demo_key = mapped_column(String(48), nullable=True, unique=True)
+    campus_request = mapped_column(JSONB(none_as_null=True), nullable=True)
+    student_pass = mapped_column(JSONB, nullable=True)
+    student_proof = mapped_column(Text, nullable=True, deferred=True)
+    preferences = mapped_column(JSONB, server_default='{}', nullable=False)
+    community = mapped_column(String(80), nullable=True)
+    device_token = mapped_column(String(200), nullable=True)
+    places = mapped_column(JSONB, server_default='{}', nullable=False)
+    reset_hash = mapped_column(String(64), nullable=True)
+    reset_until = mapped_column(DateTime(timezone=True), nullable=True)
     __tablename__ = "users"
     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
     email: Mapped[str] = mapped_column(String(320), unique=True, index=True)
@@ -50,6 +78,7 @@ class RefreshSession(Base):
 
 
 class Vehicle(Base):
+    category = mapped_column(String(16), server_default='voiture', nullable=False)
     __tablename__ = "vehicles"
     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
     driver_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
@@ -83,6 +112,7 @@ class PricingParameters(Base):
 
 
 class RideQuote(Base):
+    options = mapped_column(JSONB, server_default='{}', nullable=False)
     __tablename__ = "ride_quotes"
     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
     passenger_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
@@ -109,6 +139,15 @@ class RideQuote(Base):
 
 
 class Ride(Base):
+    demo_mode = mapped_column(String(16), nullable=True)
+    trusted = mapped_column(String(36), nullable=True)
+    scheduled_at = mapped_column(DateTime(timezone=True), nullable=True)
+    paid_at = mapped_column(DateTime(timezone=True), nullable=True)
+    attempts = mapped_column(Integer, server_default='0', nullable=False)
+    sharing = mapped_column(String(64), nullable=True)
+    share_until = mapped_column(DateTime(timezone=True), nullable=True)
+    tracking = mapped_column(JSONB, nullable=True)
+    declined = mapped_column(JSONB, server_default='[]', nullable=False)
     __tablename__ = "rides"
     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
     quote_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("ride_quotes.id"), unique=True)
@@ -137,7 +176,30 @@ class RideEvent(Base):
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), server_default=func.now())
 
 
+class CampusCircle(Base):
+    __tablename__ = "campus_circles"
+    id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    fingerprint: Mapped[str] = mapped_column(String(64), unique=True)
+    origin: Mapped[dict] = mapped_column(JSONB)
+    campus: Mapped[dict] = mapped_column(JSONB)
+    dates: Mapped[list] = mapped_column(JSONB)
+    simulated: Mapped[bool] = mapped_column(Boolean)
+    ends_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), index=True)
+
+
+class CircleMember(Base):
+    __tablename__ = "campus_members"
+    circle_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("campus_circles.id", ondelete="CASCADE"), primary_key=True)
+    user_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), primary_key=True, index=True)
+    volunteer: Mapped[bool] = mapped_column(Boolean)
+
+
 class CarpoolTrip(Base):
+    circle_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("campus_circles.id", ondelete="SET NULL"), index=True)
+    student_only = mapped_column(Boolean, server_default="false", nullable=False)
+    community = mapped_column(String(80), nullable=True)
+    series = mapped_column(String(36), nullable=True)
+    stops = mapped_column(JSONB, server_default='[]', nullable=False)
     __tablename__ = "carpool_trips"
     __table_args__ = (UniqueConstraint("driver_id", "vehicle_id", "departure_at", name="uq_carpool_driver_vehicle_departure"),)
     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
@@ -165,6 +227,8 @@ class CarpoolTrip(Base):
 
 
 class CarpoolBooking(Base):
+    quantity = mapped_column(Integer, server_default='1', nullable=False)
+    paid_at = mapped_column(DateTime(timezone=True), nullable=True)
     __tablename__ = "carpool_bookings"
     __table_args__ = (UniqueConstraint("trip_id", "passenger_id"),)
     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
@@ -189,6 +253,7 @@ class CarpoolEvent(Base):
 
 
 class BookingMessage(Base):
+    nonce = mapped_column(String(80), nullable=True)
     __tablename__ = "booking_messages"
     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
     ride_id: Mapped[uuid.UUID | None] = mapped_column(ForeignKey("rides.id", ondelete="CASCADE"), nullable=True, index=True)
@@ -200,6 +265,7 @@ class BookingMessage(Base):
 
 
 class Notification(Base):
+    push_state = mapped_column(String(24), nullable=True)
     __tablename__ = "notifications"
     id: Mapped[uuid.UUID] = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
     user_id: Mapped[uuid.UUID] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
@@ -262,3 +328,21 @@ class ModelPrediction(Base):
     actual_kind: Mapped[str | None] = mapped_column(String(20), nullable=True)
     actual_source_note: Mapped[str | None] = mapped_column(String(240), nullable=True)
     observed_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+
+
+class Ticket(Base):
+    __tablename__ = "tickets"
+    id = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    owner = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), nullable=False)
+    subject = mapped_column(String(30), nullable=False)
+    body = mapped_column(String(1500), nullable=False)
+    answer = mapped_column(String(1500))
+    created_at = mapped_column(DateTime(timezone=True), server_default=func.now())
+
+
+class Audit(Base):
+    __tablename__ = "admin_audit"
+    id = mapped_column(UUID(as_uuid=True), primary_key=True, default=uuid.uuid4)
+    actor = mapped_column(UUID(as_uuid=True), nullable=False)
+    action = mapped_column(String(250), nullable=False)
+    created_at = mapped_column(DateTime(timezone=True), server_default=func.now())

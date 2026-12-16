@@ -111,3 +111,37 @@ def estimate(data: EstimateIn, user: User = Depends(current_user), db: Session =
             "fallback_reason": fallback_reason,
             "explanation": {"method": "one_feature_at_a_time_reference_replacement" if changes else "constant_median",
                             "additive": False, "feature_changes": changes}}
+
+
+class RegionIn(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    address: str = Field(min_length=4, max_length=160)
+
+
+def predict_region(address: str):
+    import re
+    import unicodedata
+    plain = unicodedata.normalize("NFKD", address.lower()).encode("ascii", "ignore").decode()
+    text = " ".join(re.findall("[a-z0-9]+", plain))
+    if len(text) < 4 or not re.search("[a-z]{3}", text):
+        raise HTTPException(422, "Saisissez une adresse en caractères latins")
+    path = SERVING / "men" / "region.joblib"
+    try:
+        info = json.loads(path.with_name("candidate.json").read_text())
+        model = load_verified(str(path), info["sha256"], path.stat().st_mtime_ns)
+        x = model[0].transform([text])
+        scores = model[-1].decision_function(x)[0]
+        k = int(scores.argmax())
+        terms = model[0].get_feature_names_out()
+        weights = x.data * model[-1].coef_[k, x.indices]
+        evidence = [{"fragment": str(terms[x.indices[i]]), "weight": round(float(weights[i]), 5)}
+                    for i in weights.argsort()[::-1][:4] if weights[i] > 0]
+        return {"domain": "MENPS_2026", "version": info["version"], "experimental": True,
+                "region": str(model.classes_[k]) if evidence else None, "evidence": evidence}
+    except Exception as exc:
+        raise HTTPException(503, "Modèle régional indisponible") from exc
+
+
+@router.post("/region")
+def region(data: RegionIn, user: User = Depends(current_user)):
+    return predict_region(data.address)

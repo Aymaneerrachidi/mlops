@@ -20,9 +20,19 @@ def test_nyc_model_version_explanation_and_explicit_fallback(tmp_path, monkeypat
     headers = {"Authorization": f"Bearer {response.json()['access_token']}"}
     for name in ("metadata.json", "model.joblib", "fallback.joblib"):
         shutil.copy2(ml_inference.SERVING / name, tmp_path / name)
+    snapshot = ml_inference.SERVING / "men"
     monkeypatch.setattr(ml_inference, "SERVING", tmp_path)
     payload = {"pickup_zone_id": 161, "dropoff_zone_id": 236, "pickup_at_utc": "2024-03-15T16:00:00Z"}
     try:
+        address = {"address": "02 rue ait baha commune sidi belyout"}
+        assert client.post("/ml/region", json=address).status_code == 401
+        assert client.post("/ml/region", json=address, headers=headers).status_code == 503
+        shutil.copytree(snapshot, tmp_path / "men")
+        result = client.post("/ml/region", json=address, headers=headers).json()
+        assert result["region"] == "Casablanca-Settat" and result["evidence"]
+        assert client.post("/ml/region", json={"address":"الرباط"}, headers=headers).status_code == 422
+        (tmp_path / "men/region.joblib").write_bytes(b"invalid")
+        assert client.post("/ml/region", json=address, headers=headers).status_code == 503
         normal = client.post("/ml/nyc-duration/estimate", json=payload, headers=headers)
         assert normal.status_code == 200, normal.text
         result = normal.json()

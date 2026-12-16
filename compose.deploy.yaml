@@ -20,9 +20,18 @@ services:
       context: .
       dockerfile: services/api/Dockerfile
     environment: &api_env
+      REQUIRE_VERIFIED_DRIVERS: ${REQUIRE_VERIFIED_DRIVERS:-false}
+      EXPO_PUSH_ENABLED: ${EXPO_PUSH_ENABLED:-false}
+      EXPO_ACCESS_TOKEN: ${EXPO_ACCESS_TOKEN:-}
       DATABASE_URL: postgresql+psycopg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
       JWT_SECRET: ${JWT_SECRET:?Run scripts/init-env.ps1}
       CORS_ORIGINS: ${CORS_ORIGINS:?Run scripts/init-env.ps1}
+      ASSIGNMENT_MODE: ${ASSIGNMENT_MODE:-direct}
+      PHOTON_URL: ${PHOTON_URL:-https://photon.komoot.io}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_FROM: ${SMTP_FROM:-}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
       OSRM_BASE_URL: ${OSRM_BASE_URL:-https://router.project-osrm.org}
     command: ["alembic", "upgrade", "head"]
     depends_on:

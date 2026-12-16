@@ -10,6 +10,7 @@ from sqlalchemy.exc import IntegrityError
 from sqlalchemy.orm import Session
 
 from .auth_dependencies import current_user
+from .config import settings
 from .db import get_db
 from .models import (BookingMessage, CarpoolBooking, CarpoolRating, CarpoolTrip, Notification,
                      Ride, RideQuote, RideRating, Role, User)
@@ -18,6 +19,7 @@ router = APIRouter(tags=["Suivi et échanges"])
 
 
 class MessageIn(BaseModel):
+    nonce: str | None = Field(None, min_length=8, max_length=80)
     model_config = ConfigDict(extra="forbid")
     body: str = Field(min_length=1, max_length=2000)
 
@@ -68,13 +70,24 @@ def messages(kind: Literal["ride", "carpool"], booking_id: uuid.UUID,
 @router.post("/conversations/{kind}/{booking_id}/messages", status_code=201)
 def send_message(kind: Literal["ride", "carpool"], booking_id: uuid.UUID, data: MessageIn,
                  user: User = Depends(current_user), db: Session = Depends(get_db)):
+    from .access import blocked
     booking, recipient, _ = conversation(db, kind, booking_id, user)
+    if blocked(db, user.id, recipient):
+        raise HTTPException(403, "Messagerie bloquée")
     if booking.status in ("cancelled", "refused"):
         raise HTTPException(409, "Conversation fermée")
     body = data.body.strip()
     if not body:
         raise HTTPException(422, "Message vide")
-    item = BookingMessage(sender_id=user.id, recipient_id=recipient, body=body,
+    if data.nonce:
+        db.scalar(select(User.id).where(User.id == user.id).with_for_update())
+        previous = db.scalar(select(BookingMessage).where(BookingMessage.sender_id == user.id,
+                             BookingMessage.nonce == data.nonce))
+        if previous:
+            if booking_id not in (previous.ride_id, previous.carpool_booking_id) or previous.body != body:
+                raise HTTPException(409, "Identifiant déjà utilisé")
+            return message_out(previous)
+    item = BookingMessage(nonce=data.nonce, sender_id=user.id, recipient_id=recipient, body=body,
                           ride_id=booking_id if kind == "ride" else None,
                           carpool_booking_id=booking_id if kind == "carpool" else None)
     db.add(item)
@@ -162,11 +175,11 @@ def ride_receipt(ride_id: uuid.UUID, user: User = Depends(current_user), db: Ses
         raise HTTPException(409, "Récapitulatif disponible après la course")
     quote = db.get(RideQuote, ride.quote_id)
     return {"reference": str(ride.id), "kind": "ride_summary_not_payment_receipt",
-            "payment_status": "not_recorded", "currency": "MAD", "completed_at": ride.completed_at.isoformat(),
+            "payment_status": "cash_received" if ride.paid_at else "not_recorded", "currency": "MAD", "completed_at": ride.completed_at.isoformat(),
             "origin": quote.origin_label, "destination": quote.destination_label,
             "pricing_version": quote.pricing_version, "base_mad": float(quote.base_mad),
             "distance_mad": float(quote.distance_mad), "duration_mad": float(quote.duration_mad),
-            "total_estimated_mad": float(quote.total_mad), "note": "Montant du devis estimatif, non officiel ; aucun paiement attesté."}
+            "total_estimated_mad": float(quote.total_mad), "note": "Essai privé gratuit. Montant indicatif, rien à payer." if settings().private_pilot else "Espèces reçues selon le conducteur" if ride.paid_at else "Montant du devis estimatif, non officiel ; aucun paiement attesté."}
 
 
 @router.get("/carpool-bookings/{booking_id}/receipt")
@@ -180,10 +193,10 @@ def carpool_receipt(booking_id: uuid.UUID, user: User = Depends(current_user), d
     if booking.status not in ("accepted", "completed") or trip.status not in ("published", "completed"):
         raise HTTPException(409, "Récapitulatif indisponible")
     return {"reference": str(booking.id), "kind": "carpool_booking_summary_not_payment_receipt",
-            "payment_status": "not_recorded", "currency": "MAD", "departure_at": trip.departure_at.isoformat(),
+            "payment_status": "cash_received" if booking.paid_at else "not_recorded", "currency": "MAD", "departure_at": trip.departure_at.isoformat(),
             "origin": trip.origin_label, "destination": trip.destination_label,
-            "share_rule_version": trip.share_rule_version, "contribution_mad": float(trip.contribution_mad),
-            "note": "Contribution proposée ; trajet déclaré terminé par le conducteur sans vérification indépendante ; aucun paiement attesté." if trip.status == "completed" else
+            "share_rule_version": trip.share_rule_version, "contribution_mad": float(trip.contribution_mad)*booking.quantity,
+            "note": "Essai privé gratuit. Montant indicatif, rien à payer." if settings().private_pilot else "Espèces reçues selon le conducteur" if booking.paid_at else "Contribution proposée ; trajet déclaré terminé par le conducteur sans vérification indépendante ; aucun paiement attesté." if trip.status == "completed" else
                     "Contribution proposée par le conducteur ; aucun paiement ni trajet effectué attesté."}
 
 

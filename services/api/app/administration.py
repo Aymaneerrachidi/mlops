@@ -139,9 +139,10 @@ def reservations(_: User = Depends(require_role(Role.admin)), db: Session = Depe
 
 @router.get("/indicators")
 def indicators(_: User = Depends(require_role(Role.admin)), db: Session = Depends(get_db)):
+    from .local_evaluation import readiness
     ride_counts = dict(db.execute(select(Ride.status, func.count()).group_by(Ride.status)).all())
     booking_counts = dict(db.execute(select(CarpoolBooking.status, func.count()).group_by(CarpoolBooking.status)).all())
-    return {"users": db.scalar(select(func.count()).select_from(User)),
+    return {"study": readiness(db), "users": db.scalar(select(func.count()).select_from(User).where(User.demo_key.is_(None))),
             "vehicles": db.scalar(select(func.count()).select_from(Vehicle)),
             "carpool_trips": db.scalar(select(func.count()).select_from(CarpoolTrip)),
             "fuel_readings": db.scalar(select(func.count()).select_from(FuelReading)),

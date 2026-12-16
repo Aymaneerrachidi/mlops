@@ -39,6 +39,27 @@ def test_carpool_search_seats_retries_and_cancellation():
                    "departure_local": departure.strftime("%Y-%m-%dT%H:%M"), "seats": 1,
                    "vehicle_id": str(vehicle_id), "estimated_cost_mad": "60.00",
                    "contribution_mad": "30.00", "conditions": "Point de rencontre indiqué"}
+        weekly = {**payload, "weeks": 3, "departure_local": (departure+timedelta(days=7)).strftime("%Y-%m-%dT%H:%M")}
+        assert client.post("/carpools", headers=driver, json={**weekly, "community_only": True}).status_code == 403
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            responses = list(pool.map(lambda _: client.post("/carpools", headers=driver, json=weekly), range(2)))
+        assert sorted(r.status_code for r in responses) == [200,201]
+        assert len({r.json()["series"] for r in responses}) == 1
+        days = responses[0].json()["departures"]
+        assert len(days) == 3
+        assert all(datetime.fromisoformat(t).astimezone(ZoneInfo("Africa/Casablanca")).hour == 12 for t in days)
+        assert client.post("/carpools", headers=driver, json={**payload, "weeks": 2}).status_code == 409
+        assert len(client.get("/carpools/mine", headers=driver).json()) == 3
+        series_path = "/carpools/"+responses[0].json()["id"]+"/series"
+        choices = client.get(series_path,headers=passenger_a).json()
+        assert len(choices)==3
+        series_request = {"quantity":1,"trips":[t["id"] for t in choices]}
+        assert client.post(series_path,headers=passenger_b,json={**series_request,"quantity":2}).status_code==409
+        assert not client.get("/carpools/bookings/mine",headers=passenger_b).json()
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            sent = list(pool.map(lambda _:client.post(series_path,headers=passenger_a,json=series_request),range(2)))
+        assert sorted(r.status_code for r in sent)==[200,201]
+        assert len(client.get("/carpools/bookings/mine",headers=passenger_a).json())==3
         too_high = {**payload, "contribution_mad": "30.01"}
         assert client.post("/carpools", headers=driver, json=too_high).status_code == 422
         assert client.post("/carpools", headers=passenger_a, json=payload).status_code == 403

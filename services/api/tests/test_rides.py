@@ -51,12 +51,24 @@ def test_ride_flow_and_single_acceptance(monkeypatch):
             "destination": {"label": "Arrivée test", "latitude": 34.04, "longitude": -6.80, "source": "simulated"}})
         assert quote_response.status_code == 201, quote_response.text
         quote = quote_response.json()
+        payload = {k: quote[k] for k in ("origin", "destination")}
+        compare = client.post("/quotes/compare", headers=passenger, json=payload)
+        assert compare.json() == {"voiture": 32.51, "taxi": 13.60, "moto": 18.97}
+        assert client.post("/quotes/compare", headers=driver_a, json=payload).status_code == 403
+        assert client.post("/quotes/compare", headers=passenger, json={**payload, "total_mad": 1}).status_code == 422
+        with SessionLocal() as db:
+            assert len(db.scalars(select(RideQuote).where(RideQuote.passenger_id == uuid.UUID(passenger_id))).all()) == 1
         assert quote["pricing"] == {"version": "demo-2026-12-v1", "base_mad": 8.0,
-            "distance_mad": 12.0, "duration_mad": 5.0, "total_mad": 25.0,
+            "distance_mad": 19.51, "duration_mad": 5.0, "total_mad": 32.51,
             "currency": "MAD", "kind": "non_official_estimate"}
         assert quote["route"]["kind"] == "calculated_osm_osrm"
         assert client.post("/rides", headers=passenger, json={"quote_id": quote["id"], "total_mad": 1}).status_code == 422
-        ride_response = client.post("/rides", headers=passenger, json={"quote_id": quote["id"]})
+        assert client.post("/daily/contacts",headers=passenger,json={"trusted":outsider_id}).is_success
+        arrival = {"quote":quote["id"], "arrival_local":"2099-10-02T12:00"}
+        assert client.post("/daily/leave",headers=outsider,json=arrival).status_code == 404
+        assert client.post("/daily/leave",headers=passenger,json=arrival).is_success
+        ride_response = client.post("/rides", headers=passenger, json={"quote_id": quote["id"],"landmark":"Porte nord"})
+        assert ride_response.json()["quote"]["options"]["landmark"] == "Porte nord"
         assert ride_response.status_code == 201, ride_response.text
         ride_id = ride_response.json()["id"]
         assert client.post("/rides", headers=passenger, json={"quote_id": quote["id"]}).status_code == 409
@@ -71,10 +83,39 @@ def test_ride_flow_and_single_acceptance(monkeypatch):
         assert sorted(result.status_code for result in results) == [200, 409], [result.text for result in results]
         winner = driver_a if results[0].status_code == 200 else driver_b
         loser = driver_b if winner is driver_a else driver_a
+        path = f"/rides/{ride_id}"
+        assert client.post(path + "/position", headers=loser, json=payload["origin"]).status_code == 403
+        assert client.post(path + "/position", headers=winner, json=payload["origin"]).is_success
+        assert client.post(path + "/sharing/share", headers=outsider).status_code == 403
+        old = client.post(path + "/sharing/share", headers=passenger).json()
+        share = client.post(path + "/sharing/share", headers=passenger).json()
+        assert client.post("/shared", json=old).status_code == 404
+        state = next(r for r in client.get("/rides",headers=passenger).json() if r["id"]==ride_id)
+        assert state["link_until"] and state["trusted_tracking"]
+        assert client.post(path+"/position/stop",headers=loser).status_code==403
+        assert client.post(path+"/position/stop",headers=winner).status_code==204
+        assert client.post("/shared",json=share).json()["position"] is None
+        assert client.post(path + "/position", headers=winner, json=payload["origin"]).is_success
+        assert client.post("/shared", json=share).json()["position"]["latitude"] == 34.02
+        assert client.get("/daily",headers=outsider).json()["following"][0]["position"]["latitude"] == 34.02
+        assert client.get("/daily",headers=loser).json()["following"] == []
+        with SessionLocal() as db:
+            tracked = db.get(Ride, uuid.UUID(ride_id))
+            tracked.tracking = {**tracked.tracking, "at": (datetime.now(timezone.utc)-timedelta(seconds=65)).isoformat()}
+            db.commit()
+        assert client.post("/shared", json=share).json()["position"] is None
+        assert client.get(path, headers=passenger).json()["tracking"] is None
+        assert client.post(path + "/sharing/revoke", headers=passenger).is_success
+        assert client.post("/shared", json=share).status_code == 404
+        state = next(r for r in client.get("/rides",headers=passenger).json() if r["id"]==ride_id)
+        assert state["link_until"] is None and not state["trusted_tracking"]
+        assert client.get("/daily",headers=outsider).json()["following"] == []
         assert client.post(f"/rides/{ride_id}/start", headers=winner, json={}).status_code == 409
         assert client.post(f"/rides/{ride_id}/arrive", headers=loser, json={}).status_code == 403
         assert client.post(f"/rides/{ride_id}/arrive", headers=winner, json={}).status_code == 200
-        assert client.post(f"/rides/{ride_id}/start", headers=winner, json={}).status_code == 200
+        assert client.get(f"/rides/{ride_id}/pin", headers=winner).status_code == 403
+        assert client.post(f"/rides/{ride_id}/start", headers=winner, json={}).status_code == 422
+        assert client.post(f"/rides/{ride_id}/start", headers=winner, json={"pin": client.get(f"/rides/{ride_id}/pin", headers=passenger).json()["pin"]}).status_code == 200
         assert client.post(f"/rides/{ride_id}/cancel", headers=passenger, json={"reason": "Test"}).status_code == 403
         completed = client.post(f"/rides/{ride_id}/complete", headers=winner, json={})
         assert completed.status_code == 200
@@ -86,7 +127,16 @@ def test_ride_flow_and_single_acceptance(monkeypatch):
         extra_quote = client.post("/quotes", headers=passenger, json={
             "origin": {"label": "Départ test", "latitude": 34.02, "longitude": -6.84, "source": "simulated"},
             "destination": {"label": "Arrivée test", "latitude": 34.04, "longitude": -6.80, "source": "simulated"}}).json()
-        cancel_ride = client.post("/rides", headers=passenger, json={"quote_id": extra_quote["id"]}).json()
+        body = {"quote_id": extra_quote["id"], "departure_local": "2001-01-01T09:00"}
+        assert client.post("/rides", headers=passenger, json=body).status_code == 422
+        body["departure_local"] = (datetime.now(timezone.utc)+timedelta(days=2)).strftime("%Y-%m-%dT09:00")
+        cancel_ride = client.post("/rides", headers=passenger, json=body).json()
+        assert cancel_ride["scheduled_at"]
+        path = f"/rides/{cancel_ride['id']}"
+        assert client.post(path+"/accept", headers=loser, json={}).status_code == 409
+        change = {"departure_local": body["departure_local"].replace("09:00","10:00")}
+        assert client.post(path+"/schedule", headers=outsider, json=change).status_code == 403
+        assert client.post(path+"/schedule", headers=passenger, json=change).status_code == 200
         cancelled = client.post(f"/rides/{cancel_ride['id']}/cancel", headers=passenger, json={"reason": "Changement de plan"})
         assert cancelled.status_code == 200
         assert cancelled.json()["status"] == "cancelled"

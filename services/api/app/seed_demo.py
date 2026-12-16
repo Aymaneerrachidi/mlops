@@ -15,12 +15,15 @@ from .security import password_hash
 
 
 def seed() -> None:
+    from .config import settings
+    if settings().private_pilot:
+        raise RuntimeError("Données simulées interdites en pilote privé")
     output = Path(os.environ.get("DEMO_CREDENTIALS_PATH", "demo-private/credentials.json"))
     output.parent.mkdir(parents=True, exist_ok=True)
     if output.exists():
         credentials = json.loads(output.read_text(encoding="utf-8"))
     else:
-        credentials = {role: {"email": f"demo-{role}@dini.invalid", "password": secrets.token_urlsafe(24)}
+        credentials = {role: {"email": f"demo-{role}@example.com", "password": secrets.token_urlsafe(24)}
                        for role in ("passenger", "driver", "admin", "dual")}
         fd = os.open(output, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
         with os.fdopen(fd, "w", encoding="utf-8") as stream:
@@ -59,7 +62,7 @@ def seed() -> None:
                                       is_available=True, latitude=Decimal("34.020882"),
                                       longitude=Decimal("-6.841650"), position_source="simulated"))
         future = db.scalar(select(CarpoolTrip).where(CarpoolTrip.driver_id == driver.id,
-                                                    CarpoolTrip.status == "open",
+                                                    CarpoolTrip.status == "published",
                                                     CarpoolTrip.departure_at > datetime.now(timezone.utc)))
         if future is None:
             db.add(CarpoolTrip(driver_id=driver.id, vehicle_id=vehicle.id,
@@ -70,7 +73,7 @@ def seed() -> None:
                 departure_at=datetime.now(timezone.utc) + timedelta(days=3), seats_total=3,
                 estimated_cost_mad=Decimal("80.00"), contribution_mad=Decimal("20.00"),
                 share_rule_version=SHARE_RULE_VERSION, conditions="Démonstration uniquement",
-                status="open", driver_is_simulated=True))
+                status="published", driver_is_simulated=True))
         db.commit()
     if changed_credentials:
         output.write_text(json.dumps(credentials, indent=2), encoding="utf-8")

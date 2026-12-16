@@ -16,3 +16,19 @@ ml/artifacts/
 ml/knime/config.local.yml
 demo-private/
 backups/
+
+# Course handouts and builds stay local. Track the LaTeX sources and figures.
+/cours/
+/soutenance/**/*.aux
+/soutenance/**/*.nav
+/soutenance/**/*.snm
+/soutenance/**/*.toc
+/soutenance/**/*.out
+/soutenance/**/*.build
+/soutenance/**/*.log
+/soutenance/**/*.pdf
+/soutenance/**/*.mp4
+/soutenance/**/*.zip
+/ml/men/*.zip
+/validation/*.zip
+/validation/preuves-cycle/

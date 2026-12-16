@@ -1,0 +1,62 @@
+name: dini-pilot
+x-backend: &backend
+  image: dini-pilot-api:local
+  build:
+    context: .
+    dockerfile: services/api/Dockerfile
+  environment:
+    DATABASE_URL: postgresql+psycopg://pilot:${PILOT_PASSWORD:?Run init-pilot.ps1}@db:5432/pilot
+    JWT_SECRET: ${PILOT_SIGNING_KEY:?Run init-pilot.ps1}
+    PRIVATE_PILOT: "true"
+    CORS_ORIGINS: ""
+    PHOTON_URL: ${PHOTON_URL:-https://photon.komoot.io}
+    OSRM_BASE_URL: ${OSRM_BASE_URL:-https://router.project-osrm.org}
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    environment:
+      POSTGRES_DB: pilot
+      POSTGRES_USER: pilot
+      POSTGRES_PASSWORD: ${PILOT_PASSWORD:?Run init-pilot.ps1}
+    volumes:
+      - pilot_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "pilot", "-d", "pilot"]
+      interval: 4s
+      retries: 20
+  migrate:
+    <<: *backend
+    command: ["alembic","upgrade","head"]
+    depends_on:
+      db: {condition: service_healthy}
+  api:
+    <<: *backend
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=3)"]
+      interval: 5s
+      retries: 15
+  invite:
+    <<: *backend
+    profiles: ["host"]
+    entrypoint: ["python","-m","app.pilot_invites"]
+    volumes:
+      - ./demo-private/pilot/invitations:/invitations
+    depends_on:
+      api: {condition: service_healthy}
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+      args:
+        VITE_API_URL: /api
+        VITE_PRIVATE_PILOT: "true"
+    ports:
+      - "127.0.0.1:5180:80"
+    volumes:
+      - ./ops/pilot.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      api: {condition: service_healthy}
+volumes:
+  pilot_data:

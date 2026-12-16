@@ -38,7 +38,8 @@ def test_passenger_driver_admin_engagement_and_permissions(monkeypatch):
         with SessionLocal() as db:
             db.add(UserRole(user_id=uuid.UUID(admin_id), role=Role.admin)); db.commit()
         assert client.get("/admin/indicators", headers=passenger).status_code == 403
-        assert client.get("/admin/indicators", headers=admin).status_code == 200
+        study = client.get("/admin/indicators", headers=admin).json()["study"]
+        assert study == {"rides": 0, "days": 0, "min_rides": 300, "min_days": 30}
         vehicle = client.post("/vehicles", headers=driver, json={"plate": f"E-{uuid.uuid4().hex[:18]}",
             "make": "Test", "model": "Auto", "seats": 4}).json()
         assert client.get("/admin/vehicles", headers=admin).status_code == 200
@@ -65,7 +66,7 @@ def test_passenger_driver_admin_engagement_and_permissions(monkeypatch):
         assert client.post(f"/notifications/{notice[0]['id']}/read", headers=driver).json()["read_at"]
         assert client.post(f"/notifications/{notice[0]['id']}/read", headers=driver).json()["read_at"]
         for action in ("arrive", "start", "complete"):
-            assert client.post(f"/rides/{ride_id}/{action}", headers=driver).status_code == 200
+            assert client.post(f"/rides/{ride_id}/{action}", headers=driver, json={"pin": client.get(f"/rides/{ride_id}/pin", headers=passenger).json()["pin"]} if action=="start" else {}).status_code == 200
         assert client.post(f"/rides/{ride_id}/ratings", headers=outsider, json={"score": 4}).status_code == 403
         assert client.post(f"/rides/{ride_id}/ratings", headers=passenger, json={"score": 6}).status_code == 422
         assert client.post(f"/rides/{ride_id}/ratings", headers=passenger, json={"score": 5, "comment": "Bien"}).status_code == 201

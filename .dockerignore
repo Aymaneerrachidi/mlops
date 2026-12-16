@@ -12,3 +12,8 @@ ml/data
 ml/mlruns
 ml/artifacts
 *.db
+
+ml/men/local
+cours
+backups
+.dvc/cache

@@ -9,4 +9,4 @@ COPY services/api/alembic.ini ./alembic.ini
 COPY ml/monitoring_reference.json /app/ml/monitoring_reference.json
 ENV PATH="/app/services/api/.venv/bin:$PATH" PYTHONUNBUFFERED=1
 EXPOSE 8000
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
