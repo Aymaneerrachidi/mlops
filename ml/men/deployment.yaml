@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: menps-region, namespace: dini-menps}
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: menps-region}
+  template:
+    metadata:
+      labels: {app: menps-region}
+    spec:
+      automountServiceAccountToken: false
+      containers:
+        - name: region
+          image: dini-menps:phase3
+          imagePullPolicy: Never
+          command: ["python","-m","uvicorn","service:app","--host","0.0.0.0","--port","8080","--no-access-log"]
+          ports: [{containerPort: 8080}]
+          readinessProbe:
+            httpGet: {path: /check, port: 8080}
+            periodSeconds: 5
+            timeoutSeconds: 4
+          resources:
+            requests: {cpu: 50m, memory: 192Mi}
+            limits: {cpu: "1", memory: 768Mi}
+          securityContext:
+            allowPrivilegeEscalation: false
+            runAsNonRoot: true
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+          volumeMounts: [{name: tmp, mountPath: /tmp}]
+      volumes:
+        - {name: tmp, emptyDir: {sizeLimit: 64Mi}}
+---
+apiVersion: v1
+kind: Service
+metadata: {name: menps-region, namespace: dini-menps}
+spec:
+  type: ClusterIP
+  selector: {app: menps-region}
+  ports: [{name: http, port: 80, targetPort: 8080}]

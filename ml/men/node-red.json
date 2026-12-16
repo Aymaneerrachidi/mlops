@@ -1,0 +1,100 @@
+[
+  {
+    "id": "d100",
+    "type": "tab",
+    "label": "Dini Meak • Disponibilité API",
+    "disabled": false,
+    "info": "Sonde locale à la demande via GET /dini/status"
+  },
+  {
+    "id": "d101",
+    "type": "http in",
+    "z": "d100",
+    "name": "GET /dini/status",
+    "x": 130,
+    "y": 160,
+    "wires": [
+      [
+        "d102"
+      ]
+    ],
+    "url": "/dini/status",
+    "method": "get",
+    "upload": false
+  },
+  {
+    "id": "d102",
+    "type": "function",
+    "z": "d100",
+    "name": "Démarrer le chrono",
+    "x": 350,
+    "y": 160,
+    "wires": [
+      [
+        "d103"
+      ]
+    ],
+    "func": "msg.started = Date.now(); delete msg.headers; return msg;",
+    "outputs": 1
+  },
+  {
+    "id": "d103",
+    "type": "http request",
+    "z": "d100",
+    "name": "FastAPI /health",
+    "x": 570,
+    "y": 160,
+    "wires": [
+      [
+        "d104"
+      ]
+    ],
+    "method": "GET",
+    "ret": "obj",
+    "url": "http://127.0.0.1:8000/health",
+    "senderr": true
+  },
+  {
+    "id": "d104",
+    "type": "function",
+    "z": "d100",
+    "name": "Vérifier API et PostGIS",
+    "x": 820,
+    "y": 160,
+    "wires": [
+      [
+        "d105"
+      ]
+    ],
+    "outputs": 1,
+    "func": "const ok = msg.statusCode === 200 && msg.payload?.status === 'ok' && msg.payload?.database === 'ok';\nmsg.statusCode = ok ? 200 : 503;\nmsg.headers = {'content-type':'application/json','cache-control':'no-store'};\nmsg.payload = {available:ok, latency_ms:Date.now()-msg.started, checked_utc:new Date().toISOString()};\nreturn msg;"
+  },
+  {
+    "id": "d105",
+    "type": "http response",
+    "z": "d100",
+    "name": "Réponse JSON",
+    "x": 1050,
+    "y": 160,
+    "wires": [],
+    "statusCode": "",
+    "headers": {}
+  },
+  {
+    "id": "d106",
+    "type": "catch",
+    "z": "d100",
+    "name": "Erreur réseau",
+    "x": 570,
+    "y": 270,
+    "wires": [
+      [
+        "d104"
+      ]
+    ],
+    "scope": [
+      "d103"
+    ],
+    "uncaught": false
+  }
+]

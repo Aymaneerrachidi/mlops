@@ -32,3 +32,20 @@ class SplitAuditNode:
         if not result[["row_count_matches", "schema_ok", "target_positive", "sha256_matches"]].all().all():
             exec_context.set_warning("One or more DVC partition checks failed")
         return knext.Table.from_pandas(result)
+
+
+@knext.node(name="Dini Meak MENPS Audit", node_type=knext.NodeType.TRANSFORMER,
+            icon_path="../icons/icon.png", category="/")
+@knext.input_table(name="Trigger", description="Table Creator triggers the MENPS audit")
+@knext.output_table(name="MENPS", description="Counts after checksum and split validation")
+class MenpsAuditNode:
+    """Check unique school addresses, classes and fixed split sizes for July 2026."""
+
+    def configure(self, configure_context, input_schema):
+        return knext.Schema.from_columns([knext.Column(knext.string(), "split")] + [
+            knext.Column(knext.int64(), key) for key in ("addresses", "regions", "smallest_class")
+        ])
+
+    def execute(self, exec_context, input_table):
+        from audit_logic import menps_audit
+        return knext.Table.from_pandas(menps_audit(Path(__file__).resolve().parents[3]))

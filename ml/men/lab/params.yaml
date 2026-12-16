@@ -1,0 +1,9 @@
+# Seuil expérimental du projet pour le F1 macro de validation MENPS.
+threshold: 0.65
+sha256: 7b6d16a9af839efff16a381a485addf8814c2123ac672572b3b44ad5ac592796
+models:
+  svc: {C: 2, random_state: 42, class_weight: balanced}
+  svc_simple: {C: 1, random_state: 42, class_weight: balanced}
+  nb: {alpha: 0.1}
+  knn: {n_neighbors: 5, metric: cosine, algorithm: brute}
+  sgd: {loss: log_loss, random_state: 42, class_weight: balanced}

@@ -1,7 +1,7 @@
 name: dini_meak_ml
 group_id: org.dinimeak
-description: Dini Meak NYC split audit
-long_description: Verifies the fixed chronological TLC partitions prepared by DVC. Experimental NYC data only.
+description: Dini Meak partition audits
+long_description: Verifies the fixed chronological TLC partitions prepared by DVC. Includes a separate audit for MENPS school addresses.
 version: 0.1.0
 author: Dini Meak university project
 vendor: Dini Meak

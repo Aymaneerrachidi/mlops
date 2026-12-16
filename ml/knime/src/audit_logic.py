@@ -37,3 +37,20 @@ def split_audit(repository_root: Path) -> pd.DataFrame:
 
 if __name__ == "__main__":
     print(split_audit(Path(__file__).resolve().parents[3]).to_string(index=False))
+
+
+def menps_audit(repository_root: Path) -> pd.DataFrame:
+    path = repository_root / "ml/men/addresses.csv"
+    data = pd.read_csv(path, keep_default_na=False)
+    if digest(path) != "7b6d16a9af839efff16a381a485addf8814c2123ac672572b3b44ad5ac592796":
+        raise ValueError("Unexpected MENPS snapshot")
+    if not data.address.is_unique or data.region.nunique() != 12:
+        raise ValueError("Invalid addresses or region count")
+    rows = []
+    for key, count in (("train", 5315), ("validation", 1139), ("test", 1140)):
+        part = data[data.split == key]
+        if len(part) != count or part.region.nunique() != 12:
+            raise ValueError("Unexpected MENPS partition")
+        rows.append({"split": key, "addresses": len(part), "regions": part.region.nunique(),
+                     "smallest_class": int(part.region.value_counts().min())})
+    return pd.DataFrame(rows)

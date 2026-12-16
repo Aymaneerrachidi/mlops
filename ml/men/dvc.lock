@@ -1,0 +1,69 @@
+schema: '2.0'
+stages:
+  automl:
+    cmd: local\tools\Scripts\python.exe flow.py
+    deps:
+    - path: addresses.csv
+      hash: md5
+      md5: 29b8108c0584e70cedc1fc524855079d
+      size: 411111
+    - path: flow.py
+      hash: md5
+      md5: e93966e4bcdbafdf8534171db675d62b
+      size: 3389
+    - path: tools.txt
+      hash: md5
+      md5: 152e5acd425a7155c6dcd8a85472a7eb
+      size: 2300
+    outs:
+    - path: flaml.json
+      hash: md5
+      md5: 826ae66cecfe47845875b62d4228c2ae
+      size: 197
+    - path: h2o.json
+      hash: md5
+      md5: a2f8f6b5b455568c09658977d780d5d9
+      size: 784
+  audit:
+    cmd: uv run --project .. --frozen --with openpyxl==3.1.5 python prepare.py
+    deps:
+    - path: ../uv.lock
+      hash: md5
+      md5: e61604425c1a094e892c5ab1e45aa7cb
+      size: 764445
+    - path: addresses.csv
+      hash: md5
+      md5: 29b8108c0584e70cedc1fc524855079d
+      size: 411111
+    - path: menps_2026.xlsx
+      hash: md5
+      md5: ed0b40c71f82cd4d8c6956e952154b66
+      size: 649492
+    - path: prepare.py
+      hash: md5
+      md5: b7f4c67f5ce278be2cb79e5c79753f0d
+      size: 2179
+  explain:
+    cmd: local\tools\Scripts\python.exe explain.py
+    deps:
+    - path: addresses.csv
+      hash: md5
+      md5: 29b8108c0584e70cedc1fc524855079d
+      size: 411111
+    - path: candidate.json
+      hash: md5
+      md5: 073427e62a83d8cc75caf9b097274c53
+      size: 188
+    - path: explain.py
+      hash: md5
+      md5: 84643ff85ea55747a6d02ae7211d7d04
+      size: 1422
+    - path: tools.txt
+      hash: md5
+      md5: 152e5acd425a7155c6dcd8a85472a7eb
+      size: 2300
+    outs:
+    - path: shap_report.json
+      hash: md5
+      md5: c455c09036028371e4c3fc9d470fd1cc
+      size: 501

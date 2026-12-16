@@ -1,0 +1,23 @@
+[
+  {
+    "model": "Majority",
+    "run_id": "ab99fde7d4844a7984c68b3b837e5c89",
+    "val_f1_macro": 0.021645021645021644,
+    "val_accuracy": 0.14925373134328357
+  },
+  {
+    "model": "NaiveBayes",
+    "run_id": "90eb7915d2ed47caa13a2668d02eeac7",
+    "val_f1_macro": 0.5958865576556492,
+    "val_accuracy": 0.6979806848112379
+  },
+  {
+    "model": "LinearSVC",
+    "run_id": "0a6eee07a0d544c1ae5ce6655bfe062d",
+    "val_f1_macro": 0.6970599672578549,
+    "val_accuracy": 0.7682177348551361,
+    "test_f1_macro": 0.6824951489869145,
+    "test_accuracy": 0.7526315789473684,
+    "masked_f1_macro": 0.6530771154407528
+  }
+]

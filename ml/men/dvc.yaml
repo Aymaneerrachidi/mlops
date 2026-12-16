@@ -1,0 +1,29 @@
+stages:
+  audit:
+    cmd: uv run --project .. --frozen --with openpyxl==3.1.5 python prepare.py
+    deps:
+      - prepare.py
+      - menps_2026.xlsx
+      - addresses.csv
+      - ../uv.lock
+  automl:
+    cmd: local\tools\Scripts\python.exe flow.py
+    deps:
+      - flow.py
+      - addresses.csv
+      - tools.txt
+    metrics:
+      - flaml.json:
+          cache: false
+      - h2o.json:
+          cache: false
+  explain:
+    cmd: local\tools\Scripts\python.exe explain.py
+    deps:
+      - explain.py
+      - addresses.csv
+      - candidate.json
+      - tools.txt
+    outs:
+      - shap_report.json:
+          cache: false

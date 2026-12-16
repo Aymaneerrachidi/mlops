@@ -1,0 +1,6 @@
+name: dini-meak-menps
+entry_points:
+  main:
+    parameters:
+      algorithm: {type: string, default: svc}
+    command: "python pipeline.py {algorithm}"
