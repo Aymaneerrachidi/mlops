@@ -1,5 +1,5 @@
 import {languages, choices, preference, useConnection, interruption} from '../../../packages/contracts/src/appearance'
-import {useKit, translate, type Language} from '../../../packages/contracts/src/locale'
+import {displayName, useKit, translate, type Language} from '../../../packages/contracts/src/locale'
 import {
   pilotNotice,
   pilotConsent,
@@ -27,7 +27,6 @@ export function App() {
   const [moderation,setModeration]=useState(false)
   const [language,setLanguage]=useState<Language>(()=>preference(localStorage.getItem('dm-language')))
   const lost=useConnection(backendUrl)
-  const localized=useKit(kit,language)
   const [tokens, setTokens] = useState<Tokens | null>(() => {
     try {
       return JSON.parse(localStorage.getItem(key) || 'null') as Tokens | null
@@ -38,6 +37,7 @@ export function App() {
   const tokensRef = useRef<Tokens | null>(tokens)
   const refreshing = useRef<Promise<Tokens> | null>(null)
   const [user, setUser] = useState<User | null>(tokens?.user || null)
+  const localized=useKit(kit,language,!!user?.is_simulated && !user.private_pilot)
   const [mode, setMode] = useState<'login' | 'register'>('login')
   const [recovering, recover] = useState(false)
   const [resetCode, setResetCode] = useState('')
@@ -510,22 +510,22 @@ export function App() {
               <>
                 <div className="identity">
                   <div>
-                    <h2>{user.full_name}</h2>
-                    {user.is_simulated && <p>Compte de démonstration</p>}
+                    <h2>{user.is_simulated ? displayName(user.full_name) : user.full_name}</h2>
+
                   </div>
                   <button onClick={signOut} disabled={busy}>
                     Déconnexion
                   </button>
                 </div>
-                <details className="accountEdit"><summary>Modifier mes coordonnées</summary><p>{user.email}</p>
+                <details className="accountEdit"><summary>Modifier mes coordonnées</summary>{!user.is_simulated && <p>{user.email}</p>}
                 <form onSubmit={updateProfile}>
                   <label>
                     Nom complet
                     <input
                       required
                       minLength={2}
-                      value={name}
-                      placeholder={user.full_name}
+                      value={user.is_simulated && name===user.full_name ? displayName(name) : name}
+                      placeholder={user.is_simulated ? displayName(user.full_name) : user.full_name}
                       onChange={(e) => setName(e.target.value)}
                     />
                   </label>

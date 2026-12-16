@@ -152,7 +152,7 @@ function TripSummary({kit,ride,viewer,call}:{
       !receipt && <T>Chargement du récapitulatif…</T>}
     {receipt && <>
       <T kind="strong">{(receipt.total_estimated_mad??ride.quote.pricing.total_mad).toFixed(2).replace('.',',')} MAD · devis estimé</T>
-      <T>{ride.demo_mode?'Simulation · aucun paiement':receipt.note}</T>
+      <T>{ride.demo_mode?'Aucun paiement effectué':receipt.note}</T>
       {rated ? <T kind="notice">Merci pour votre avis · {rated.score}/5</T> : <>
         <T kind="strong">Comment était le trajet ?</T>
         <Box kind="ratingRow">{[1,2,3,4,5].map(n=>
@@ -185,7 +185,7 @@ function JourneyClock({kit, motion, pickup}: {kit:Kit;motion:NonNullable<R['demo
   return <Box kind="journeyClock">
     <T kind="caption">{pickup?'Prise en charge estimée':'Arrivée estimée'} · {time}</T>
     <T kind="strong">{remaining>0 ? (metres>=1000?(metres/1000).toFixed(1).replace('.',',')+' km':metres+' m')+' avant '+(pickup?'le départ':'l’arrivée'):'Confirmation en cours…'}</T>
-    <T kind="caption">Démo accélérée · {Math.ceil(remaining)} s{motion.fallback?' · tracé direct simulé':''}</T>
+    {motion.fallback && <T kind="caption">Tracé direct indicatif</T>}
   </Box>
 }
 
@@ -200,7 +200,7 @@ function DemoContact({kit,ride}:{kit:Kit;ride:R}) {
   },[calling])
   if(!calling)return <B variant="phone" on={()=>{setElapsed(0);setCalling(true)}}>Appeler {ride.driver_name}</B>
   return <Box kind="fare">
-    <T kind="strong">Appel simulé · {ride.driver_name}</T>
+    <T kind="strong">Aucun appel réel · {ride.driver_name}</T>
     <T>Numéro masqué · aucun appel réel</T>
     <T>{elapsed<2?'Connexion…':ride.status==='driver_arrived'
       ? '« Je suis au point de départ. Vous me voyez ? »'
@@ -503,7 +503,7 @@ export function Mobility({
     const chosen=nearby[i]
     const fare=r.quote.pricing.total_mad.toFixed(2).replace('.',',')+' MAD'
     return <Box kind="offerDeck">
-      <T kind="title">{chosen?'Offres reçues · démo':'Recherche en cours…'}</T>
+      <T kind="title">{chosen?'Offres reçues':'Recherche en cours…'}</T>
       <T kind="caption">{r.quote.origin.label.split(',')[0]} → {r.quote.destination.label.split(',')[0]}</T>
       {chosen ? <>
         <kit.Slides index={i} select={setSlide} pages={nearby.map((d,idx)=>
@@ -532,7 +532,7 @@ export function Mobility({
         </Box> : <T kind="caption">En attente d’autres offres…</T>}
 
       </> : <T>Demande envoyée aux conducteurs proches du départ.</T>}
-      <T kind="caption">Profils et délais simulés · distances à vol d’oiseau</T>
+      <T kind="caption">Distances à vol d’oiseau · délais estimés</T>
       <Fold kit={kit} title="Détail du devis">{detail(r.quote)}</Fold>
       {cancelAction('Annuler la course','/rides/'+r.id+'/cancel')}
     </Box>
@@ -540,7 +540,7 @@ export function Mobility({
   function driverCards() {
     if (!nearby.length) return null
     return <Box kind="nearby">
-      <T kind="caption">{live ? current.driver_id?'Course confirmée · simulation':'À proximité · simulation' : 'À vol d’oiseau · positions simulées'}</T>
+      <T kind="caption">{live ? current.driver_id?'Course confirmée':'À proximité' : 'Distances à vol d’oiseau'}</T>
       {nearby.map((d,i)=><Box kind="driverLine" key={d.name}>
         <kit.Proof format="driver" value={d.avatar} label={d.name}/>
         <Box kind="driverInfo">
@@ -1114,7 +1114,7 @@ export function Mobility({
         <T kind="strong">{[t.origin,...t.stops,t.destination].map(p=>p.label.split(',')[0]).join(' → ')}</T>
         <T>{t.student_only?'Gratuit · Pass étudiant':t.cost_share.contribution_mad+' MAD par place'} · {t.seats_remaining} place{t.seats_remaining>1?'s':''} restante{t.seats_remaining>1?'s':''}</T>
         {user.private_pilot && <T>Essai sans paiement</T>}
-        {t.driver_is_simulated && <T kind="caption">Conducteur simulé</T>}
+        {t.driver_is_simulated && !user.is_simulated && <T kind="caption">Conducteur simulé</T>}
         {t.status!=='published' && <T>{labels[t.status]}</T>}
         {!!t.conditions && <T>{t.conditions}</T>}
         <Fold kit={kit} title="Détails du trajet">
@@ -1239,7 +1239,7 @@ export function Mobility({
           {(q.route.distance_m / 1000).toFixed(1)} km · trajet estimé{' '}
           {Math.ceil(q.route.duration_s / 60)} min
         </T>
-        <T kind="caption">{meter ? 'Compteur simulé de jour · non officiel' : 'Prix estimé, non officiel'}</T>
+        <T kind="caption">{meter ? 'Estimation de jour · non officielle' : 'Prix estimé, non officiel'}</T>
         <Fold kit={kit} title="Détail du prix">
           {reviewing && <T>{[q.origin,...(o.stops || []),q.destination].map(p=>p.label).join(' → ')}</T>}
           <T>Prise en charge · {dh(q.pricing.base_mad)}</T>
@@ -1285,7 +1285,7 @@ export function Mobility({
             {nearby[0] && <kit.Proof format="driver" value={nearby[0].avatar} label={r.driver_name||'Conducteur'}/>}
             <Box kind="driverInfo">
               <T kind="strong">{r.driver_name} · {r.vehicle?.make} {r.vehicle?.model}</T>
-              <T>{r.vehicle?.plate} · simulation</T>
+              <T>{r.vehicle?.plate}</T>
             </Box>
           </Box>
           {r.status==='driver_arrived' && button('Je suis à bord · Démarrer',()=>run(()=>call(path+'/demo/start',{})),true)}
@@ -1311,12 +1311,12 @@ export function Mobility({
         {live && mine && !!r.demo_mode && <Box kind="fare">
               {r.demo_declined && <T>Nabil a décliné la course.</T>}
               {driverCards()}
-              {!nearby.length && <T kind="caption">Simulation</T>}
+
               {r.status==='requested' && r.demo_mode==='refused' &&
                 post('Chercher un autre conducteur',path+'/demo/retry',{},true)}
-              {r.status==='accepted' && post('Simuler l’arrivée',path+'/demo/arrive',{},true)}
-              {r.status==='driver_arrived' && post('Simuler le départ',path+'/demo/start',{},true)}
-              {r.status==='in_progress' && post('Terminer la simulation',path+'/demo/complete',{},true)}
+              {r.status==='accepted' && post('Arrivée au départ',path+'/demo/arrive',{},true)}
+              {r.status==='driver_arrived' && post('Commencer la course',path+'/demo/start',{},true)}
+              {r.status==='in_progress' && post('Terminer la course',path+'/demo/complete',{},true)}
             </Box>}
         {live && !offer && !r.demo_mode && ['accepted','driver_arrived','in_progress'].includes(r.status) &&
           <RideProfile key={r.id} kit={kit} call={call} run={run} ride={r.id} passenger={mine}/>}
@@ -1335,7 +1335,7 @@ export function Mobility({
             {!!r.driver_name && !playing && !(live && r.demo_mode && nearby.length) && (
               <T>
                 {r.driver_name}
-                {r.driver_is_simulated ? ' · simulé' : ''} · {r.vehicle?.make}{' '}
+                {r.driver_is_simulated && !user.is_simulated ? ' · simulé' : ''} · {r.vehicle?.make}{' '}
                 {r.vehicle?.model} · {r.vehicle?.plate}
               </T>
             )}
@@ -1612,7 +1612,7 @@ export function Mobility({
         {button('Proposer un départ gratuit',()=>{switchView('form',true);setSolidarity(true)})}
       </Box> : board.map((g,i)=>
         <Box kind="card" key={g.at+'-'+i}>
-          <T kind="caption">{date(g.at)}{g.simulated?' · Démo':''}</T>
+          <T kind="caption">{date(g.at)}{g.simulated && !user.is_simulated?' · Démo':''}</T>
           <T kind="strong">{g.origin.label} → {g.destination.label}</T>
           <T>{g.count===1?'1 étudiant cherche une place':g.count+' étudiants cherchent une place'}</T>
           {button('Proposer ce trajet',()=>switchView('form',true,g),true)}
@@ -1626,7 +1626,7 @@ export function Mobility({
     const weekday = new Intl.DateTimeFormat('fr-FR',{weekday:'long',timeZone:moroccoZone(next.at)}).format(new Date(next.at))
     const free=c.dates.findIndex(d=>!d.posted)
     return <Box kind="card" key={c.id}>
-      <T kind="caption">{c.simulated?'Démo · ':''}Chaque {weekday} à {next.local.slice(11)}</T>
+      <T kind="caption">{c.simulated && !user.is_simulated?'Démo · ':''}Chaque {weekday} à {next.local.slice(11)}</T>
       <T kind="strong">{c.origin.label.split(',')[0]} → {c.destination.label.split(',')[0]}</T>
       <T>{c.students} {c.students===1?'étudiant':'étudiants'} · {c.volunteers} {c.volunteers===1?'volontaire':'volontaires'}</T>
       <T>Prochain départ souhaité · {date(next.at)}</T>
@@ -1922,11 +1922,11 @@ export function Mobility({
             <>
               {!quote && (
                 <>
-                <T>{quickRequest ? 'Demandez la course, puis choisissez parmi les offres reçues. Prix estimés · démo.' :
+                <T>{quickRequest ? 'Demandez la course, puis choisissez parmi les offres reçues. Prix estimés, non officiels.' :
                   prices === null ? 'Comparaison indisponible · demandez un devis' :
                   !prices ? 'Comparaison des prix…' :
                   fleet.length || later ? 'Prix estimés. Vous confirmerez à l’étape suivante.' :
-                  user.is_simulated && !user.private_pilot && demo ? 'Les conducteurs proches du départ apparaîtront sur le devis · simulation.' :
+                  user.is_simulated && !user.private_pilot && demo ? 'Les conducteurs proches du départ apparaîtront sur le devis.' :
                   'Aucun conducteur en ligne. Vous pouvez consulter les prix estimés.'}</T>
                 <Box kind="vehicles">
                   {categories.map((c) => {
@@ -1944,7 +1944,7 @@ export function Mobility({
                               ' en ligne · ' +
                               Math.max(...list.map((v) => v.seats)) +
                               ' pl. max' +
-                              (list.some((v) => v.demo)
+                              (!user.is_simulated && list.some((v) => v.demo)
                                 ? ' · simulation incluse'
                                 : '')
                             : fleet.length ? 'Aucun en ligne' : undefined
@@ -1955,7 +1955,7 @@ export function Mobility({
                           setQuote(undefined)
                         }}
                       >
-                        {(c === 'taxi' ? 'Taxi (simulation jour)' : c === 'moto' ? 'Moto 50 cm³' : c[0].toUpperCase() + c.slice(1)) +
+                        {(c === 'taxi' ? 'Taxi · tarif de jour estimé' : c === 'moto' ? 'Moto 50 cm³' : c[0].toUpperCase() + c.slice(1)) +
                          (prices?.[c] != null ? ' · ' + prices[c].toFixed(2).replace('.', ',') + ' MAD' : '')}
                       </B>
                     )
@@ -2015,7 +2015,7 @@ export function Mobility({
                       (later && !when),
                   )}
                   {user.is_simulated && !user.private_pilot && !later && <Fold kit={kit}
-                    title="Mode de réservation" note={demo==='offers'?'Choisir parmi les offres':demo ? 'Réponse automatique · simulation' : 'Conducteur manuel'}>
+                    title="Mode de réservation" note={demo==='offers'?'Choisir parmi les offres':demo ? 'Réponse automatique' : 'Conducteur manuel'}>
                     {Object.entries({offers:'Choisir parmi les offres',retry:'Refus puis acceptation',accept:'Acceptation directe',decline:'Refus uniquement','':'Conducteur manuel'}).map(
                       ([mode,label])=>button(label,()=>setDemo(mode),demo===mode))}
                   </Fold>}
@@ -2111,12 +2111,12 @@ export function Mobility({
                       if(!options.length)throw Error('Aucun campus trouvé')
                     }),false,university.trim().length<3)}
                     {campuses.map((p,i)=><B key={i} on={()=>setCampus(p)} primary={campus===p}>{p.label}</B>)}
-                    {user.is_simulated && button('Campus de démo · Agdal (simulé)',()=>setCampus({label:'Campus démo Agdal',latitude:33.985,longitude:-6.86,source:'simulated'}))}
+                    {user.is_simulated && button('Campus Agdal',()=>setCampus({label:'Campus Agdal',latitude:33.985,longitude:-6.86,source:'simulated'}))}
                     {campus && <T kind="strong">Campus choisi · {campus.label}</T>}
                     {campus && <>
                     <T kind="strong">2 · Ajoutez votre justificatif</T>
                     <T>Photo de carte étudiante ou attestation en cours de validité. Masquez les numéros privés. Seule l’administration consulte la photo, supprimée du dossier après décision. Pass valable 180 jours.</T>
-                    {user.is_simulated && <T>Démo · utilisez uniquement une image fictive.</T>}
+                    {user.is_simulated && <T>Utilisez uniquement une image fictive.</T>}
                     {button(proof?'Remplacer la photo':'Joindre un justificatif',()=>run(async()=>{
                       const photo=await kit.pickProof()
                       if(photo && photo.length>2800000)throw Error('Photo trop grande · maximum 2 Mo')
@@ -2145,7 +2145,7 @@ export function Mobility({
                   </Box>)}
                 </Box>}
                 {page==='Profil' && section==='settings' && daily?.solidarity && (user.roles.includes('driver')||user.roles.includes('passenger')) && <Box kind="fare">
-                  <T kind="strong">Mon bilan solidaire{user.is_simulated?' · simulation':''}</T>
+                  <T kind="strong">Mon bilan solidaire</T>
                   {user.roles.includes('passenger') && <T>Trajets gratuits terminés · {daily.solidarity.received}</T>}
                   {user.roles.includes('driver') && <>
                     <T>{daily.solidarity.journeys} départ(s) terminé(s) · {daily.solidarity.students} étudiant(s) distinct(s)</T>

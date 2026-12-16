@@ -1,7 +1,7 @@
 import {SvgXml} from 'react-native-svg'
 import {ChevronDown} from 'lucide-react-native'
 import {languages, choices, preference, useConnection, interruption, brandMark, palette} from '../../packages/contracts/src/appearance'
-import {useKit, translate, type Language} from '../../packages/contracts/src/locale'
+import {displayName, useKit, translate, type Language} from '../../packages/contracts/src/locale'
 /* eslint-disable react-hooks/refs -- session refs are read only when an action runs */
 import { pilotNotice, pilotConsent } from '../../packages/contracts/src/pilot'
 import { useEffect, useRef, useState } from 'react'
@@ -52,11 +52,11 @@ export default function App() {
     return ()=>{active=false}
   },[])
   const lost=useConnection(url)
-  const localized=useKit(kit,language)
   const [tokens, setTokens] = useState<Tokens | null>(null)
   const tokensRef = useRef<Tokens | null>(null)
   const refreshing = useRef<Promise<Tokens> | null>(null)
   const [user, setUser] = useState<User | null>(null)
+  const localized=useKit(kit,language,!!user?.is_simulated && !user.private_pilot)
   const [booting, setBooting] = useState(true)
   const [mode, setMode] = useState<'login' | 'register'>('login')
   const [recovering, recover] = useState(false)
@@ -601,17 +601,17 @@ export default function App() {
           ) : (
             page === 'Profil' && (
               <View style={styles.card}>
-                <Text style={styles.heading}>{user.full_name}</Text>
-                {user.is_simulated && <Text>Compte de démonstration</Text>}
+                <Text style={styles.heading}>{user.is_simulated ? displayName(user.full_name) : user.full_name}</Text>
+
                 <kit.B expanded={editing} on={()=>setEditing(!editing)}>Modifier mes coordonnées</kit.B>
                 {editing && <>
-                  <Text>{user.email}</Text>
+                  {!user.is_simulated && <Text>{user.email}</Text>}
                 <Text style={styles.label}>Nom complet</Text>
                 <TextInput
                   style={styles.input}
-                  value={name}
+                  value={user.is_simulated && name===user.full_name ? displayName(name) : name}
                   onChangeText={setName}
-                  placeholder={user.full_name}
+                  placeholder={user.is_simulated ? displayName(user.full_name) : user.full_name}
                 />
                 <Text style={styles.label}>Téléphone</Text>
                 <TextInput

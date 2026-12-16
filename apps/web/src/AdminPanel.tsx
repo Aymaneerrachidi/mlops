@@ -186,7 +186,7 @@ export function AdminPanel({ withSession }: { withSession: Authed }) {
         <button key={label} aria-pressed={section===label} onClick={()=>chooseSection(label)}>{label}</button>)}</div>
       {section==="Tarifs" && (
       <div className="ride-box">
-        <h3>Tarifs de démonstration</h3>
+        <h3>Paramètres tarifaires</h3>
         <p>
           Versions immuables. Seule la version active sert aux nouveaux devis ;
           aucune valeur n'est un tarif officiel.

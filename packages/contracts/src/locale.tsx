@@ -52,15 +52,35 @@ export function translate(language:Language,text:string){
   return translated[language==='ar'?0:1]+(!labels[text]&&tail.length?' · '+tail.join(' · '):'')
 }
 
-export function useKit(base:Kit, language:Language){
+// Presentation names for seeded fixtures. IDs, permissions and stored records stay intact.
+export function displayName(value:string) {
+  return value.replace(/Démo passenger/g,'Salma Amrani').replace(/Démo driver/g,'Yassine Bennani')
+    .replace(/Démo dual/g,'Imane Alaoui').replace(/Démo admin/g,'Nour Idrissi')
+}
+function seededLabel(value:string) {
+  return displayName(value)
+    .replace(/Campus démo Agdal/g,'Campus Agdal')
+    .replace(/Démo solidaire/g,'Trajet solidaire')
+    .replace(/Démo simulée · rendez-vous devant la gare/g,'Rendez-vous devant la gare')
+    .replace(/Démo simulée/g,'Trajet partagé')
+    .replace(/(Rabat|Salé) centre \(simulé\)/g,'$1 centre')
+    .replace(/Essai simulé/g,'Trajet partagé')
+    .replace(/^ · (simulation|démo|simulé)$/,'')
+    .replace(/DEMO-RS-001/g,'RS 001')
+    .replace(/de démonstration/g,'familial')
+    .replace(/Démonstration uniquement/g,'Rendez-vous au départ')
+    .replace(/^Démo$/,'Citadine')
+}
+export function useKit(base:Kit, language:Language, fixture=false){
   return useMemo<Kit>(()=> {
-    if(language==='fr') return base
-    const t=(s:string)=>translate(language,s)
+    if(language==='fr' && !fixture) return base
+    const t=(s:string)=>translate(language,fixture ? seededLabel(s) : s)
+    const label=(child:import('react').ReactNode)=>fixture && typeof child==='string'? seededLabel(child) : child
     return {...base,
-      T:({children,...props})=><base.T {...props}>{typeof children==='string'?t(children):children}</base.T>,
+      T:({children,...props})=><base.T {...props}>{typeof children==='string'?t(children):fixture && Array.isArray(children)?children.map(label):children}</base.T>,
       B:({children,...props})=><base.B {...props} note={props.note?t(props.note):undefined}
-        variant={props.variant || (typeof children==='string'&&['Maintenant','Programmer','Utiliser ma position','Choisir sur la carte'].includes(children)?children:'')}>{typeof children==='string'&&!['favorite','suggestion','recent'].includes(props.variant||'')?t(children):children}</base.B>,
+        variant={props.variant || (typeof children==='string'&&['Maintenant','Programmer','Utiliser ma position','Choisir sur la carte'].includes(children)?children:'')}>{typeof children==='string'&&!['favorite','suggestion','recent'].includes(props.variant||'')?t(children):fixture && Array.isArray(children)?children.map(label):children}</base.B>,
       I:props=><base.I {...props} presentation={t(props.label)} translateHint={t}/>
     }
-  },[base,language])
+  },[base,language,fixture])
 }

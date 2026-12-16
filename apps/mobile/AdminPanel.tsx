@@ -187,7 +187,7 @@ export function AdminPanel({ withSession }: { withSession: Authed }) {
         <Pressable key={label} accessibilityRole="button" accessibilityState={{selected:section===label}} onPress={()=>chooseSection(label)} style={{padding:12,borderRadius:12,backgroundColor:section===label?'#D6F36A':'white'}}><Text>{label}</Text></Pressable>)}</View>
       {section==="Tarifs" && (
       <View style={styles.card}>
-        <Text style={styles.heading}>Tarifs de démonstration</Text>
+        <Text style={styles.heading}>Paramètres tarifaires</Text>
         <Text style={styles.note}>Versions immuables, non officielles.</Text>
         {pricing === null ? (
           loading
