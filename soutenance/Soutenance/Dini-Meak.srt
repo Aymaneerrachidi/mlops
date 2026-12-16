@@ -1,0 +1,1234 @@
+1
+00:00:00,450 --> 00:00:05,942
+Comment aider un étudiant à rejoindre son
+campus quand une voiture effectue déjà le
+
+2
+00:00:05,942 --> 00:00:11,235
+même trajet ? C’est le point de départ de
+Dini Meak, un projet réalisé à l’École
+
+3
+00:00:11,235 --> 00:00:16,793
+Marocaine des Sciences de l’Ingénieur. Nous
+allons suivre une réservation à Rabat et
+
+4
+00:00:16,793 --> 00:00:22,218
+Salé, puis examiner les données, les modèles
+et leur déploiement. Les comptes, les
+
+5
+00:00:22,218 --> 00:00:27,313
+conducteurs et leurs déplacements sont
+simulés pour cette présentation. Aucun
+
+6
+00:00:27,313 --> 00:00:28,835
+paiement réel n’a lieu.
+
+7
+00:00:30,150 --> 00:00:35,932
+Voici un départ de la gare de Rabat Ville
+vers Agdal. L’étudiant voit l’horaire, le
+
+8
+00:00:35,932 --> 00:00:41,714
+rendez-vous et les places encore libres. Le
+zéro indique que le conducteur offre la
+
+9
+00:00:41,714 --> 00:00:46,868
+place. Un étudiant vérifié peut en faire la
+demande, mais seul l’accord du
+
+10
+00:00:46,868 --> 00:00:49,306
+conducteur confirme sa réservation.
+
+11
+00:00:50,650 --> 00:00:56,683
+Trois situations coexistent. Pour une course
+immédiate ou programmée, le passager
+
+12
+00:00:56,683 --> 00:01:02,940
+décide du trajet. Pour un covoiturage, il
+rejoint un départ publié par un conducteur
+
+13
+00:01:02,940 --> 00:01:08,899
+et contribue aux frais. Enfin, une place
+solidaire repose sur le volontariat. Le
+
+14
+00:01:08,899 --> 00:01:14,336
+pass étudiant donne accès à ces offres, sans
+garantir leur disponibilité.
+
+15
+00:01:15,650 --> 00:01:21,574
+Commençons par une course. Dans le premier
+champ, le passager recherche la gare de
+
+16
+00:01:21,574 --> 00:01:27,209
+Salé Tabriquet. Il choisit ensuite la gare
+de Rabat Ville. La carte montre les
+
+17
+00:01:27,209 --> 00:01:33,277
+points de départ et de destination. En cas
+de refus de la géolocalisation, la saisie
+
+18
+00:01:33,277 --> 00:01:39,345
+manuelle reste possible. Une fois les deux
+points choisis, le passager peut demander
+
+19
+00:01:39,345 --> 00:01:39,996
+les prix.
+
+20
+00:01:41,250 --> 00:01:46,899
+Le menu de langue donne directement accès au
+français, à l’arabe et à la darija. Le
+
+21
+00:01:46,899 --> 00:01:52,275
+choix est conservé à la prochaine ouverture.
+Sur les deux vues web étroites, la
+
+22
+00:01:52,275 --> 00:01:57,584
+carte passe au-dessus du formulaire et les
+actions restent accessibles en bas.
+
+23
+00:01:57,584 --> 00:02:03,164
+L’application native partage la logique
+métier. Les traductions restent partielles
+
+24
+00:02:03,164 --> 00:02:06,975
+et une vérification sur téléphone est encore
+nécessaire.
+
+25
+00:02:08,250 --> 00:02:14,326
+Pour le même itinéraire, nous pouvons
+comparer trois véhicules. La voiture, le
+taxi
+
+26
+00:02:14,326 --> 00:02:20,256
+et la moto de cinquante centimètres cubes
+utilisent des paramètres différents. La
+
+27
+00:02:20,256 --> 00:02:26,332
+consommation estimée intervient dans les
+coûts. Pour le taxi, le calcul de jour est
+
+28
+00:02:26,332 --> 00:02:32,115
+indicatif. Ces montants ne représentent pas
+un tarif officiel. Nous retenons la
+
+29
+00:02:32,115 --> 00:02:33,726
+voiture pour la suite.
+
+30
+00:02:35,050 --> 00:02:40,824
+Le devis propose ici trente-deux dirhams et
+vingt-quatre centimes. Il affiche sa
+
+31
+00:02:40,824 --> 00:02:46,525
+limite de validité et permet d’ouvrir le
+détail du prix. Le serveur conserve la
+
+32
+00:02:46,525 --> 00:02:52,154
+décomposition et la version des paramètres.
+Pour réserver, le client envoie la
+
+33
+00:02:52,154 --> 00:02:57,639
+référence du devis. Modifier le texte de
+l’écran ne change donc pas la somme
+
+34
+00:02:57,639 --> 00:02:58,505
+enregistrée.
+
+35
+00:02:59,850 --> 00:03:05,671
+Après confirmation, la recherche commence.
+Les offres s’affichent sous forme de
+
+36
+00:03:05,671 --> 00:03:11,713
+fiches. Le passager peut comparer le
+véhicule, la note, les courses précédentes
+et
+
+37
+00:03:11,713 --> 00:03:17,166
+la distance d’approche. Cette dernière est
+une distance à vol d’oiseau. En
+
+38
+00:03:17,166 --> 00:03:22,176
+choisissant Nabil, le passager associe une
+seule offre à sa demande.
+
+39
+00:03:23,450 --> 00:03:29,137
+La voiture avance vers la gare de départ. Le
+premier indicateur décrit le temps
+
+40
+00:03:29,137 --> 00:03:34,823
+nécessaire au conducteur pour rejoindre le
+passager. La position et la distance
+
+41
+00:03:34,823 --> 00:03:40,725
+restante évoluent ensemble. La lecture est
+accélérée. Une fois le trajet commencé,
+
+42
+00:03:40,725 --> 00:03:46,196
+l’indicateur change de sens et décrit le
+temps restant avant la destination.
+
+43
+00:03:47,450 --> 00:03:52,566
+Le conducteur attend au point de rendez-
+vous. L’état de la course distingue
+
+44
+00:03:52,566 --> 00:03:57,886
+clairement son arrivée et le départ
+effectif. Dans cette séquence, le passager
+
+45
+00:03:57,886 --> 00:04:03,616
+confirme qu’il est à bord. Cette commande
+appartient au parcours de simulation. Dans
+
+46
+00:04:03,616 --> 00:04:09,346
+le parcours à deux comptes, le serveur
+vérifie les droits du conducteur avant
+chaque
+
+47
+00:04:09,346 --> 00:04:10,096
+transition.
+
+48
+00:04:11,350 --> 00:04:16,816
+La gare de Rabat Ville devient le point de
+référence. À la fin de la course,
+
+49
+00:04:16,816 --> 00:04:22,570
+l’application affiche le montant estimé et
+propose une évaluation. Le reçu reste
+
+50
+00:04:22,570 --> 00:04:28,396
+disponible dans le récapitulatif. Depuis
+Activité, le passager peut retrouver ses
+
+51
+00:04:28,396 --> 00:04:33,071
+trajets, ce qui est également utile après
+une perte de connexion.
+
+52
+00:04:34,350 --> 00:04:40,026
+Revenons à la particularité du projet. Dans
+Covoiturage, l’étudiant ouvre Mon
+
+53
+00:04:40,026 --> 00:04:45,923
+campus. Après examen de son justificatif et
+approbation de son pass, il voit les
+
+54
+00:04:45,923 --> 00:04:51,968
+départs solidaires compatibles. En l’absence
+d’offre, il peut publier un besoin en
+
+55
+00:04:51,968 --> 00:04:58,086
+indiquant un lieu public et une heure. Le
+conducteur peut alors proposer un départ.
+
+56
+00:04:58,086 --> 00:05:01,845
+Publier une demande ne réserve encore aucune
+place.
+
+57
+00:05:03,150 --> 00:05:09,180
+Du côté conducteur, le formulaire commence
+par les lieux et la date. Il faut ensuite
+
+58
+00:05:09,180 --> 00:05:14,994
+choisir un véhicule, la capacité, la
+fréquence, les conditions et la contribution
+
+59
+00:05:14,994 --> 00:05:21,023
+éventuelle. Un départ peut revenir chaque
+semaine. Les cercles campus facilitent les
+
+60
+00:05:21,023 --> 00:05:26,622
+trajets réguliers, mais chaque date conserve
+sa capacité et sa propre liste de
+
+61
+00:05:26,622 --> 00:05:27,556
+réservations.
+
+62
+00:05:28,850 --> 00:05:34,974
+Dans Mes trajets, le conducteur retrouve une
+demande en attente. Il peut l’accepter
+
+63
+00:05:34,974 --> 00:05:41,098
+ou la refuser. L’acceptation consomme une
+place. Une annulation admissible restitue
+
+64
+00:05:41,098 --> 00:05:47,149
+la capacité une seule fois. La messagerie
+liée à la réservation permet de préciser
+
+65
+00:05:47,149 --> 00:05:53,125
+le rendez-vous. La décision et le nombre de
+places sont contrôlés par le serveur.
+
+66
+00:05:54,450 --> 00:05:59,942
+Le tableau de bord rassemble les comptes,
+les véhicules, les réservations et les
+
+67
+00:05:59,942 --> 00:06:05,709
+paramètres tarifaires. Les relevés de
+carburant sont datés pour suivre l’origine
+des
+
+68
+00:06:05,709 --> 00:06:11,339
+paramètres. Le compteur du pilote est
+volontairement séparé de l’activité simulée.
+
+69
+00:06:11,339 --> 00:06:17,106
+Ici, il n’existe encore aucune course
+consentie utilisable pour valider un modèle
+de
+
+70
+00:06:17,106 --> 00:06:18,136
+durée marocain.
+
+71
+00:06:19,450 --> 00:06:25,441
+Le site React et le client mobile Expo
+partagent les contrats TypeScript. Les deux
+
+72
+00:06:25,441 --> 00:06:31,431
+interrogent la même interface FastAPI.
+C’est là que sont contrôlés l’identité, les
+
+73
+00:06:31,431 --> 00:06:36,989
+autorisations, les devis et les places.
+PostgreSQL et son extension PostGIS
+
+74
+00:06:36,989 --> 00:06:43,052
+conservent les données et permettent les
+recherches géographiques. Le calcul routier
+
+75
+00:06:43,052 --> 00:06:45,145
+est une dépendance distincte.
+
+76
+00:06:46,450 --> 00:06:52,194
+Le schéma se lit en deux parties. En haut,
+un utilisateur peut demander plusieurs
+
+77
+00:06:52,194 --> 00:06:58,080
+devis. Un devis correspond au maximum à une
+course. Chaque changement d’état laisse
+
+78
+00:06:58,080 --> 00:07:04,037
+un événement. En bas, un conducteur associe
+un véhicule à un départ partagé. Un même
+
+79
+00:07:04,037 --> 00:07:09,640
+passager ne peut avoir qu’un seul
+enregistrement de réservation par départ.
+Les
+
+80
+00:07:09,640 --> 00:07:15,455
+dates sont stockées en temps universel et
+affichées selon le fuseau de Casablanca.
+
+81
+00:07:16,750 --> 00:07:22,405
+Un utilisateur peut être passager et
+conducteur. L’inscription publique ne permet
+
+82
+00:07:22,405 --> 00:07:28,131
+pas de devenir administrateur. Une requête
+sans session reçoit le code quatre cent
+
+83
+00:07:28,131 --> 00:07:33,856
+un. Un passager connecté qui demande la
+liste administrative reçoit le code quatre
+
+84
+00:07:33,856 --> 00:07:39,371
+cent trois. Les tests vérifient également
+qu’un ancien jeton ne fonctionne plus
+
+85
+00:07:39,371 --> 00:07:43,770
+après renouvellement, puis que la
+déconnexion ferme la session.
+
+86
+00:07:45,050 --> 00:07:50,542
+Supposons qu’il reste une place et que deux
+demandes arrivent ensemble. Les deux
+
+87
+00:07:50,542 --> 00:07:56,308
+écrans peuvent afficher une place
+disponible. Pour décider, le serveur
+verrouille le
+
+88
+00:07:56,308 --> 00:08:01,799
+départ dans une transaction et relit sa
+capacité. Une seule acceptation aboutit.
+
+89
+00:08:01,799 --> 00:08:07,428
+L’autre reçoit un conflit. Nous avons aussi
+vérifié le cas de deux conducteurs qui
+
+90
+00:08:07,428 --> 00:08:12,920
+tentent d’accepter la même course, et les
+nouvelles tentatives après une réponse
+
+91
+00:08:12,920 --> 00:08:13,400
+perdue.
+
+92
+00:08:14,750 --> 00:08:20,342
+Pour tester la reprise, nous avons saisi une
+adresse, puis coupé le réseau du
+
+93
+00:08:20,342 --> 00:08:26,153
+navigateur. L’application signale
+l’interruption. Quand la connexion revient,
+la
+
+94
+00:08:26,153 --> 00:08:32,254
+saisie est préservée et la session reste
+valide après rechargement. La sonde vérifie
+
+95
+00:08:32,254 --> 00:08:38,064
+uniquement la santé du service. En cas de
+doute sur une réservation, on consulte
+
+96
+00:08:38,064 --> 00:08:43,802
+d’abord son historique. La coupure physique
+au milieu d’une transaction reste à
+
+97
+00:08:43,802 --> 00:08:44,310
+tester.
+
+98
+00:08:45,650 --> 00:08:51,313
+Une sauvegarde n’est utile que si elle peut
+être restaurée. Nous avons créé une
+
+99
+00:08:51,313 --> 00:08:56,761
+archive PostgreSQL et chargé son contenu
+dans une base séparée. La révision
+
+100
+00:08:56,761 --> 00:09:02,711
+quatorze du schéma a été retrouvée. La
+source et la copie contenaient chacune douze
+
+101
+00:09:02,711 --> 00:09:08,231
+comptes. Ce contrôle reste partiel. Pour une
+exploitation réelle, il faudrait
+
+102
+00:09:08,231 --> 00:09:12,030
+comparer les autres tables et vérifier les
+relations.
+
+103
+00:09:13,350 --> 00:09:18,486
+Passons aux données. Le ministère marocain
+de l’Éducation nationale publie un
+
+104
+00:09:18,486 --> 00:09:23,888
+fichier d’établissements scolaires. Il
+contient des adresses et des régions, mais
+
+105
+00:09:23,888 --> 00:09:29,491
+aucune durée de trajet. Nous l’utilisons
+donc pour proposer une région. Pour étudier
+
+106
+00:09:29,491 --> 00:09:34,827
+le temps de trajet, nous avons choisi des
+courses de taxi new-yorkaises avec des
+
+107
+00:09:34,827 --> 00:09:39,963
+heures de départ et d’arrivée observées. Les
+deux expériences répondent à des
+
+108
+00:09:39,963 --> 00:09:41,430
+questions différentes.
+
+109
+00:09:42,750 --> 00:09:48,213
+Git permet de retrouver la version du code,
+des paramètres et des tests. Cette
+
+110
+00:09:48,213 --> 00:09:54,025
+capture montre l’historique local au moment
+du contrôle. Les fichiers privés et les
+
+111
+00:09:54,025 --> 00:09:59,628
+exports volumineux ne sont pas nécessaires
+dans chaque révision. Pour relier une
+
+112
+00:09:59,628 --> 00:10:05,441
+expérience au fichier exact qui a servi à la
+produire, nous utilisons également D V
+
+113
+00:10:05,441 --> 00:10:05,581
+C.
+
+114
+00:10:06,850 --> 00:10:12,312
+DVC enregistre les références des données.
+Les objets eux-mêmes sont conservés
+
+115
+00:10:12,312 --> 00:10:17,910
+dans RustFS, accessible par une interface
+compatible S3. Nous avons utilisé
+
+116
+00:10:17,910 --> 00:10:23,372
+un dossier vide et un cache indépendant pour
+récupérer le classeur et le fichier
+
+117
+00:10:23,372 --> 00:10:28,424
+préparé. Les deux empreintes numériques
+coïncident avec les références. La
+
+118
+00:10:28,424 --> 00:10:33,886
+restauration a donc retrouvé le même
+contenu, et pas simplement deux fichiers de
+
+119
+00:10:33,886 --> 00:10:34,500
+même nom.
+
+120
+00:10:35,850 --> 00:10:41,413
+Le classeur de juillet deux mille vingt-six,
+publié sur le portail marocain des
+
+121
+00:10:41,413 --> 00:10:47,328
+données ouvertes, contient sept mille neuf
+cent soixante-trois établissements. Après
+
+122
+00:10:47,328 --> 00:10:53,173
+normalisation et déduplication, il reste
+sept mille cinq cent quatre-vingt-quatorze
+
+123
+00:10:53,173 --> 00:10:59,088
+adresses distinctes. Le texte en caractères
+latins sert d’entrée. La région observée
+
+124
+00:10:59,088 --> 00:11:04,721
+sert de cible. L’apprentissage, la
+validation et le test disposent de
+partitions
+
+125
+00:11:04,721 --> 00:11:05,355
+séparées.
+
+126
+00:11:06,650 --> 00:11:12,480
+Dans KNIME, le flux graphique lit le fichier
+préparé, filtre les colonnes et élimine
+
+127
+00:11:12,480 --> 00:11:18,101
+les doublons pour contrôler les couples
+région et partition. Les quatre nœuds ont
+
+128
+00:11:18,101 --> 00:11:23,792
+été exécutés. Le résultat contient trente-
+six couples distincts. Les douze régions
+
+129
+00:11:23,792 --> 00:11:29,621
+sont donc présentes dans les trois
+ensembles. Ce contrôle complète la
+déduplication,
+
+130
+00:11:29,621 --> 00:11:33,160
+sans démontrer à lui seul l’absence de toute
+fuite.
+
+131
+00:11:34,450 --> 00:11:39,645
+Dans Orange, les hauteurs des barres
+montrent que toutes les régions ne sont pas
+
+132
+00:11:39,645 --> 00:11:44,776
+aussi fréquentes. Avec la seule exactitude
+globale, les erreurs sur les régions
+
+133
+00:11:44,776 --> 00:11:49,906
+rares risqueraient de passer inaperçues.
+Nous calculons donc un score F1 pour
+
+134
+00:11:49,906 --> 00:11:55,037
+chaque région, en combinant précision et
+rappel. La moyenne de ces douze scores
+
+135
+00:11:55,037 --> 00:11:56,336
+donne le F1 macro.
+
+136
+00:11:57,650 --> 00:12:03,332
+Chaque adresse est découpée en fragments de
+trois à cinq caractères. Avec la méthode
+
+137
+00:12:03,332 --> 00:12:09,013
+TF-IDF, les fragments distinctifs
+reçoivent davantage de poids. Deux
+orthographes
+
+138
+00:12:09,013 --> 00:12:14,492
+voisines peuvent ainsi partager une partie
+de leur représentation. Le vocabulaire
+
+139
+00:12:14,492 --> 00:12:19,700
+est ajusté uniquement sur les données
+d’entraînement. Le classifieur linéaire
+
+140
+00:12:19,700 --> 00:12:24,570
+calcule ensuite un score par région et
+propose celle qui arrive en tête.
+
+141
+00:12:25,850 --> 00:12:31,477
+La comparaison utilise les mêmes mille cent
+trente-neuf adresses de validation. Les
+
+142
+00:12:31,477 --> 00:12:37,103
+cinq plus proches voisins, le classifieur
+bayésien et la régression logistique sont
+
+143
+00:12:37,103 --> 00:12:42,662
+derrière les deux variantes du classifieur à
+marge. Le meilleur F1 macro atteint
+
+144
+00:12:42,662 --> 00:12:48,018
+zéro virgule six neuf sept un. L’écart entre
+les deux premiers est très faible.
+
+145
+00:12:48,018 --> 00:12:52,695
+Cette sélection ne démontre pas une
+supériorité statistique générale.
+
+146
+00:12:53,950 --> 00:12:59,792
+Dans MLflow, la liste de gauche permet de
+retrouver l’expérience. En ouvrant une
+
+147
+00:12:59,792 --> 00:13:05,777
+exécution, nous retrouvons son identifiant,
+ses paramètres et les mesures associées.
+
+148
+00:13:05,777 --> 00:13:11,691
+Ce lien est important pour expliquer un
+choix au jury. On peut remonter du résultat
+
+149
+00:13:11,691 --> 00:13:17,391
+affiché à la configuration qui l’a produit,
+puis retrouver le modèle enregistré.
+
+150
+00:13:18,650 --> 00:13:24,674
+Nous passons maintenant aux mille cent
+quarante adresses de test. Le F1 macro est
+
+151
+00:13:24,674 --> 00:13:30,481
+de zéro virgule six huit deux cinq.
+L’exactitude atteint soixante-quinze virgule
+
+152
+00:13:30,481 --> 00:13:36,433
+vingt-six pour cent. Après masquage, le F1
+macro descend à zéro virgule six cinq
+
+153
+00:13:36,433 --> 00:13:42,530
+trois un. Les noms de lieux jouent donc un
+rôle. Une adresse écrite librement par un
+
+154
+00:13:42,530 --> 00:13:45,215
+passager peut être bien plus ambiguë.
+
+155
+00:13:46,550 --> 00:13:51,841
+Nous avons aussi automatisé la recherche de
+modèles. Prefect orchestre deux
+
+156
+00:13:51,841 --> 00:13:57,484
+expériences, avec FLAML et H2O. Sur
+une représentation simplifiée à cent
+
+157
+00:13:57,484 --> 00:14:03,268
+soixante variables, leurs scores F1 macro
+de validation sont respectivement zéro
+
+158
+00:14:03,268 --> 00:14:09,123
+virgule vingt et un et zéro virgule trente-
+sept environ. H2O utilise une perte
+
+159
+00:14:09,123 --> 00:14:14,978
+logarithmique pour son classement interne.
+Le budget et la représentation diffèrent
+
+160
+00:14:14,978 --> 00:14:20,904
+du modèle complet. Aucun résultat de test
+n’est revendiqué pour ces deux recherches.
+
+161
+00:14:22,250 --> 00:14:27,734
+Pourquoi le modèle propose-t-il Casablanca
+Settat ? La méthode SHAP répartit
+
+162
+00:14:27,734 --> 00:14:33,431
+l’écart entre un score de référence et la
+sortie du modèle. Des fragments du nom
+
+163
+00:14:33,431 --> 00:14:38,986
+Belyout contribuent ici à la proposition. La
+référence négative, augmentée des
+
+164
+00:14:38,986 --> 00:14:44,826
+contributions, donne une marge de zéro
+virgule trente-deux environ. L’addition est
+
+165
+00:14:44,826 --> 00:14:50,310
+contrôlée sur tous les fragments. La marge
+ne représente pas une probabilité.
+
+166
+00:14:51,650 --> 00:14:57,091
+Pour la même adresse, LIME produit cent
+vingt-sept perturbations du texte, puis
+
+167
+00:14:57,091 --> 00:15:02,670
+ajuste un modèle plus simple autour de cet
+exemple. Son approximation de la marge
+
+168
+00:15:02,670 --> 00:15:08,456
+est proche de la valeur initiale. Le
+coefficient de détermination local atteint
+zéro
+
+169
+00:15:08,456 --> 00:15:13,484
+virgule quatre-vingt-quatorze environ. Cette
+mesure décrit la fidélité de
+
+170
+00:15:13,484 --> 00:15:18,650
+l’explication locale. Elle ne prédit pas la
+réussite sur une autre adresse.
+
+171
+00:15:19,950 --> 00:15:24,910
+Passons à la durée des trajets. Nous
+utilisons les taxis jaunes de New York au
+
+172
+00:15:24,910 --> 00:15:30,188
+premier trimestre deux mille vingt-quatre.
+La cible est la différence entre l’heure
+
+173
+00:15:30,188 --> 00:15:35,466
+de dépose et l’heure de prise en charge, en
+minutes. Pour prévoir cette durée avant
+
+174
+00:15:35,466 --> 00:15:40,680
+de partir, le modèle connaît les zones de
+départ et d’arrivée, l’heure et le jour.
+
+175
+00:15:40,680 --> 00:15:45,831
+L’heure finale, le montant réellement payé
+et la distance déjà parcourue seraient
+
+176
+00:15:45,831 --> 00:15:47,230
+des fuites de données.
+
+177
+00:15:48,550 --> 00:15:53,782
+Le protocole respecte le temps. Dix-huit
+mille courses de janvier servent à
+
+178
+00:15:53,782 --> 00:15:59,642
+apprendre. Six mille courses de février
+permettent de choisir. Les six mille courses
+
+179
+00:15:59,642 --> 00:16:05,292
+de mars sont réservées à l’évaluation
+finale. La métrique principale est l’erreur
+
+180
+00:16:05,292 --> 00:16:11,012
+absolue moyenne en minutes. Si quinze
+minutes sont annoncées pour un trajet qui en
+
+181
+00:16:11,012 --> 00:16:14,430
+dure vingt, l’erreur absolue est de cinq
+minutes.
+
+182
+00:16:15,750 --> 00:16:21,551
+Dans Orange, nous ouvrons les résultats de
+comparaison sur février. Quatre approches
+
+183
+00:16:21,551 --> 00:16:27,352
+sont évaluées. La forêt aléatoire obtient la
+plus faible erreur absolue moyenne. Les
+
+184
+00:16:27,352 --> 00:16:32,945
+prétraitements ne sont pas identiques à ceux
+de la chaîne Python. En particulier,
+
+185
+00:16:32,945 --> 00:16:38,608
+Orange utilise une référence par moyenne,
+alors que la référence Python utilise la
+
+186
+00:16:38,608 --> 00:16:43,580
+médiane. Il faut comparer les valeurs à
+l’intérieur de chaque protocole.
+
+187
+00:16:44,850 --> 00:16:50,700
+Voici les résultats Python. Sur mars, la
+référence obtient neuf virgule cinquante-
+
+188
+00:16:50,700 --> 00:16:56,121
+cinq minutes d’erreur moyenne. La régression
+linéaire descend à huit virgule
+
+189
+00:16:56,121 --> 00:17:01,828
+quarante-quatre. Le gradient boosting
+atteint huit virgule trente-huit. La forêt
+
+190
+00:17:01,828 --> 00:17:07,607
+choisie sur février obtient huit virgule
+zéro huit minutes. Sur les valeurs avant
+
+191
+00:17:07,607 --> 00:17:13,457
+arrondi, la réduction par rapport à la
+référence est d’une minute et quarante-sept
+
+192
+00:17:13,457 --> 00:17:14,170
+centièmes.
+
+193
+00:17:15,450 --> 00:17:21,044
+L’erreur absolue médiane vaut cinq virgule
+trente-quatre minutes. Certaines erreurs
+
+194
+00:17:21,044 --> 00:17:26,570
+plus grandes tirent la moyenne vers le haut.
+Le biais moyen est négatif, autour de
+
+195
+00:17:26,570 --> 00:17:32,232
+moins une minute et quatre-vingt-deux
+centièmes. Le modèle sous-estime donc la
+durée
+
+196
+00:17:32,232 --> 00:17:37,758
+en moyenne dans cet échantillon. Les zones
+et le trafic de Rabat et Salé diffèrent
+
+197
+00:17:37,758 --> 00:17:43,150
+de ceux de New York. Cette performance ne
+peut pas être transférée telle quelle.
+
+198
+00:17:44,450 --> 00:17:50,460
+Le registre MLflow distingue le
+classifieur de région et le modèle
+expérimental de
+
+199
+00:17:50,460 --> 00:17:56,470
+durée. Pour chaque version, on peut
+retrouver l’exécution d’origine, les
+paramètres,
+
+200
+00:17:56,470 --> 00:18:02,194
+les métriques et les artefacts. Cette
+traçabilité permet de vérifier quel modèle
+
+201
+00:18:02,194 --> 00:18:08,133
+répond. Si un modèle devient indisponible,
+il faut indiquer explicitement l’origine
+
+202
+00:18:08,133 --> 00:18:09,850
+de la solution de repli.
+
+203
+00:18:11,150 --> 00:18:16,504
+Docker Compose décrit les services de
+l’application. La base doit être disponible
+
+204
+00:18:16,504 --> 00:18:21,461
+pour que les migrations préparent son
+schéma. Le serveur vérifie ensuite sa
+
+205
+00:18:21,461 --> 00:18:27,013
+connexion à la base avant de servir les
+clients. La capture montre les conteneurs et
+
+206
+00:18:27,013 --> 00:18:32,367
+le résultat du contrôle de santé. En cas de
+panne Internet, les composants locaux
+
+207
+00:18:32,367 --> 00:18:37,787
+peuvent continuer à fonctionner, mais les
+fonds de carte et le routage restent des
+
+208
+00:18:37,787 --> 00:18:38,580
+dépendances.
+
+209
+00:18:39,850 --> 00:18:45,915
+Pour Kubernetes, nous avons isolé le service
+de région dans un cluster local. Le
+
+210
+00:18:45,915 --> 00:18:52,283
+déploiement maintient le processus. Le
+service interne lui donne une adresse
+stable.
+
+211
+00:18:52,283 --> 00:18:58,652
+Un conteneur actif ne prouve pas que le bon
+modèle répond. Nous interrogeons donc le
+
+212
+00:18:58,652 --> 00:19:04,565
+service. La réponse indique la version un,
+douze classes et Casablanca Settat.
+
+213
+00:19:04,565 --> 00:19:10,479
+L’empreinte du modèle est aussi vérifiée. Le
+reste de l’application reste sous
+
+214
+00:19:10,479 --> 00:19:11,085
+Compose.
+
+215
+00:19:12,350 --> 00:19:18,220
+Avant le déploiement, le script vérifie le
+code des clients, leur compilation, la
+
+216
+00:19:18,220 --> 00:19:23,801
+sélection des modèles et les règles de
+surveillance. Les tests de l’interface
+
+217
+00:19:23,801 --> 00:19:29,672
+serveur utilisent une base géographique
+isolée. Vingt-trois tests ont réussi. Une
+
+218
+00:19:29,672 --> 00:19:35,760
+erreur doit interrompre la suite. La preuve
+présentée correspond à la chaîne locale.
+
+219
+00:19:35,760 --> 00:19:41,558
+Le fichier de configuration pour GitHub
+Actions existe, sans exécution distante
+
+220
+00:19:41,558 --> 00:19:42,210
+vérifiée.
+
+221
+00:19:43,550 --> 00:19:48,880
+Prometheus collecte les mesures du serveur.
+À gauche, une requête consulte les
+
+222
+00:19:48,880 --> 00:19:54,210
+séries disponibles. À droite, les règles
+chargées permettent de surveiller les
+
+223
+00:19:54,210 --> 00:19:59,609
+situations anormales. Pour vérifier leur
+déclenchement sans provoquer une panne
+
+224
+00:19:59,609 --> 00:20:05,349
+réelle, nous avons injecté des séries
+synthétiques dans l’outil de test. Cela
+valide
+
+225
+00:20:05,349 --> 00:20:09,996
+la logique des règles, sans constituer la
+preuve d’un incident réel.
+
+226
+00:20:11,250 --> 00:20:16,832
+La disponibilité indique si le service
+répond. Le quatre-vingt-quinzième percentile
+
+227
+00:20:16,832 --> 00:20:22,414
+de latence décrit le délai en dessous duquel
+se situent environ quatre-vingt-quinze
+
+228
+00:20:22,414 --> 00:20:27,929
+pour cent des réponses. Les erreurs serveur
+sont suivies séparément. Pour comparer
+
+229
+00:20:27,929 --> 00:20:33,242
+les distributions d’entrée, il faut au moins
+deux cents observations. Nous n’en
+
+230
+00:20:33,242 --> 00:20:38,487
+avons que deux dans cette fenêtre. Aucune
+dérive réelle ne peut être affirmée.
+
+231
+00:20:38,487 --> 00:20:42,590
+Mesurer l’erreur exige aussi de connaître
+les durées finales.
+
+232
+00:20:43,850 --> 00:20:49,854
+Nous testons maintenant deux mécanismes dans
+un registre de laboratoire. D’abord le
+
+233
+00:20:49,854 --> 00:20:55,569
+rejet. Un seuil de zéro virgule soixante-
+cinq est défini pour le F1 macro. Le
+
+234
+00:20:55,569 --> 00:21:01,501
+candidat bayésien n’atteint que zéro virgule
+cinquante-neuf environ. Il reste sous
+
+235
+00:21:01,501 --> 00:21:07,434
+le seuil et son exécution est marquée en
+échec. Ensuite, deux versions admissibles
+
+236
+00:21:07,434 --> 00:21:11,051
+permettent de vérifier un retour arrière
+contrôlé.
+
+237
+00:21:12,350 --> 00:21:17,976
+L’alias de production du laboratoire pointe
+initialement vers la version cinq. Il
+
+238
+00:21:17,976 --> 00:21:23,325
+est déplacé vers la version six, puis
+revient à la version cinq. Après chaque
+
+239
+00:21:23,325 --> 00:21:29,090
+changement, nous soumettons la même adresse
+et observons la version qui répond. Une
+
+240
+00:21:29,090 --> 00:21:34,647
+requête valide retourne le code deux cents
+et une entrée invalide le code quatre
+
+241
+00:21:34,647 --> 00:21:38,675
+cents. Le registre principal conserve sa
+version initiale.
+
+242
+00:21:39,950 --> 00:21:45,575
+Pour conclure, revenons à notre étudiant. Il
+peut rechercher une offre, exprimer son
+
+243
+00:21:45,575 --> 00:21:51,200
+besoin et demander une place au conducteur.
+La chaîne technique permet de suivre les
+
+244
+00:21:51,200 --> 00:21:56,690
+données, comparer les modèles, expliquer une
+proposition et restaurer une version.
+
+245
+00:21:56,690 --> 00:22:01,779
+Les prochaines étapes sont les essais sur
+appareils physiques et la collecte
+
+246
+00:22:01,779 --> 00:22:07,337
+volontaire de trajets marocains. Nous
+pourrons alors comparer les durées
+réellement
+
+247
+00:22:07,337 --> 00:22:12,359
+observées à Rabat et Salé avec les
+estimations du routage. Merci pour votre
+
+248
+00:22:12,359 --> 00:22:13,029
+attention.
+

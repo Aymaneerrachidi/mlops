@@ -1,0 +1,36 @@
+\documentclass{article}
+\usepackage[paperwidth=16cm,paperheight=9cm,margin=0cm,noheadfoot]{geometry}
+\usepackage{fontspec,graphicx,tikz}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={Dini Meak | Soutenance EMSI},pdfauthor={Aymane Er-Rachidi, Oussama Essalhi, Yousser Deraoui}}
+\setmainfont{Manrope-500.ttf}[Path=fonts/,BoldFont=Manrope-800.ttf,Ligatures=TeX]
+\newfontface\heavy{Manrope-800.ttf}[Path=fonts/,LetterSpace=-2.1]
+\newfontface\semi{Manrope-700.ttf}[Path=fonts/]
+\newfontface\labeltype{Manrope-800.ttf}[Path=fonts/,LetterSpace=10]
+\newfontface\editorial{texgyrepagella-italic.otf}
+\definecolor{ink}{HTML}{101C35}
+\definecolor{blue}{HTML}{214BCE}
+\definecolor{fog}{HTML}{F0F4FB}
+\definecolor{soft}{HTML}{4A5973}
+\definecolor{line}{HTML}{D0DAEB}
+\definecolor{sky}{HTML}{B4CCFF}
+\pagestyle{empty}
+\setlength\parindent{0pt}
+\hyphenpenalty=10000
+\emergencystretch=1em
+\newcommand{\sz}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\startpage}[1]{\noindent\begin{tikzpicture}[remember picture,overlay,shift={(current page.north west)},x=1cm,y=-1cm,inner sep=0pt,outer sep=0pt]
+\fill[#1] (0,0) rectangle (16,9);}
+\newcommand{\finish}{\end{tikzpicture}\par\clearpage}
+\newcommand{\txt}[7]{\node[anchor=north west,text width=#3cm,align=left,text=#4,font=\sz{#5}{#6}] at (#1,#2) {#7};}
+\newcommand{\tagline}[4]{\node[anchor=west,text=#3,font=\labeltype\sz{6.6}{8}] at (#1,#2) {#4};}
+\newcommand{\dmimage}[5]{\node at (#1,#2){\includegraphics[width=#3cm,height=#4cm,keepaspectratio]{figures/#5}};}
+\newcommand{\ruleline}[5]{\draw[#5,line width=.48pt] (#1,#2)--(#3,#4);}
+\newcommand{\mast}[4]{\tagline{.66}{.48}{#3}{DINI MEAK \hspace{2mm} / \hspace{2mm} #1}
+\node[anchor=east,text=#4,font=\semi\sz{7.3}{8}] at (15.34,.48){#2\hspace{1.5mm}/\hspace{1.5mm}48};}
+\newsavebox{\headingbox}
+\newcommand{\heading}[3]{\node[anchor=west,text=#1,font=\heavy\sz{#3}{23}] at (.63,1.38) {#2};}
+\newcommand{\foot}[2]{\ruleline{.66}{8.23}{15.34}{8.23}{line}\txt{.66}{8.42}{14.68}{#1}{7.35}{9.1}{#2}}
+\begin{document}
+\input{planches}
+\end{document}

@@ -1,0 +1,143 @@
+01   Dini Meak
+Comment aider un étudiant à rejoindre son campus quand une voiture effectue déjà le même trajet ? C’est le point de départ de Dini Meak, un projet réalisé à l’École Marocaine des Sciences de l’Ingénieur. Nous allons suivre une réservation à Rabat et Salé, puis examiner les données, les modèles et leur déploiement. Les comptes, les conducteurs et leurs déplacements sont simulés pour cette présentation. Aucun paiement réel n’a lieu.
+
+02   Une place libre pour rejoindre Agdal
+Voici un départ de la gare de Rabat Ville vers Agdal. L’étudiant voit l’horaire, le rendez-vous et les places encore libres. Le zéro indique que le conducteur offre la place. Un étudiant vérifié peut en faire la demande, mais seul l’accord du conducteur confirme sa réservation.
+
+03   Trois façons de se déplacer
+Trois situations coexistent. Pour une course immédiate ou programmée, le passager décide du trajet. Pour un covoiturage, il rejoint un départ publié par un conducteur et contribue aux frais. Enfin, une place solidaire repose sur le volontariat. Le pass étudiant donne accès à ces offres, sans garantir leur disponibilité.
+
+04   D’où partez-vous ?
+Commençons par une course. Dans le premier champ, le passager recherche la gare de Salé Tabriquet. Il choisit ensuite la gare de Rabat Ville. La carte montre les points de départ et de destination. En cas de refus de la géolocalisation, la saisie manuelle reste possible. Une fois les deux points choisis, le passager peut demander les prix.
+
+05   La réservation sur petit écran
+Le menu de langue donne directement accès au français, à l’arabe et à la darija. Le choix est conservé à la prochaine ouverture. Sur les deux vues web étroites, la carte passe au-dessus du formulaire et les actions restent accessibles en bas. L’application native partage la logique métier. Les traductions restent partielles et une vérification sur téléphone est encore nécessaire.
+
+06   Voiture, taxi ou moto ?
+Pour le même itinéraire, nous pouvons comparer trois véhicules. La voiture, le taxi et la moto de cinquante centimètres cubes utilisent des paramètres différents. La consommation estimée intervient dans les coûts. Pour le taxi, le calcul de jour est indicatif. Ces montants ne représentent pas un tarif officiel. Nous retenons la voiture pour la suite.
+
+07   Un devis avant tout engagement
+Le devis propose ici trente-deux dirhams et vingt-quatre centimes. Il affiche sa limite de validité et permet d’ouvrir le détail du prix. Le serveur conserve la décomposition et la version des paramètres. Pour réserver, le client envoie la référence du devis. Modifier le texte de l’écran ne change donc pas la somme enregistrée.
+
+08   Le passager choisit son conducteur
+Après confirmation, la recherche commence. Les offres s’affichent sous forme de fiches. Le passager peut comparer le véhicule, la note, les courses précédentes et la distance d’approche. Cette dernière est une distance à vol d’oiseau. En choisissant Nabil, le passager associe une seule offre à sa demande.
+
+09   Du rendez-vous à la destination
+La voiture avance vers la gare de départ. Le premier indicateur décrit le temps nécessaire au conducteur pour rejoindre le passager. La position et la distance restante évoluent ensemble. La lecture est accélérée. Une fois le trajet commencé, l’indicateur change de sens et décrit le temps restant avant la destination.
+
+10   Le conducteur est arrivé
+Le conducteur attend au point de rendez-vous. L’état de la course distingue clairement son arrivée et le départ effectif. Dans cette séquence, le passager confirme qu’il est à bord. Cette commande appartient au parcours de simulation. Dans le parcours à deux comptes, le serveur vérifie les droits du conducteur avant chaque transition.
+
+11   Après le trajet
+La gare de Rabat Ville devient le point de référence. À la fin de la course, l’application affiche le montant estimé et propose une évaluation. Le reçu reste disponible dans le récapitulatif. Depuis Activité, le passager peut retrouver ses trajets, ce qui est également utile après une perte de connexion.
+
+12   Et si aucune offre ne convient ?
+Revenons à la particularité du projet. Dans Covoiturage, l’étudiant ouvre Mon campus. Après examen de son justificatif et approbation de son pass, il voit les départs solidaires compatibles. En l’absence d’offre, il peut publier un besoin en indiquant un lieu public et une heure. Le conducteur peut alors proposer un départ. Publier une demande ne réserve encore aucune place.
+
+13   Un départ ponctuel ou régulier
+Du côté conducteur, le formulaire commence par les lieux et la date. Il faut ensuite choisir un véhicule, la capacité, la fréquence, les conditions et la contribution éventuelle. Un départ peut revenir chaque semaine. Les cercles campus facilitent les trajets réguliers, mais chaque date conserve sa capacité et sa propre liste de réservations.
+
+14   Le conducteur garde la décision
+Dans Mes trajets, le conducteur retrouve une demande en attente. Il peut l’accepter ou la refuser. L’acceptation consomme une place. Une annulation admissible restitue la capacité une seule fois. La messagerie liée à la réservation permet de préciser le rendez-vous. La décision et le nombre de places sont contrôlés par le serveur.
+
+15   Le tableau de bord du pilote
+Le tableau de bord rassemble les comptes, les véhicules, les réservations et les paramètres tarifaires. Les relevés de carburant sont datés pour suivre l’origine des paramètres. Le compteur du pilote est volontairement séparé de l’activité simulée. Ici, il n’existe encore aucune course consentie utilisable pour valider un modèle de durée marocain.
+
+16   Une API commune au web et à Expo
+Le site React et le client mobile Expo partagent les contrats TypeScript. Les deux interrogent la même interface FastAPI. C’est là que sont contrôlés l’identité, les autorisations, les devis et les places. PostgreSQL et son extension PostGIS conservent les données et permettent les recherches géographiques. Le calcul routier est une dépendance distincte.
+
+17   Du devis à la réservation
+Le schéma se lit en deux parties. En haut, un utilisateur peut demander plusieurs devis. Un devis correspond au maximum à une course. Chaque changement d’état laisse un événement. En bas, un conducteur associe un véhicule à un départ partagé. Un même passager ne peut avoir qu’un seul enregistrement de réservation par départ. Les dates sont stockées en temps universel et affichées selon le fuseau de Casablanca.
+
+18   Qui peut faire quoi ?
+Un utilisateur peut être passager et conducteur. L’inscription publique ne permet pas de devenir administrateur. Une requête sans session reçoit le code quatre cent un. Un passager connecté qui demande la liste administrative reçoit le code quatre cent trois. Les tests vérifient également qu’un ancien jeton ne fonctionne plus après renouvellement, puis que la déconnexion ferme la session.
+
+19   Une seule place, deux demandes
+Supposons qu’il reste une place et que deux demandes arrivent ensemble. Les deux écrans peuvent afficher une place disponible. Pour décider, le serveur verrouille le départ dans une transaction et relit sa capacité. Une seule acceptation aboutit. L’autre reçoit un conflit. Nous avons aussi vérifié le cas de deux conducteurs qui tentent d’accepter la même course, et les nouvelles tentatives après une réponse perdue.
+
+20   Si le réseau tombe
+Pour tester la reprise, nous avons saisi une adresse, puis coupé le réseau du navigateur. L’application signale l’interruption. Quand la connexion revient, la saisie est préservée et la session reste valide après rechargement. La sonde vérifie uniquement la santé du service. En cas de doute sur une réservation, on consulte d’abord son historique. La coupure physique au milieu d’une transaction reste à tester.
+
+21   Restaurer une copie de la base
+Une sauvegarde n’est utile que si elle peut être restaurée. Nous avons créé une archive PostgreSQL et chargé son contenu dans une base séparée. La révision quatorze du schéma a été retrouvée. La source et la copie contenaient chacune douze comptes. Ce contrôle reste partiel. Pour une exploitation réelle, il faudrait comparer les autres tables et vérifier les relations.
+
+22   Deux questions, deux jeux de données
+Passons aux données. Le ministère marocain de l’Éducation nationale publie un fichier d’établissements scolaires. Il contient des adresses et des régions, mais aucune durée de trajet. Nous l’utilisons donc pour proposer une région. Pour étudier le temps de trajet, nous avons choisi des courses de taxi new-yorkaises avec des heures de départ et d’arrivée observées. Les deux expériences répondent à des questions différentes.
+
+23   Retrouver le code de l’expérience
+Git permet de retrouver la version du code, des paramètres et des tests. Cette capture montre l’historique local au moment du contrôle. Les fichiers privés et les exports volumineux ne sont pas nécessaires dans chaque révision. Pour relier une expérience au fichier exact qui a servi à la produire, nous utilisons également DVC.
+
+24   Restaurer les données depuis RustFS
+DVC enregistre les références des données. Les objets eux-mêmes sont conservés dans RustFS, accessible par une interface compatible S3. Nous avons utilisé un dossier vide et un cache indépendant pour récupérer le classeur et le fichier préparé. Les deux empreintes numériques coïncident avec les références. La restauration a donc retrouvé le même contenu, et pas simplement deux fichiers de même nom.
+
+25   Des écoles aux adresses uniques
+Le classeur de juillet deux mille vingt-six, publié sur le portail marocain des données ouvertes, contient sept mille neuf cent soixante-trois établissements. Après normalisation et déduplication, il reste sept mille cinq cent quatre-vingt-quatorze adresses distinctes. Le texte en caractères latins sert d’entrée. La région observée sert de cible. L’apprentissage, la validation et le test disposent de partitions séparées.
+
+26   Douze régions dans chaque partition
+Dans KNIME, le flux graphique lit le fichier préparé, filtre les colonnes et élimine les doublons pour contrôler les couples région et partition. Les quatre nœuds ont été exécutés. Le résultat contient trente-six couples distincts. Les douze régions sont donc présentes dans les trois ensembles. Ce contrôle complète la déduplication, sans démontrer à lui seul l’absence de toute fuite.
+
+27   Les régions sont inégalement représentées
+Dans Orange, les hauteurs des barres montrent que toutes les régions ne sont pas aussi fréquentes. Avec la seule exactitude globale, les erreurs sur les régions rares risqueraient de passer inaperçues. Nous calculons donc un score F1 pour chaque région, en combinant précision et rappel. La moyenne de ces douze scores donne le F1 macro.
+
+28   Comment une adresse devient un score
+Chaque adresse est découpée en fragments de trois à cinq caractères. Avec la méthode TF-IDF, les fragments distinctifs reçoivent davantage de poids. Deux orthographes voisines peuvent ainsi partager une partie de leur représentation. Le vocabulaire est ajusté uniquement sur les données d’entraînement. Le classifieur linéaire calcule ensuite un score par région et propose celle qui arrive en tête.
+
+29   Le choix du classifieur
+La comparaison utilise les mêmes mille cent trente-neuf adresses de validation. Les cinq plus proches voisins, le classifieur bayésien et la régression logistique sont derrière les deux variantes du classifieur à marge. Le meilleur F1 macro atteint zéro virgule six neuf sept un. L’écart entre les deux premiers est très faible. Cette sélection ne démontre pas une supériorité statistique générale.
+
+30   De l’expérience à l’exécution
+Dans MLflow, la liste de gauche permet de retrouver l’expérience. En ouvrant une exécution, nous retrouvons son identifiant, ses paramètres et les mesures associées. Ce lien est important pour expliquer un choix au jury. On peut remonter du résultat affiché à la configuration qui l’a produit, puis retrouver le modèle enregistré.
+
+31   Le résultat sur les adresses inédites
+Nous passons maintenant aux mille cent quarante adresses de test. Le F1 macro est de zéro virgule six huit deux cinq. L’exactitude atteint soixante-quinze virgule vingt-six pour cent. Après masquage, le F1 macro descend à zéro virgule six cinq trois un. Les noms de lieux jouent donc un rôle. Une adresse écrite librement par un passager peut être bien plus ambiguë.
+
+32   Que proposent FLAML et H2O ?
+Nous avons aussi automatisé la recherche de modèles. Prefect orchestre deux expériences, avec FLAML et H2O. Sur une représentation simplifiée à cent soixante variables, leurs scores F1 macro de validation sont respectivement zéro virgule vingt et un et zéro virgule trente-sept environ. H2O utilise une perte logarithmique pour son classement interne. Le budget et la représentation diffèrent du modèle complet. Aucun résultat de test n’est revendiqué pour ces deux recherches.
+
+33   Pourquoi Casablanca-Settat ?
+Pourquoi le modèle propose-t-il Casablanca Settat ? La méthode SHAP répartit l’écart entre un score de référence et la sortie du modèle. Des fragments du nom Belyout contribuent ici à la proposition. La référence négative, augmentée des contributions, donne une marge de zéro virgule trente-deux environ. L’addition est contrôlée sur tous les fragments. La marge ne représente pas une probabilité.
+
+34   Une seconde explication avec LIME
+Pour la même adresse, LIME produit cent vingt-sept perturbations du texte, puis ajuste un modèle plus simple autour de cet exemple. Son approximation de la marge est proche de la valeur initiale. Le coefficient de détermination local atteint zéro virgule quatre-vingt-quatorze environ. Cette mesure décrit la fidélité de l’explication locale. Elle ne prédit pas la réussite sur une autre adresse.
+
+35   Combien de minutes dure le trajet ?
+Passons à la durée des trajets. Nous utilisons les taxis jaunes de New York au premier trimestre deux mille vingt-quatre. La cible est la différence entre l’heure de dépose et l’heure de prise en charge, en minutes. Pour prévoir cette durée avant de partir, le modèle connaît les zones de départ et d’arrivée, l’heure et le jour. L’heure finale, le montant réellement payé et la distance déjà parcourue seraient des fuites de données.
+
+36   Apprendre sur le passé, tester sur le futur
+Le protocole respecte le temps. Dix-huit mille courses de janvier servent à apprendre. Six mille courses de février permettent de choisir. Les six mille courses de mars sont réservées à l’évaluation finale. La métrique principale est l’erreur absolue moyenne en minutes. Si quinze minutes sont annoncées pour un trajet qui en dure vingt, l’erreur absolue est de cinq minutes.
+
+37   Quatre méthodes comparées dans Orange
+Dans Orange, nous ouvrons les résultats de comparaison sur février. Quatre approches sont évaluées. La forêt aléatoire obtient la plus faible erreur absolue moyenne. Les prétraitements ne sont pas identiques à ceux de la chaîne Python. En particulier, Orange utilise une référence par moyenne, alors que la référence Python utilise la médiane. Il faut comparer les valeurs à l’intérieur de chaque protocole.
+
+38   La forêt réduit l’erreur de 1,47 minute
+Voici les résultats Python. Sur mars, la référence obtient neuf virgule cinquante-cinq minutes d’erreur moyenne. La régression linéaire descend à huit virgule quarante-quatre. Le gradient boosting atteint huit virgule trente-huit. La forêt choisie sur février obtient huit virgule zéro huit minutes. Sur les valeurs avant arrondi, la réduction par rapport à la référence est d’une minute et quarante-sept centièmes.
+
+39   Ce que la moyenne laisse de côté
+L’erreur absolue médiane vaut cinq virgule trente-quatre minutes. Certaines erreurs plus grandes tirent la moyenne vers le haut. Le biais moyen est négatif, autour de moins une minute et quatre-vingt-deux centièmes. Le modèle sous-estime donc la durée en moyenne dans cet échantillon. Les zones et le trafic de Rabat et Salé diffèrent de ceux de New York. Cette performance ne peut pas être transférée telle quelle.
+
+40   Un registre par tâche
+Le registre MLflow distingue le classifieur de région et le modèle expérimental de durée. Pour chaque version, on peut retrouver l’exécution d’origine, les paramètres, les métriques et les artefacts. Cette traçabilité permet de vérifier quel modèle répond. Si un modèle devient indisponible, il faut indiquer explicitement l’origine de la solution de repli.
+
+41   Démarrer les services avec Docker
+Docker Compose décrit les services de l’application. La base doit être disponible pour que les migrations préparent son schéma. Le serveur vérifie ensuite sa connexion à la base avant de servir les clients. La capture montre les conteneurs et le résultat du contrôle de santé. En cas de panne Internet, les composants locaux peuvent continuer à fonctionner, mais les fonds de carte et le routage restent des dépendances.
+
+42   Interroger le service Kubernetes
+Pour Kubernetes, nous avons isolé le service de région dans un cluster local. Le déploiement maintient le processus. Le service interne lui donne une adresse stable. Un conteneur actif ne prouve pas que le bon modèle répond. Nous interrogeons donc le service. La réponse indique la version un, douze classes et Casablanca Settat. L’empreinte du modèle est aussi vérifiée. Le reste de l’application reste sous Compose.
+
+43   Les contrôles avant déploiement
+Avant le déploiement, le script vérifie le code des clients, leur compilation, la sélection des modèles et les règles de surveillance. Les tests de l’interface serveur utilisent une base géographique isolée. Vingt-trois tests ont réussi. Une erreur doit interrompre la suite. La preuve présentée correspond à la chaîne locale. Le fichier de configuration pour GitHub Actions existe, sans exécution distante vérifiée.
+
+44   De la requête aux alertes
+Prometheus collecte les mesures du serveur. À gauche, une requête consulte les séries disponibles. À droite, les règles chargées permettent de surveiller les situations anormales. Pour vérifier leur déclenchement sans provoquer une panne réelle, nous avons injecté des séries synthétiques dans l’outil de test. Cela valide la logique des règles, sans constituer la preuve d’un incident réel.
+
+45   Peut-on déjà mesurer la dérive ?
+La disponibilité indique si le service répond. Le quatre-vingt-quinzième percentile de latence décrit le délai en dessous duquel se situent environ quatre-vingt-quinze pour cent des réponses. Les erreurs serveur sont suivies séparément. Pour comparer les distributions d’entrée, il faut au moins deux cents observations. Nous n’en avons que deux dans cette fenêtre. Aucune dérive réelle ne peut être affirmée. Mesurer l’erreur exige aussi de connaître les durées finales.
+
+46   Refuser un candidat et revenir en arrière
+Nous testons maintenant deux mécanismes dans un registre de laboratoire. D’abord le rejet. Un seuil de zéro virgule soixante-cinq est défini pour le F1 macro. Le candidat bayésien n’atteint que zéro virgule cinquante-neuf environ. Il reste sous le seuil et son exécution est marquée en échec. Ensuite, deux versions admissibles permettent de vérifier un retour arrière contrôlé.
+
+47   La version précédente répond à nouveau
+L’alias de production du laboratoire pointe initialement vers la version cinq. Il est déplacé vers la version six, puis revient à la version cinq. Après chaque changement, nous soumettons la même adresse et observons la version qui répond. Une requête valide retourne le code deux cents et une entrée invalide le code quatre cents. Le registre principal conserve sa version initiale.
+
+48   La suite se joue à Rabat–Salé
+Pour conclure, revenons à notre étudiant. Il peut rechercher une offre, exprimer son besoin et demander une place au conducteur. La chaîne technique permet de suivre les données, comparer les modèles, expliquer une proposition et restaurer une version. Les prochaines étapes sont les essais sur appareils physiques et la collecte volontaire de trajets marocains. Nous pourrons alors comparer les durées réellement observées à Rabat et Salé avec les estimations du routage. Merci pour votre attention.
