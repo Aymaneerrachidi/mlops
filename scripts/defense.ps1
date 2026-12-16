@@ -2,7 +2,7 @@ param([switch]$Offline,[switch]$Check,[switch]$Mobile)
 $ErrorActionPreference = 'Stop'
 Set-Location (Split-Path -Parent $PSScriptRoot)
 function Show-LocalDemo {
-    foreach ($file in 'soutenance/Soutenance/Dini-Meak.mp4','soutenance/Soutenance/Dini-Meak-Soutenance.pdf','soutenance/Defense/Dini-Meak.mp4','soutenance/Defense/Dini-Meak.pdf','validation/preuves-cycle/Cycle-MLOps.pdf') {
+    foreach ($file in 'soutenance/Atelier/Dini-Meak-App.mp4','soutenance/Atelier/Dini-Meak-Soutenance.pdf','soutenance/Soutenance/Dini-Meak.mp4','soutenance/Soutenance/Dini-Meak-Soutenance.pdf','soutenance/Defense/Dini-Meak.mp4','soutenance/Defense/Dini-Meak.pdf','validation/preuves-cycle/Cycle-MLOps.pdf') {
         if ((Test-Path -LiteralPath $file) -and (Get-Item -LiteralPath $file).Length -gt 4096) {
             Write-Output "Local backup ready ($file)"
             if (!$Check) { Invoke-Item -LiteralPath $file }

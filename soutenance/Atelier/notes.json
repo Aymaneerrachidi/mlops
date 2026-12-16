@@ -1,0 +1,316 @@
+{
+ "notes": [
+  [
+   "Aymane Er-Rachidi",
+   "Dini Meak",
+   "Scénario avec comptes fictifs, trajets et positions simulés. Aucun paiement réel. Présenter le trinôme et la zone pilote. Ouvrir avec une question simple. Comment rejoindre son campus demain matin si une voiture qui fait déjà ce trajet dispose d’une place libre ? Réserver deux minutes et quarante-quatre secondes à la vidéo après la troisième planche. Revenir ensuite sur le choix du véhicule et les offres."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Une place libre pour rejoindre Agdal",
+   "Montrer la date, le nombre de places et le prix nul. Préciser que cette offre dépend d’un volontaire. La plateforme ne promet pas une voiture gratuite à tout étudiant."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Trois façons de se déplacer",
+   "Comparer le même déplacement selon deux intentions. Dans une course, le passager définit le besoin. Dans un covoiturage, le conducteur effectue déjà le déplacement et partage des places."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Partir maintenant ou programmer le trajet",
+   "Montrer le départ avant de parler des prix. Le bleu identifie les actions et la route. La localisation est facultative, ce qui permet de réserver depuis un autre lieu."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "La réservation sur petit écran",
+   "Les deux vues sont des captures du web à 390 pixels. Les applications partagent les composants métier, mais le rendu natif Expo reste à contrôler sur un téléphone. Les traductions ne couvrent pas encore tous les textes."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Voiture, taxi ou moto ?",
+   "Expliquer que la consommation d’une petite moto et celle d’une voiture diffèrent. Éviter de déduire un tarif réglementé de notre barème. Montrer la monnaie et le choix du véhicule."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Un devis avant tout engagement",
+   "Un client modifié ne doit pas pouvoir fixer le prix. Le serveur vérifie le propriétaire et la validité du devis. Distinguer la prévision de durée du calcul métier et du partage de frais."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Le passager choisit son conducteur",
+   "Montrer le nom et la distance. Les profils, les notes et les mouvements de cette course appartiennent à la démonstration. Deux conducteurs concurrents ne doivent jamais obtenir la même course."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Du rendez-vous à la destination",
+   "Montrer le marqueur mobile, puis le passage de la distance d’approche à la distance restante. Le mouvement et l’horloge sont accélérés pour cette séquence."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Le conducteur est arrivé",
+   "Dans le parcours réel, le conducteur effectue les transitions autorisées. Le bouton présenté ici permet uniquement de piloter le scénario de démonstration. Ne pas confondre ce bouton et une permission générale."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Retrouver et gérer ses trajets",
+   "Ouvrir le récapitulatif et montrer les étoiles. Le passager peut retrouver la trace de ses déplacements dans Activité. Aucun débit bancaire ne se produit. Montrer les notifications, le profil et les réglages de confidentialité. Les écrans de QR ne donnent lieu à aucun scan pendant la vidéo."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Et si aucune offre ne convient ?",
+   "Expliquer la différence entre publier un besoin et réserver une place. Le justificatif étudiant doit être examiné avant activation. Le pass ne dispense pas de la décision du conducteur."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Un départ ponctuel ou régulier",
+   "Les cercles campus réunissent les personnes concernées par un trajet régulier. Une inscription au cercle ne vaut pas réservation. L’étudiant peut sélectionner les jours qui lui conviennent."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Un cercle, plusieurs départs possibles",
+   "Prendre l’exemple de deux étudiants qui demandent la dernière place en même temps. La décision finale doit être vérifiée en base, même si les deux écrans affichaient une place libre."
+  ],
+  [
+   "Aymane Er-Rachidi",
+   "Deux tableaux de bord, deux responsabilités",
+   "Montrer le compteur du pilote et rappeler que les courses simulées ne servent pas de vérité terrain. Passer la parole à Oussama pour expliquer comment le serveur garantit ces règles."
+  ],
+  [
+   "Oussama Essalhi",
+   "Une API commune au web et à Expo",
+   "Partir des deux clients TypeScript. Les contrôles décisifs sont dans FastAPI. PostgreSQL et PostGIS conservent les données et permettent les recherches géographiques. Le routage dépend d’un service distinct."
+  ],
+  [
+   "Oussama Essalhi",
+   "Du devis à la réservation",
+   "Lire le diagramme de gauche à droite. Une course référence un devis unique et possède plusieurs événements. Une réservation de covoiturage est unique pour un départ et un passager. La base stocke les instants en UTC."
+  ],
+  [
+   "Oussama Essalhi",
+   "FastAPI vérifie les droits de chaque compte",
+   "Donner un exemple concret. Sans session, une consultation privée reçoit le code 401. Un passager connecté qui tente d’ouvrir la liste administrative reçoit le code 403. Le masquage des boutons ne suffit pas."
+  ],
+  [
+   "Oussama Essalhi",
+   "Une seule place, deux demandes",
+   "Comparer avec la course immédiate. Le même principe protège l’affectation à un conducteur unique. Citer le test concurrent, puis la nouvelle tentative après perte de réponse et la libération de place après annulation."
+  ],
+  [
+   "Oussama Essalhi",
+   "Si le réseau tombe",
+   "La reprise vérifiée concerne une saisie dans le navigateur. Nous n’avons pas coupé un réseau physique en pleine transaction. Une erreur réseau pendant le renouvellement mobile ne doit plus effacer la session."
+  ],
+  [
+   "Oussama Essalhi",
+   "Restaurer une copie de la base",
+   "Préciser que les sauvegardes contiennent des données privées et restent hors du dossier de présentation. Faire régulièrement un exercice de restauration, en élargissant les contrôles à toutes les tables."
+  ],
+  [
+   "Oussama Essalhi",
+   "Deux questions, deux jeux de données",
+   "Le fichier scolaire marocain ne comporte pas de durée. En inventer une aurait transformé une estimation en fausse observation. Nous avons donc séparé les objectifs et leurs métriques."
+  ],
+  [
+   "Oussama Essalhi",
+   "Du code Git au notebook Jupyter",
+   "Montrer le statut propre au moment de cette capture. L’historique est local. Les fichiers de versionnement DVC permettent d’associer les données à la révision du code."
+  ],
+  [
+   "Oussama Essalhi",
+   "Restaurer les données depuis RustFS",
+   "Distinguer les métadonnées versionnées dans Git du contenu envoyé dans RustFS. Un cache indépendant évite de valider par erreur une copie qui était déjà sur le poste."
+  ],
+  [
+   "Oussama Essalhi",
+   "Du classeur MENPS aux données préparées",
+   "On évite de laisser une même adresse normalisée dans plusieurs ensembles. Le modèle ne reçoit ni le champ région ni une liste de codes qui lui donnerait directement la réponse."
+  ],
+  [
+   "Oussama Essalhi",
+   "Douze régions dans chaque partition",
+   "Suivre les nœuds verts dans le sens des flèches. Ce contrôle confirme la présence des régions. Il ne démontre pas à lui seul l’absence de fuite entre les partitions."
+  ],
+  [
+   "Oussama Essalhi",
+   "Orange · Explorer les régions du Maroc",
+   "Suivre les trois connexions depuis le fichier. La table permet de contrôler les types. La distribution visualise les effectifs. Le diagramme en boîte permet de croiser des groupes. "
+  ],
+  [
+   "Oussama Essalhi",
+   "Des effectifs inégaux entre les régions",
+   "Montrer les régions rares dans l’histogramme. Une forte exactitude globale pourrait cacher leurs erreurs. Pour chacune, le F1 combine la précision des propositions et le rappel des exemples effectivement retrouvés."
+  ],
+  [
+   "Oussama Essalhi",
+   "Le choix du classifieur",
+   "Expliquer qu’un fragment peut indiquer un nom de quartier. Le vocabulaire et les poids sont ajustés sur l’entraînement. Une marge élevée ne constitue pas une probabilité fiable. Comparer les cinq candidats sur les mêmes lignes. L’écart entre les deux configurations SVM reste très faible. On retient le meilleur score observé sans prétendre à une supériorité statistique. Oussama ouvre ensuite la trace MLflow et termine sur le résultat du test."
+  ],
+  [
+   "Oussama Essalhi",
+   "De l’expérience à l’exécution",
+   "Sélectionner l’expérience MENPS, puis ouvrir le run LinearSVC. Montrer les paramètres, la date et l’identifiant. Les métriques sont liées à cette exécution."
+  ],
+  [
+   "Oussama Essalhi",
+   "Du score MLflow à la suggestion dans l’application",
+   "Distinguer ces résultats du score de sélection précédent. Une adresse d’école diffère d’une instruction de rendez-vous libre. Yousser présente maintenant les essais AutoML, les explications et les durées."
+  ],
+  [
+   "Yousser Deraoui",
+   "Prefect orchestre FLAML et H2O",
+   "Le classement interne H2O utilise la logloss. Nous recalculons un F1 macro sur la validation. La représentation et le budget diffèrent du SVM complet. Les deux essais n’ont pas été évalués sur le test. La première capture est historique. Le score H2O de cette première recherche diffère du score obtenu lors de la répétition."
+  ],
+  [
+   "Yousser Deraoui",
+   "Pourquoi Casablanca-Settat ?",
+   "Expliquer que SHAP répartit la différence entre la sortie du modèle et une référence issue des données d’entraînement. L’addition est vérifiée sur toutes les contributions. Seules les plus fortes sont affichées."
+  ],
+  [
+   "Yousser Deraoui",
+   "Une seconde explication avec LIME",
+   "Comparer la marge réelle de 0,320 et la marge approchée de 0,344. Cette proximité ne donne ni une probabilité de justesse ni une garantie sur les autres adresses."
+  ],
+  [
+   "Yousser Deraoui",
+   "Combien de minutes dure le trajet ?",
+   "Introduire les taxis jaunes de la NYC Taxi and Limousine Commission au premier trimestre 2024. Se placer au moment de la réservation et vérifier la disponibilité de chaque variable."
+  ],
+  [
+   "Yousser Deraoui",
+   "Apprendre sur le passé, tester sur le futur",
+   "Une prédiction de 12 minutes pour une durée réelle de 17 donne une erreur absolue de 5 minutes. La moyenne de ces écarts est lisible pour le passager. Les données de mars ne servent pas au réglage."
+  ],
+  [
+   "Yousser Deraoui",
+   "Orange · Relier les trajets aux quatre modèles",
+   "Suivre les deux entrées du widget de comparaison. La validation est fournie dans un fichier séparé pour respecter le temps. Le réglage Test on test data correspond ici à la validation de février."
+  ],
+  [
+   "Yousser Deraoui",
+   "Deux configurations, deux comparaisons",
+   "Préciser que les deux outils ont leurs propres prétraitements. Dans Orange la référence est une moyenne. Dans le pipeline Python, elle est une médiane. Il faut comparer les méthodes au sein d’un même protocole. Garder chaque essai séparé. Le chiffre affiché est celui du canevas Orange enregistré, pas un score de test sur mars."
+  ],
+  [
+   "Yousser Deraoui",
+   "La forêt réduit l’erreur de 1,47 minute",
+   "Le choix est fait en février, avant la mesure de mars. L’amélioration absolue se calcule sur les valeurs non arrondies de la référence et de la forêt. Ne pas présenter cette erreur comme une garantie par course."
+  ],
+  [
+   "Yousser Deraoui",
+   "Ce que la moyenne laisse de côté",
+   "Les trajets longs méritent une analyse par segment. Les zones, le trafic et les usages de New York diffèrent de Rabat et Salé. La mesure ne valide pas une prévision marocaine."
+  ],
+  [
+   "Yousser Deraoui",
+   "MLflow vérifie la version du modèle servi",
+   "Ouvrir une version et remonter au run. Le service MENPS expose la version 1. En cas d’indisponibilité, il faut signaler le repli. La durée new-yorkaise reste expérimentale."
+  ],
+  [
+   "Yousser Deraoui",
+   "Démarrer les services avec Docker",
+   "Montrer la santé des conteneurs et la réponse du serveur. Le lancement de secours réutilise les images locales. Les cartes et le calcul routier peuvent toujours dépendre d’Internet."
+  ],
+  [
+   "Yousser Deraoui",
+   "Kubernetes · Du Job au service accessible",
+   "Un pod actif ne garantit pas que le modèle répond. Nous interrogeons le Service via le proxy du cluster et vérifions l’empreinte du modèle attendu. Le reste de l’application tourne sous Compose."
+  ],
+  [
+   "Yousser Deraoui",
+   "Les contrôles avant déploiement",
+   "La capture montre la chaîne locale avec déploiement. La validation a été rejouée après la refonte. Un workflow GitHub Actions existe dans le dépôt, mais aucune exécution distante n’est revendiquée."
+  ],
+  [
+   "Yousser Deraoui",
+   "Vérifier la disponibilité de FastAPI",
+   "Identifier les nœuds du flux et la requête HTTP. Une seule réponse positive ne démontre pas une disponibilité durable. Introduire la surveillance par séries temporelles."
+  ],
+  [
+   "Yousser Deraoui",
+   "De la requête aux alertes",
+   "Montrer les séries récupérées puis les cinq règles chargées. Leur déclenchement a été testé séparément avec promtool et des signaux synthétiques."
+  ],
+  [
+   "Yousser Deraoui",
+   "Peut-on déjà mesurer la dérive ?",
+   "Le PSI compare les distributions d’entrée. Il ne mesure pas la qualité d’une prédiction. La MAE nécessite des durées réelles. Les règles ont été testées avec des signaux synthétiques, sans prétendre à une dérive réelle."
+  ],
+  [
+   "Yousser Deraoui",
+   "Refuser un candidat et revenir en arrière",
+   "Le laboratoire fixe un seuil de F1 macro à 0,65. Le candidat Naive Bayes est refusé. Les deux versions acceptées permettent ensuite de tester le retour arrière sans modifier le registre principal."
+  ],
+  [
+   "Yousser Deraoui",
+   "La version précédente répond à nouveau",
+   "Les trois prédictions utilisent la même adresse. Le journal confirme les versions. Une entrée correcte obtient HTTP 200 et une entrée invalide HTTP 400. Le laboratoire est isolé du registre principal."
+  ],
+  [
+   "Yousser Deraoui",
+   "La suite se joue à Rabat–Salé",
+   "Conclure en revenant à l’étudiant de la première scène. Une offre peut déjà répondre à sa demande dans la démonstration. La prochaine preuve devra venir de trajets locaux réalisés avec consentement. Remercier le jury."
+  ]
+ ],
+ "questions": [
+  [
+   "Pourquoi deux jeux de données ?",
+   "Le MENPS fournit des régions observées mais aucune durée. Les trajets NYC permettent de tester une régression sur de vraies durées. Les deux problèmes ont des cibles et des métriques distinctes."
+  ],
+  [
+   "Votre modèle prédit-il la durée à Rabat ?",
+   "La mesure de 8,076 minutes appartient uniquement à New York. Il faut constituer un jeu marocain avec consentement et le comparer au routage sur des dates ultérieures."
+  ],
+  [
+   "Pourquoi cette MAE et pas uniquement le R² ?",
+   "La MAE indique en minutes l’écart absolu moyen. Il faut aussi observer la médiane, le biais et les segments. Le R² de LIME se rapporte à une approximation locale du classifieur."
+  ],
+  [
+   "Pourquoi employer un découpage temporel ?",
+   "Les demandes futures ne sont pas connues au moment de l’entraînement. Un découpage aléatoire pourrait mélanger des périodes et masquer une dégradation future."
+  ],
+  [
+   "Comment évitez-vous la fuite de données ?",
+   "Nous excluons les informations observées à l’arrivée. Le vocabulaire est appris sur l’entraînement et la sélection utilise la validation. Le fichier scolaire est dédupliqué avant la partition."
+  ],
+  [
+   "Pourquoi AutoML perd-il face au SVM ?",
+   "Les recherches ont un budget limité et une représentation réduite. Les essais ne suffisent pas pour conclure qu’un outil est inférieur. Il faudrait fixer un budget et des variables comparables, puis répéter."
+  ],
+  [
+   "Pourquoi SHAP et LIME donnent-ils deux nombres ?",
+   "SHAP décompose la marge du modèle. LIME approche son comportement autour de l’exemple par perturbations. Les grandeurs sont proches mais ne sont pas censées coïncider exactement."
+  ],
+  [
+   "Quelle différence entre DVC et MLflow ?",
+   "DVC suit la version des fichiers et leur restauration. MLflow conserve les exécutions, paramètres, métriques, artefacts et versions de modèles. Git identifie le code associé."
+  ],
+  [
+   "Que se passe-t-il si deux utilisateurs visent la dernière place ?",
+   "La capacité est relue dans une transaction protégée. Une seule décision aboutit. L’autre reçoit un conflit. Une nouvelle tentative sur la même réservation ne doit pas doubler les places prises."
+  ],
+  [
+   "Que se passe-t-il si la connexion tombe après un clic ?",
+   "Vérifier l’historique et l’état serveur avant de recommencer. La sonde de santé ne crée aucune réservation. Le test navigateur a couvert une interruption pendant la saisie, pas tous les cas d’écriture incertaine."
+  ],
+  [
+   "Qui peut bénéficier de la gratuité ?",
+   "Il faut une offre volontaire, un pass approuvé et une destination compatible avec le campus autorisé. La réservation reste soumise au conducteur et à la capacité."
+  ],
+  [
+   "Quelle preuve de retour arrière avez-vous ?",
+   "Ouvrir la trace 5, 6, 5 dans le registre isolé, puis montrer les appels au service et le rejet sous le seuil. Le modèle principal n’a pas été remplacé."
+  ],
+  [
+   "Avez-vous détecté une dérive ?",
+   "Non. Deux prédictions NYC sont insuffisantes pour la fenêtre de 200. Les signaux de test confirment le fonctionnement des alertes. Une dégradation du modèle doit être mesurée avec des observations réelles."
+  ],
+  [
+   "Que manque-t-il pour passer en production ?",
+   "Tests sur plusieurs appareils et réseaux, revue de sécurité et de la conservation des justificatifs, politique de sauvegarde éprouvée, validation locale et revue des conditions d’exploitation."
+  ],
+  [
+   "Si Internet tombe pendant la soutenance ?",
+   "Ouvrir la vidéo locale et le livret de preuves. Le serveur local peut encore être disponible, mais la carte de fond ou le calcul routier peuvent manquer."
+  ]
+ ]
+}

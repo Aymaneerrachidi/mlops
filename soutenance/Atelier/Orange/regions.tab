@@ -1,0 +1,7597 @@
+region	split
+Béni\ Mellal-Khénifra Casablanca-Settat Drâa-Tafilalet Eddakhla-Oued\ Eddahab Fès-Meknès Guelmim-Oued\ Noun Laayoune-Sakia\ El\ Hamra Marrakech-Safi Oriental Rabat-Salé-Kénitra Souss-Massa Tanger-Tetouan-Al\ Hoceima	test train validation
+	
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Laayoune-Sakia El Hamra	train
+Guelmim-Oued Noun	test
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	validation
+Casablanca-Settat	validation
+Marrakech-Safi	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Oriental	train
+Casablanca-Settat	validation
+Drâa-Tafilalet	validation
+Oriental	train
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Oriental	test
+Oriental	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Oriental	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Souss-Massa	validation
+Casablanca-Settat	train
+Oriental	train
+Oriental	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	validation
+Drâa-Tafilalet	test
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Fès-Meknès	train
+Marrakech-Safi	test
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	test
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Fès-Meknès	train
+Guelmim-Oued Noun	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	test
+Casablanca-Settat	train
+Guelmim-Oued Noun	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Fès-Meknès	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Fès-Meknès	validation
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Oriental	train
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Drâa-Tafilalet	validation
+Rabat-Salé-Kénitra	train
+Oriental	train
+Fès-Meknès	test
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	test
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	test
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Souss-Massa	train
+Oriental	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	test
+Drâa-Tafilalet	validation
+Souss-Massa	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	validation
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Drâa-Tafilalet	test
+Fès-Meknès	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	validation
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	test
+Fès-Meknès	test
+Fès-Meknès	test
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Fès-Meknès	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Fès-Meknès	test
+Souss-Massa	train
+Souss-Massa	train
+Oriental	train
+Fès-Meknès	train
+Oriental	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Casablanca-Settat	test
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	test
+Souss-Massa	validation
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	validation
+Drâa-Tafilalet	validation
+Rabat-Salé-Kénitra	validation
+Drâa-Tafilalet	train
+Oriental	train
+Oriental	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Fès-Meknès	validation
+Béni Mellal-Khénifra	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Laayoune-Sakia El Hamra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	validation
+Fès-Meknès	train
+Béni Mellal-Khénifra	validation
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	validation
+Drâa-Tafilalet	test
+Drâa-Tafilalet	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	test
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	validation
+Oriental	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	validation
+Oriental	train
+Casablanca-Settat	validation
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	test
+Fès-Meknès	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Guelmim-Oued Noun	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Guelmim-Oued Noun	test
+Guelmim-Oued Noun	validation
+Guelmim-Oued Noun	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Souss-Massa	validation
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Guelmim-Oued Noun	train
+Drâa-Tafilalet	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Guelmim-Oued Noun	train
+Laayoune-Sakia El Hamra	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Guelmim-Oued Noun	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	test
+Guelmim-Oued Noun	test
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	test
+Souss-Massa	validation
+Rabat-Salé-Kénitra	train
+Fès-Meknès	test
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	validation
+Rabat-Salé-Kénitra	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	test
+Laayoune-Sakia El Hamra	train
+Tanger-Tetouan-Al Hoceima	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	validation
+Casablanca-Settat	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Guelmim-Oued Noun	validation
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Souss-Massa	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Laayoune-Sakia El Hamra	validation
+Rabat-Salé-Kénitra	train
+Oriental	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	validation
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Eddakhla-Oued Eddahab	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	validation
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	train
+Casablanca-Settat	validation
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Oriental	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	validation
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Guelmim-Oued Noun	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Laayoune-Sakia El Hamra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Laayoune-Sakia El Hamra	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	train
+Oriental	test
+Casablanca-Settat	validation
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Laayoune-Sakia El Hamra	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Souss-Massa	validation
+Casablanca-Settat	test
+Laayoune-Sakia El Hamra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Laayoune-Sakia El Hamra	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Laayoune-Sakia El Hamra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	test
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	test
+Fès-Meknès	validation
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Fès-Meknès	test
+Casablanca-Settat	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Casablanca-Settat	test
+Fès-Meknès	test
+Fès-Meknès	train
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Oriental	train
+Fès-Meknès	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Oriental	train
+Oriental	train
+Oriental	train
+Casablanca-Settat	test
+Casablanca-Settat	test
+Oriental	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Fès-Meknès	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Oriental	train
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Casablanca-Settat	train
+Guelmim-Oued Noun	train
+Oriental	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Oriental	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Oriental	train
+Fès-Meknès	train
+Souss-Massa	validation
+Casablanca-Settat	validation
+Oriental	validation
+Oriental	train
+Oriental	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Oriental	train
+Souss-Massa	train
+Fès-Meknès	test
+Oriental	train
+Casablanca-Settat	validation
+Casablanca-Settat	validation
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	test
+Casablanca-Settat	test
+Casablanca-Settat	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Souss-Massa	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Souss-Massa	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Souss-Massa	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	validation
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Oriental	train
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Oriental	test
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	test
+Oriental	train
+Fès-Meknès	validation
+Fès-Meknès	test
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	test
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Guelmim-Oued Noun	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Guelmim-Oued Noun	train
+Casablanca-Settat	test
+Casablanca-Settat	test
+Casablanca-Settat	train
+Béni Mellal-Khénifra	test
+Oriental	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	validation
+Béni Mellal-Khénifra	train
+Guelmim-Oued Noun	train
+Béni Mellal-Khénifra	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Oriental	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Casablanca-Settat	train
+Oriental	validation
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Oriental	test
+Casablanca-Settat	train
+Fès-Meknès	train
+Oriental	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Drâa-Tafilalet	train
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	validation
+Oriental	train
+Oriental	validation
+Oriental	test
+Guelmim-Oued Noun	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Laayoune-Sakia El Hamra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Casablanca-Settat	test
+Casablanca-Settat	test
+Oriental	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Oriental	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	validation
+Béni Mellal-Khénifra	train
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	test
+Marrakech-Safi	validation
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Souss-Massa	validation
+Souss-Massa	train
+Eddakhla-Oued Eddahab	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Eddakhla-Oued Eddahab	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Eddakhla-Oued Eddahab	validation
+Marrakech-Safi	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Casablanca-Settat	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Souss-Massa	train
+Marrakech-Safi	test
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Guelmim-Oued Noun	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Guelmim-Oued Noun	validation
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	test
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Souss-Massa	train
+Souss-Massa	train
+Guelmim-Oued Noun	validation
+Marrakech-Safi	test
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Souss-Massa	test
+Souss-Massa	train
+Béni Mellal-Khénifra	test
+Guelmim-Oued Noun	validation
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	train
+Souss-Massa	validation
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	validation
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	test
+Oriental	train
+Oriental	train
+Laayoune-Sakia El Hamra	validation
+Souss-Massa	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Souss-Massa	train
+Fès-Meknès	validation
+Fès-Meknès	test
+Marrakech-Safi	train
+Marrakech-Safi	test
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	validation
+Drâa-Tafilalet	train
+Souss-Massa	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	test
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Drâa-Tafilalet	test
+Souss-Massa	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Casablanca-Settat	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Guelmim-Oued Noun	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Béni Mellal-Khénifra	test
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Souss-Massa	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Béni Mellal-Khénifra	test
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Fès-Meknès	validation
+Drâa-Tafilalet	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Souss-Massa	test
+Marrakech-Safi	train
+Souss-Massa	validation
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Casablanca-Settat	validation
+Souss-Massa	test
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Souss-Massa	test
+Béni Mellal-Khénifra	train
+Souss-Massa	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	validation
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Drâa-Tafilalet	validation
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Oriental	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Béni Mellal-Khénifra	train
+Fès-Meknès	validation
+Béni Mellal-Khénifra	test
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Souss-Massa	train
+Oriental	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Oriental	train
+Marrakech-Safi	train
+Souss-Massa	train
+Casablanca-Settat	test
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	validation
+Drâa-Tafilalet	validation
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Laayoune-Sakia El Hamra	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Guelmim-Oued Noun	train
+Souss-Massa	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Oriental	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Drâa-Tafilalet	test
+Souss-Massa	test
+Souss-Massa	train
+Marrakech-Safi	validation
+Oriental	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Souss-Massa	validation
+Casablanca-Settat	test
+Casablanca-Settat	train
+Souss-Massa	train
+Oriental	test
+Souss-Massa	test
+Souss-Massa	train
+Drâa-Tafilalet	test
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Laayoune-Sakia El Hamra	train
+Souss-Massa	train
+Drâa-Tafilalet	test
+Oriental	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Souss-Massa	test
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	test
+Souss-Massa	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	test
+Guelmim-Oued Noun	validation
+Guelmim-Oued Noun	test
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	test
+Marrakech-Safi	train
+Oriental	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Laayoune-Sakia El Hamra	train
+Tanger-Tetouan-Al Hoceima	validation
+Laayoune-Sakia El Hamra	train
+Oriental	validation
+Oriental	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Oriental	train
+Fès-Meknès	test
+Fès-Meknès	test
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	train
+Fès-Meknès	train
+Oriental	train
+Fès-Meknès	train
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	test
+Fès-Meknès	train
+Laayoune-Sakia El Hamra	train
+Rabat-Salé-Kénitra	test
+Oriental	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Béni Mellal-Khénifra	train
+Oriental	train
+Oriental	train
+Oriental	train
+Oriental	validation
+Oriental	validation
+Fès-Meknès	train
+Oriental	train
+Oriental	train
+Oriental	train
+Oriental	test
+Oriental	train
+Fès-Meknès	train
+Oriental	train
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Oriental	train
+Oriental	train
+Laayoune-Sakia El Hamra	train
+Fès-Meknès	train
+Fès-Meknès	test
+Fès-Meknès	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Oriental	train
+Oriental	train
+Oriental	train
+Oriental	test
+Marrakech-Safi	validation
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Oriental	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	test
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Oriental	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Fès-Meknès	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Fès-Meknès	test
+Fès-Meknès	train
+Oriental	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	validation
+Fès-Meknès	test
+Oriental	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	test
+Casablanca-Settat	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Béni Mellal-Khénifra	validation
+Fès-Meknès	train
+Oriental	validation
+Fès-Meknès	test
+Drâa-Tafilalet	validation
+Guelmim-Oued Noun	train
+Béni Mellal-Khénifra	train
+Laayoune-Sakia El Hamra	train
+Fès-Meknès	train
+Guelmim-Oued Noun	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Oriental	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Guelmim-Oued Noun	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Marrakech-Safi	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Laayoune-Sakia El Hamra	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Fès-Meknès	test
+Oriental	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	test
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Souss-Massa	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Souss-Massa	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Fès-Meknès	validation
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Marrakech-Safi	test
+Fès-Meknès	train
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	validation
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	test
+Fès-Meknès	test
+Oriental	train
+Oriental	train
+Oriental	test
+Fès-Meknès	test
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Drâa-Tafilalet	validation
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Souss-Massa	train
+Drâa-Tafilalet	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Souss-Massa	train
+Marrakech-Safi	train
+Fès-Meknès	test
+Oriental	train
+Casablanca-Settat	train
+Oriental	test
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Guelmim-Oued Noun	validation
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Drâa-Tafilalet	validation
+Marrakech-Safi	train
+Oriental	train
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Marrakech-Safi	test
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	test
+Souss-Massa	validation
+Souss-Massa	test
+Souss-Massa	train
+Souss-Massa	validation
+Souss-Massa	validation
+Drâa-Tafilalet	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Oriental	test
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Marrakech-Safi	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Souss-Massa	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Souss-Massa	test
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	test
+Souss-Massa	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	test
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Béni Mellal-Khénifra	test
+Souss-Massa	validation
+Drâa-Tafilalet	test
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	test
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	test
+Marrakech-Safi	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	validation
+Souss-Massa	test
+Souss-Massa	validation
+Marrakech-Safi	train
+Souss-Massa	test
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	validation
+Fès-Meknès	test
+Marrakech-Safi	train
+Fès-Meknès	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Souss-Massa	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Fès-Meknès	train
+Rabat-Salé-Kénitra	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	test
+Marrakech-Safi	train
+Casablanca-Settat	test
+Fès-Meknès	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Souss-Massa	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	validation
+Marrakech-Safi	test
+Fès-Meknès	train
+Béni Mellal-Khénifra	test
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	validation
+Marrakech-Safi	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Oriental	train
+Béni Mellal-Khénifra	test
+Fès-Meknès	validation
+Oriental	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Souss-Massa	train
+Drâa-Tafilalet	test
+Fès-Meknès	train
+Oriental	train
+Souss-Massa	train
+Souss-Massa	validation
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	validation
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Marrakech-Safi	test
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	validation
+Béni Mellal-Khénifra	train
+Souss-Massa	validation
+Fès-Meknès	train
+Souss-Massa	validation
+Souss-Massa	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	validation
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	validation
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Souss-Massa	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Fès-Meknès	validation
+Béni Mellal-Khénifra	test
+Casablanca-Settat	validation
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Drâa-Tafilalet	test
+Guelmim-Oued Noun	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Souss-Massa	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Guelmim-Oued Noun	test
+Drâa-Tafilalet	test
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	test
+Fès-Meknès	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	train
+Drâa-Tafilalet	validation
+Tanger-Tetouan-Al Hoceima	validation
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	test
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Souss-Massa	test
+Béni Mellal-Khénifra	test
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Drâa-Tafilalet	test
+Fès-Meknès	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Souss-Massa	test
+Souss-Massa	train
+Béni Mellal-Khénifra	validation
+Drâa-Tafilalet	train
+Fès-Meknès	test
+Drâa-Tafilalet	train
+Marrakech-Safi	test
+Souss-Massa	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Souss-Massa	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	test
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Souss-Massa	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Souss-Massa	validation
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Souss-Massa	validation
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Souss-Massa	test
+Béni Mellal-Khénifra	train
+Fès-Meknès	test
+Drâa-Tafilalet	test
+Drâa-Tafilalet	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	test
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	test
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Oriental	test
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	train
+Souss-Massa	validation
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	test
+Souss-Massa	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Drâa-Tafilalet	test
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Souss-Massa	validation
+Souss-Massa	test
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	validation
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	test
+Drâa-Tafilalet	test
+Casablanca-Settat	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	validation
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Marrakech-Safi	validation
+Souss-Massa	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Souss-Massa	test
+Marrakech-Safi	train
+Souss-Massa	validation
+Souss-Massa	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	train
+Oriental	train
+Fès-Meknès	train
+Marrakech-Safi	validation
+Souss-Massa	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	validation
+Souss-Massa	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	test
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	test
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Souss-Massa	validation
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Souss-Massa	train
+Fès-Meknès	train
+Souss-Massa	train
+Souss-Massa	test
+Souss-Massa	train
+Souss-Massa	train
+Oriental	test
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	test
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Marrakech-Safi	train
+Fès-Meknès	train
+Souss-Massa	train
+Fès-Meknès	test
+Fès-Meknès	test
+Oriental	train
+Oriental	train
+Oriental	test
+Oriental	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Oriental	test
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	test
+Souss-Massa	test
+Fès-Meknès	train
+Guelmim-Oued Noun	test
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Oriental	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Oriental	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Marrakech-Safi	test
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Fès-Meknès	test
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Fès-Meknès	test
+Fès-Meknès	train
+Oriental	train
+Oriental	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Béni Mellal-Khénifra	test
+Oriental	train
+Drâa-Tafilalet	train
+Oriental	train
+Souss-Massa	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Oriental	test
+Oriental	train
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	train
+Casablanca-Settat	train
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	test
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Drâa-Tafilalet	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Souss-Massa	train
+Oriental	test
+Souss-Massa	train
+Marrakech-Safi	test
+Drâa-Tafilalet	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Casablanca-Settat	test
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	validation
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Oriental	train
+Rabat-Salé-Kénitra	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Marrakech-Safi	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	validation
+Souss-Massa	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Béni Mellal-Khénifra	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	validation
+Fès-Meknès	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Souss-Massa	train
+Marrakech-Safi	test
+Casablanca-Settat	validation
+Fès-Meknès	train
+Marrakech-Safi	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Souss-Massa	train
+Marrakech-Safi	test
+Fès-Meknès	validation
+Marrakech-Safi	test
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Souss-Massa	train
+Marrakech-Safi	train
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	test
+Fès-Meknès	test
+Casablanca-Settat	train
+Drâa-Tafilalet	validation
+Fès-Meknès	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	test
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Oriental	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	test
+Souss-Massa	train
+Fès-Meknès	train
+Souss-Massa	train
+Souss-Massa	train
+Oriental	test
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Fès-Meknès	test
+Fès-Meknès	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Fès-Meknès	validation
+Marrakech-Safi	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Fès-Meknès	validation
+Marrakech-Safi	validation
+Casablanca-Settat	test
+Fès-Meknès	train
+Casablanca-Settat	train
+Oriental	train
+Casablanca-Settat	validation
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Oriental	train
+Casablanca-Settat	train
+Drâa-Tafilalet	validation
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Marrakech-Safi	test
+Guelmim-Oued Noun	validation
+Oriental	train
+Souss-Massa	test
+Casablanca-Settat	validation
+Souss-Massa	validation
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Souss-Massa	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	train
+Casablanca-Settat	train
+Guelmim-Oued Noun	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	test
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	train
+Guelmim-Oued Noun	train
+Oriental	train
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Casablanca-Settat	test
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	validation
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	validation
+Drâa-Tafilalet	validation
+Fès-Meknès	train
+Fès-Meknès	validation
+Oriental	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Drâa-Tafilalet	train
+Casablanca-Settat	test
+Souss-Massa	validation
+Guelmim-Oued Noun	train
+Souss-Massa	test
+Marrakech-Safi	validation
+Oriental	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Fès-Meknès	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Marrakech-Safi	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Souss-Massa	train
+Drâa-Tafilalet	test
+Fès-Meknès	train
+Oriental	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Souss-Massa	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	validation
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Souss-Massa	train
+Souss-Massa	train
+Oriental	train
+Souss-Massa	validation
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	validation
+Guelmim-Oued Noun	test
+Marrakech-Safi	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Souss-Massa	train
+Marrakech-Safi	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	train
+Souss-Massa	validation
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Marrakech-Safi	test
+Drâa-Tafilalet	validation
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	train
+Drâa-Tafilalet	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Souss-Massa	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Marrakech-Safi	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Guelmim-Oued Noun	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Béni Mellal-Khénifra	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Oriental	validation
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Souss-Massa	test
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	test
+Oriental	test
+Souss-Massa	train
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	validation
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	test
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	test
+Oriental	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Souss-Massa	validation
+Béni Mellal-Khénifra	train
+Guelmim-Oued Noun	train
+Souss-Massa	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Drâa-Tafilalet	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Oriental	train
+Souss-Massa	train
+Marrakech-Safi	test
+Marrakech-Safi	validation
+Souss-Massa	validation
+Marrakech-Safi	test
+Souss-Massa	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Souss-Massa	test
+Souss-Massa	test
+Drâa-Tafilalet	train
+Oriental	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	test
+Souss-Massa	train
+Marrakech-Safi	train
+Souss-Massa	test
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Oriental	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Souss-Massa	validation
+Béni Mellal-Khénifra	validation
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	test
+Souss-Massa	train
+Fès-Meknès	test
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Guelmim-Oued Noun	test
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	validation
+Oriental	validation
+Béni Mellal-Khénifra	validation
+Guelmim-Oued Noun	validation
+Oriental	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Oriental	train
+Oriental	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Souss-Massa	test
+Oriental	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Souss-Massa	test
+Oriental	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Oriental	train
+Casablanca-Settat	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Fès-Meknès	test
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Béni Mellal-Khénifra	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	test
+Souss-Massa	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Casablanca-Settat	train
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Souss-Massa	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Marrakech-Safi	test
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Casablanca-Settat	train
+Souss-Massa	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Souss-Massa	validation
+Casablanca-Settat	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Souss-Massa	train
+Oriental	test
+Marrakech-Safi	test
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Oriental	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Marrakech-Safi	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Souss-Massa	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	validation
+Casablanca-Settat	validation
+Fès-Meknès	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Oriental	train
+Fès-Meknès	train
+Oriental	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Souss-Massa	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Oriental	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Rabat-Salé-Kénitra	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	test
+Fès-Meknès	train
+Oriental	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Souss-Massa	train
+Souss-Massa	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	test
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Oriental	train
+Oriental	test
+Marrakech-Safi	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	test
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Oriental	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Oriental	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Fès-Meknès	test
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Souss-Massa	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Casablanca-Settat	validation
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Souss-Massa	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Souss-Massa	train
+Casablanca-Settat	train
+Souss-Massa	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Souss-Massa	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	validation
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Casablanca-Settat	test
+Oriental	train
+Casablanca-Settat	test
+Marrakech-Safi	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Béni Mellal-Khénifra	test
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Souss-Massa	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	test
+Rabat-Salé-Kénitra	validation
+Oriental	train
+Béni Mellal-Khénifra	test
+Oriental	validation
+Béni Mellal-Khénifra	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Oriental	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Souss-Massa	test
+Souss-Massa	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Drâa-Tafilalet	train
+Guelmim-Oued Noun	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	validation
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	test
+Marrakech-Safi	test
+Oriental	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Rabat-Salé-Kénitra	validation
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Oriental	test
+Marrakech-Safi	train
+Oriental	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	test
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	test
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Béni Mellal-Khénifra	validation
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Guelmim-Oued Noun	test
+Fès-Meknès	validation
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Souss-Massa	validation
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Oriental	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Fès-Meknès	validation
+Fès-Meknès	test
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Fès-Meknès	test
+Oriental	train
+Marrakech-Safi	test
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Souss-Massa	train
+Oriental	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Souss-Massa	train
+Casablanca-Settat	train
+Oriental	test
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Fès-Meknès	train
+Oriental	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Rabat-Salé-Kénitra	validation
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Marrakech-Safi	test
+Fès-Meknès	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Oriental	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	test
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	train
+Fès-Meknès	validation
+Fès-Meknès	validation
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Marrakech-Safi	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Oriental	train
+Marrakech-Safi	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Oriental	test
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	test
+Casablanca-Settat	train
+Souss-Massa	train
+Marrakech-Safi	test
+Fès-Meknès	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Oriental	validation
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Souss-Massa	train
+Marrakech-Safi	train
+Oriental	train
+Souss-Massa	train
+Fès-Meknès	test
+Souss-Massa	validation
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Oriental	test
+Marrakech-Safi	train
+Oriental	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Oriental	train
+Rabat-Salé-Kénitra	validation
+Oriental	train
+Fès-Meknès	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Fès-Meknès	test
+Fès-Meknès	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Oriental	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Oriental	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	validation
+Marrakech-Safi	test
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Oriental	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Oriental	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Souss-Massa	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	validation
+Casablanca-Settat	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Oriental	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	test
+Souss-Massa	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Souss-Massa	train
+Casablanca-Settat	test
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	test
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	test
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Drâa-Tafilalet	test
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	test
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Marrakech-Safi	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Oriental	train
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Casablanca-Settat	test
+Marrakech-Safi	validation
+Marrakech-Safi	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	test
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	test
+Fès-Meknès	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Marrakech-Safi	test
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Béni Mellal-Khénifra	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Oriental	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	test
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	test
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Oriental	train
+Casablanca-Settat	train
+Oriental	validation
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	test
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	test
+Oriental	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Fès-Meknès	validation
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Souss-Massa	validation
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	test
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	test
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Fès-Meknès	test
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	test
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Marrakech-Safi	test
+Marrakech-Safi	train
+Marrakech-Safi	test
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	train
+Souss-Massa	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Marrakech-Safi	test
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	validation
+Oriental	validation
+Rabat-Salé-Kénitra	train
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Souss-Massa	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Fès-Meknès	test
+Marrakech-Safi	train
+Fès-Meknès	train
+Marrakech-Safi	validation
+Marrakech-Safi	test
+Casablanca-Settat	train
+Souss-Massa	validation
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Oriental	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	validation
+Rabat-Salé-Kénitra	test
+Oriental	train
+Fès-Meknès	train
+Casablanca-Settat	validation
+Marrakech-Safi	validation
+Oriental	train
+Souss-Massa	train
+Souss-Massa	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Drâa-Tafilalet	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Souss-Massa	train
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	test
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	validation
+Marrakech-Safi	test
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Souss-Massa	validation
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Souss-Massa	train
+Souss-Massa	test
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Casablanca-Settat	train
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Souss-Massa	train
+Souss-Massa	test
+Souss-Massa	train
+Marrakech-Safi	validation
+Souss-Massa	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Fès-Meknès	train
+Marrakech-Safi	validation
+Souss-Massa	train
+Fès-Meknès	validation
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	test
+Drâa-Tafilalet	test
+Oriental	test
+Fès-Meknès	train
+Fès-Meknès	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	test
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Souss-Massa	validation
+Marrakech-Safi	validation
+Souss-Massa	validation
+Souss-Massa	test
+Fès-Meknès	validation
+Béni Mellal-Khénifra	test
+Souss-Massa	validation
+Souss-Massa	test
+Souss-Massa	train
+Souss-Massa	validation
+Drâa-Tafilalet	train
+Souss-Massa	test
+Fès-Meknès	train
+Drâa-Tafilalet	validation
+Béni Mellal-Khénifra	test
+Souss-Massa	validation
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Fès-Meknès	test
+Souss-Massa	test
+Souss-Massa	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	test
+Souss-Massa	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Marrakech-Safi	train
+Souss-Massa	test
+Guelmim-Oued Noun	train
+Marrakech-Safi	test
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Drâa-Tafilalet	train
+Souss-Massa	train
+Marrakech-Safi	train
+Drâa-Tafilalet	validation
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Souss-Massa	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Souss-Massa	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	validation
+Marrakech-Safi	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Drâa-Tafilalet	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	test
+Souss-Massa	train
+Fès-Meknès	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	validation
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	test
+Marrakech-Safi	validation
+Drâa-Tafilalet	test
+Marrakech-Safi	train
+Marrakech-Safi	test
+Souss-Massa	train
+Souss-Massa	test
+Souss-Massa	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	train
+Béni Mellal-Khénifra	test
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Drâa-Tafilalet	validation
+Souss-Massa	train
+Marrakech-Safi	validation
+Souss-Massa	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Souss-Massa	train
+Oriental	train
+Oriental	test
+Fès-Meknès	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Souss-Massa	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Souss-Massa	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Marrakech-Safi	test
+Souss-Massa	test
+Marrakech-Safi	test
+Souss-Massa	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Souss-Massa	train
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Drâa-Tafilalet	validation
+Souss-Massa	train
+Fès-Meknès	validation
+Guelmim-Oued Noun	test
+Tanger-Tetouan-Al Hoceima	validation
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	validation
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	validation
+Marrakech-Safi	validation
+Souss-Massa	train
+Béni Mellal-Khénifra	test
+Drâa-Tafilalet	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Oriental	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Marrakech-Safi	test
+Souss-Massa	train
+Souss-Massa	test
+Drâa-Tafilalet	train
+Souss-Massa	validation
+Souss-Massa	train
+Rabat-Salé-Kénitra	validation
+Souss-Massa	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Fès-Meknès	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	test
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Marrakech-Safi	test
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Souss-Massa	train
+Souss-Massa	validation
+Marrakech-Safi	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Oriental	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	test
+Oriental	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Souss-Massa	test
+Casablanca-Settat	train
+Marrakech-Safi	train
+Souss-Massa	test
+Guelmim-Oued Noun	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Souss-Massa	validation
+Marrakech-Safi	train
+Souss-Massa	test
+Béni Mellal-Khénifra	train
+Souss-Massa	test
+Drâa-Tafilalet	test
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	validation
+Fès-Meknès	train
+Marrakech-Safi	test
+Souss-Massa	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	train
+Souss-Massa	train
+Souss-Massa	test
+Souss-Massa	test
+Souss-Massa	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Drâa-Tafilalet	validation
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	test
+Marrakech-Safi	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	train
+Guelmim-Oued Noun	validation
+Souss-Massa	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Guelmim-Oued Noun	validation
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	test
+Souss-Massa	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	train
+Souss-Massa	train
+Béni Mellal-Khénifra	test
+Drâa-Tafilalet	train
+Oriental	train
+Drâa-Tafilalet	test
+Guelmim-Oued Noun	test
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Souss-Massa	test
+Marrakech-Safi	train
+Béni Mellal-Khénifra	test
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Souss-Massa	test
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	test
+Oriental	validation
+Souss-Massa	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Fès-Meknès	validation
+Guelmim-Oued Noun	validation
+Fès-Meknès	test
+Souss-Massa	validation
+Marrakech-Safi	train
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	validation
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Souss-Massa	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Souss-Massa	validation
+Marrakech-Safi	train
+Oriental	validation
+Souss-Massa	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	test
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Oriental	train
+Guelmim-Oued Noun	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Souss-Massa	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Béni Mellal-Khénifra	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	validation
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Marrakech-Safi	train
+Souss-Massa	validation
+Marrakech-Safi	validation
+Souss-Massa	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Oriental	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	test
+Oriental	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	test
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Oriental	train
+Casablanca-Settat	test
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Fès-Meknès	test
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Casablanca-Settat	validation
+Oriental	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Fès-Meknès	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Souss-Massa	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	validation
+Oriental	train
+Oriental	validation
+Marrakech-Safi	train
+Drâa-Tafilalet	test
+Souss-Massa	train
+Oriental	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	validation
+Oriental	train
+Tanger-Tetouan-Al Hoceima	validation
+Rabat-Salé-Kénitra	train
+Souss-Massa	validation
+Fès-Meknès	validation
+Casablanca-Settat	validation
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Oriental	train
+Casablanca-Settat	train
+Fès-Meknès	validation
+Casablanca-Settat	validation
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Oriental	test
+Fès-Meknès	test
+Oriental	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	test
+Oriental	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Oriental	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Oriental	train
+Oriental	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	test
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	test
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	test
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Guelmim-Oued Noun	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Eddakhla-Oued Eddahab	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Oriental	test
+Casablanca-Settat	train
+Oriental	test
+Fès-Meknès	train
+Fès-Meknès	validation
+Souss-Massa	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Guelmim-Oued Noun	train
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	train
+Oriental	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Béni Mellal-Khénifra	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	validation
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	train
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Souss-Massa	train
+Fès-Meknès	test
+Fès-Meknès	train
+Fès-Meknès	test
+Marrakech-Safi	test
+Béni Mellal-Khénifra	train
+Oriental	validation
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	validation
+Laayoune-Sakia El Hamra	train
+Oriental	train
+Oriental	train
+Oriental	train
+Oriental	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Rabat-Salé-Kénitra	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	validation
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Souss-Massa	train
+Fès-Meknès	test
+Fès-Meknès	train
+Fès-Meknès	validation
+Oriental	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Laayoune-Sakia El Hamra	test
+Laayoune-Sakia El Hamra	validation
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Laayoune-Sakia El Hamra	train
+Fès-Meknès	validation
+Oriental	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	train
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	test
+Oriental	train
+Rabat-Salé-Kénitra	validation
+Oriental	validation
+Guelmim-Oued Noun	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Fès-Meknès	validation
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Laayoune-Sakia El Hamra	train
+Fès-Meknès	test
+Fès-Meknès	test
+Oriental	train
+Oriental	validation
+Oriental	validation
+Casablanca-Settat	train
+Oriental	validation
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Oriental	train
+Casablanca-Settat	test
+Laayoune-Sakia El Hamra	validation
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	test
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Laayoune-Sakia El Hamra	train
+Laayoune-Sakia El Hamra	train
+Guelmim-Oued Noun	train
+Casablanca-Settat	train
+Laayoune-Sakia El Hamra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Laayoune-Sakia El Hamra	train
+Laayoune-Sakia El Hamra	test
+Oriental	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Laayoune-Sakia El Hamra	train
+Souss-Massa	train
+Souss-Massa	train
+Fès-Meknès	test
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	test
+Laayoune-Sakia El Hamra	test
+Fès-Meknès	train
+Laayoune-Sakia El Hamra	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Fès-Meknès	validation
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Guelmim-Oued Noun	train
+Drâa-Tafilalet	train
+Oriental	test
+Rabat-Salé-Kénitra	train
+Oriental	train
+Laayoune-Sakia El Hamra	train
+Laayoune-Sakia El Hamra	train
+Oriental	train
+Drâa-Tafilalet	train
+Laayoune-Sakia El Hamra	train
+Drâa-Tafilalet	train
+Laayoune-Sakia El Hamra	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Oriental	validation
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	validation
+Casablanca-Settat	test
+Casablanca-Settat	test
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Oriental	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Oriental	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Fès-Meknès	validation
+Fès-Meknès	train
+Guelmim-Oued Noun	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	validation
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	test
+Rabat-Salé-Kénitra	train
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Marrakech-Safi	validation
+Oriental	test
+Oriental	train
+Oriental	validation
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Souss-Massa	validation
+Souss-Massa	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	train
+Casablanca-Settat	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Oriental	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	test
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	test
+Oriental	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	test
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Guelmim-Oued Noun	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Oriental	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Oriental	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	test
+Casablanca-Settat	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Casablanca-Settat	validation
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Béni Mellal-Khénifra	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Fès-Meknès	test
+Fès-Meknès	train
+Béni Mellal-Khénifra	test
+Oriental	train
+Oriental	train
+Marrakech-Safi	train
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	test
+Casablanca-Settat	test
+Casablanca-Settat	train
+Laayoune-Sakia El Hamra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	test
+Laayoune-Sakia El Hamra	test
+Oriental	train
+Oriental	train
+Marrakech-Safi	train
+Eddakhla-Oued Eddahab	train
+Laayoune-Sakia El Hamra	test
+Fès-Meknès	test
+Oriental	train
+Laayoune-Sakia El Hamra	train
+Marrakech-Safi	train
+Oriental	test
+Casablanca-Settat	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Oriental	test
+Marrakech-Safi	validation
+Fès-Meknès	train
+Marrakech-Safi	train
+Laayoune-Sakia El Hamra	train
+Guelmim-Oued Noun	validation
+Tanger-Tetouan-Al Hoceima	test
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Guelmim-Oued Noun	test
+Oriental	train
+Fès-Meknès	train
+Oriental	test
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Oriental	train
+Oriental	train
+Casablanca-Settat	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Laayoune-Sakia El Hamra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	test
+Casablanca-Settat	train
+Oriental	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Guelmim-Oued Noun	train
+Oriental	validation
+Casablanca-Settat	train
+Eddakhla-Oued Eddahab	validation
+Marrakech-Safi	train
+Oriental	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Oriental	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Laayoune-Sakia El Hamra	validation
+Oriental	train
+Guelmim-Oued Noun	train
+Laayoune-Sakia El Hamra	test
+Oriental	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Casablanca-Settat	train
+Souss-Massa	train
+Eddakhla-Oued Eddahab	validation
+Fès-Meknès	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Eddakhla-Oued Eddahab	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Oriental	test
+Oriental	validation
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Fès-Meknès	test
+Oriental	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Oriental	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Drâa-Tafilalet	validation
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Oriental	train
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Oriental	test
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Oriental	train
+Casablanca-Settat	validation
+Oriental	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	validation
+Casablanca-Settat	test
+Oriental	train
+Béni Mellal-Khénifra	validation
+Oriental	validation
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Oriental	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Souss-Massa	validation
+Casablanca-Settat	test
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Oriental	test
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Marrakech-Safi	test
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	validation
+Marrakech-Safi	validation
+Casablanca-Settat	test
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Oriental	test
+Oriental	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Marrakech-Safi	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Oriental	validation
+Oriental	train
+Fès-Meknès	train
+Casablanca-Settat	test
+Fès-Meknès	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Eddakhla-Oued Eddahab	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	validation
+Oriental	train
+Oriental	test
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Laayoune-Sakia El Hamra	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	validation
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	test
+Marrakech-Safi	test
+Oriental	train
+Casablanca-Settat	validation
+Oriental	test
+Oriental	test
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Casablanca-Settat	train
+Souss-Massa	train
+Oriental	validation
+Rabat-Salé-Kénitra	train
+Guelmim-Oued Noun	train
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Oriental	train
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Oriental	test
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Oriental	test
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Drâa-Tafilalet	test
+Marrakech-Safi	validation
+Oriental	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Oriental	train
+Laayoune-Sakia El Hamra	train
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Laayoune-Sakia El Hamra	train
+Laayoune-Sakia El Hamra	train
+Drâa-Tafilalet	train
+Oriental	train
+Oriental	test
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	validation
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	test
+Béni Mellal-Khénifra	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	train
+Oriental	validation
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	validation
+Rabat-Salé-Kénitra	validation
+Souss-Massa	validation
+Marrakech-Safi	validation
+Oriental	test
+Rabat-Salé-Kénitra	test
+Oriental	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Oriental	test
+Drâa-Tafilalet	train
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	train
+Rabat-Salé-Kénitra	validation
+Drâa-Tafilalet	validation
+Casablanca-Settat	train
+Oriental	train
+Casablanca-Settat	train
+Oriental	test
+Oriental	train
+Oriental	test
+Oriental	train
+Oriental	test
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	test
+Rabat-Salé-Kénitra	test
+Fès-Meknès	train
+Casablanca-Settat	test
+Casablanca-Settat	test
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Souss-Massa	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Guelmim-Oued Noun	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Oriental	train
+Guelmim-Oued Noun	train
+Oriental	train
+Casablanca-Settat	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Laayoune-Sakia El Hamra	validation
+Souss-Massa	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Guelmim-Oued Noun	validation
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Casablanca-Settat	validation
+Fès-Meknès	train
+Casablanca-Settat	test
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Oriental	train
+Rabat-Salé-Kénitra	validation
+Laayoune-Sakia El Hamra	validation
+Laayoune-Sakia El Hamra	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	test
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Oriental	train
+Oriental	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Oriental	train
+Tanger-Tetouan-Al Hoceima	validation
+Drâa-Tafilalet	test
+Drâa-Tafilalet	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Oriental	train
+Marrakech-Safi	train
+Oriental	train
+Béni Mellal-Khénifra	test
+Rabat-Salé-Kénitra	train
+Laayoune-Sakia El Hamra	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Oriental	train
+Fès-Meknès	train
+Laayoune-Sakia El Hamra	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Souss-Massa	train
+Béni Mellal-Khénifra	validation
+Drâa-Tafilalet	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Laayoune-Sakia El Hamra	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Souss-Massa	train
+Souss-Massa	train
+Guelmim-Oued Noun	test
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	test
+Fès-Meknès	train
+Oriental	train
+Oriental	train
+Casablanca-Settat	train
+Guelmim-Oued Noun	train
+Souss-Massa	train
+Souss-Massa	validation
+Souss-Massa	train
+Souss-Massa	validation
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Oriental	validation
+Oriental	train
+Béni Mellal-Khénifra	test
+Guelmim-Oued Noun	test
+Marrakech-Safi	train
+Oriental	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Oriental	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	validation
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Oriental	test
+Oriental	train
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Oriental	train
+Souss-Massa	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Guelmim-Oued Noun	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Marrakech-Safi	test
+Marrakech-Safi	test
+Casablanca-Settat	validation
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Oriental	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Souss-Massa	train
+Souss-Massa	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Fès-Meknès	test
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Casablanca-Settat	validation
+Fès-Meknès	validation
+Casablanca-Settat	test
+Drâa-Tafilalet	validation
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	test
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Oriental	train
+Marrakech-Safi	train
+Drâa-Tafilalet	test
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Souss-Massa	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	test
+Marrakech-Safi	train
+Souss-Massa	validation
+Béni Mellal-Khénifra	train
+Marrakech-Safi	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	validation
+Marrakech-Safi	test
+Marrakech-Safi	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	validation
+Oriental	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	validation
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Oriental	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	test
+Drâa-Tafilalet	test
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Oriental	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Oriental	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Oriental	train
+Oriental	train
+Drâa-Tafilalet	train
+Oriental	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	test
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	test
+Drâa-Tafilalet	validation
+Oriental	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	test
+Oriental	test
+Tanger-Tetouan-Al Hoceima	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Oriental	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Fès-Meknès	train
+Marrakech-Safi	validation
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	test
+Guelmim-Oued Noun	test
+Fès-Meknès	train
+Guelmim-Oued Noun	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	test
+Casablanca-Settat	train
+Marrakech-Safi	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	test
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Oriental	validation
+Rabat-Salé-Kénitra	validation
+Tanger-Tetouan-Al Hoceima	validation
+Guelmim-Oued Noun	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Oriental	train
+Rabat-Salé-Kénitra	test
+Drâa-Tafilalet	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	test
+Casablanca-Settat	test
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	validation
+Oriental	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Oriental	train
+Oriental	train
+Marrakech-Safi	train
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	validation
+Fès-Meknès	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Oriental	train
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	validation
+Casablanca-Settat	validation
+Fès-Meknès	train
+Oriental	train
+Oriental	train
+Souss-Massa	validation
+Souss-Massa	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	test
+Fès-Meknès	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	validation
+Fès-Meknès	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Fès-Meknès	test
+Oriental	test
+Laayoune-Sakia El Hamra	test
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Laayoune-Sakia El Hamra	validation
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Souss-Massa	validation
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	validation
+Béni Mellal-Khénifra	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Laayoune-Sakia El Hamra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Guelmim-Oued Noun	train
+Rabat-Salé-Kénitra	test
+Laayoune-Sakia El Hamra	test
+Casablanca-Settat	train
+Oriental	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	validation
+Béni Mellal-Khénifra	validation
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Oriental	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Laayoune-Sakia El Hamra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Souss-Massa	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Drâa-Tafilalet	test
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	test
+Drâa-Tafilalet	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Oriental	validation
+Fès-Meknès	test
+Oriental	test
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Casablanca-Settat	train
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	train
+Oriental	train
+Casablanca-Settat	train
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Drâa-Tafilalet	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	validation
+Laayoune-Sakia El Hamra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Fès-Meknès	test
+Drâa-Tafilalet	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Drâa-Tafilalet	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	validation
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	train
+Souss-Massa	test
+Souss-Massa	validation
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	test
+Laayoune-Sakia El Hamra	train
+Laayoune-Sakia El Hamra	validation
+Laayoune-Sakia El Hamra	train
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	validation
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	test
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	validation
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	validation
+Marrakech-Safi	test
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Oriental	train
+Casablanca-Settat	validation
+Fès-Meknès	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	validation
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Oriental	train
+Drâa-Tafilalet	train
+Guelmim-Oued Noun	train
+Oriental	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Marrakech-Safi	validation
+Oriental	validation
+Oriental	test
+Casablanca-Settat	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Oriental	validation
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Oriental	train
+Marrakech-Safi	train
+Souss-Massa	train
+Souss-Massa	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Fès-Meknès	test
+Souss-Massa	test
+Souss-Massa	train
+Souss-Massa	train
+Fès-Meknès	validation
+Marrakech-Safi	test
+Marrakech-Safi	validation
+Oriental	test
+Souss-Massa	test
+Marrakech-Safi	train
+Drâa-Tafilalet	validation
+Fès-Meknès	train
+Drâa-Tafilalet	validation
+Fès-Meknès	validation
+Oriental	validation
+Oriental	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	test
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Fès-Meknès	validation
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Oriental	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Oriental	validation
+Rabat-Salé-Kénitra	validation
+Béni Mellal-Khénifra	train
+Casablanca-Settat	validation
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Oriental	train
+Oriental	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Oriental	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Oriental	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Oriental	train
+Oriental	train
+Fès-Meknès	train
+Oriental	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Casablanca-Settat	test
+Marrakech-Safi	train
+Casablanca-Settat	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Marrakech-Safi	validation
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	test
+Béni Mellal-Khénifra	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	test
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Fès-Meknès	test
+Béni Mellal-Khénifra	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	validation
+Béni Mellal-Khénifra	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	test
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Oriental	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	validation
+Oriental	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Oriental	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Fès-Meknès	train
+Fès-Meknès	validation
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	validation
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	test
+Casablanca-Settat	validation
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Laayoune-Sakia El Hamra	train
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Guelmim-Oued Noun	test
+Drâa-Tafilalet	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	test
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	test
+Béni Mellal-Khénifra	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Guelmim-Oued Noun	test
+Souss-Massa	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	test
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	validation
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	test
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Guelmim-Oued Noun	validation
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Marrakech-Safi	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Souss-Massa	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Eddakhla-Oued Eddahab	train
+Souss-Massa	train
+Eddakhla-Oued Eddahab	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Laayoune-Sakia El Hamra	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Marrakech-Safi	test
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Souss-Massa	train
+Souss-Massa	train
+Souss-Massa	train
+Oriental	validation
+Marrakech-Safi	validation
+Fès-Meknès	train
+Souss-Massa	test
+Souss-Massa	train
+Fès-Meknès	validation
+Drâa-Tafilalet	test
+Marrakech-Safi	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Souss-Massa	test
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Marrakech-Safi	test
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	validation
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Drâa-Tafilalet	validation
+Marrakech-Safi	validation
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	validation
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Marrakech-Safi	test
+Fès-Meknès	validation
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Fès-Meknès	test
+Guelmim-Oued Noun	train
+Souss-Massa	train
+Souss-Massa	test
+Fès-Meknès	train
+Casablanca-Settat	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Eddakhla-Oued Eddahab	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	validation
+Eddakhla-Oued Eddahab	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Souss-Massa	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	test
+Marrakech-Safi	validation
+Souss-Massa	train
+Souss-Massa	test
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Souss-Massa	train
+Fès-Meknès	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Marrakech-Safi	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	test
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Souss-Massa	test
+Oriental	train
+Marrakech-Safi	validation
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Oriental	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Eddakhla-Oued Eddahab	train
+Marrakech-Safi	test
+Oriental	test
+Marrakech-Safi	train
+Béni Mellal-Khénifra	validation
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Oriental	train
+Casablanca-Settat	train
+Souss-Massa	train
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Oriental	train
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Souss-Massa	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Oriental	validation
+Marrakech-Safi	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	validation
+Béni Mellal-Khénifra	test
+Souss-Massa	train
+Béni Mellal-Khénifra	validation
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Souss-Massa	validation
+Souss-Massa	train
+Oriental	validation
+Souss-Massa	train
+Souss-Massa	train
+Oriental	train
+Béni Mellal-Khénifra	test
+Tanger-Tetouan-Al Hoceima	validation
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Béni Mellal-Khénifra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Marrakech-Safi	train
+Drâa-Tafilalet	test
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Guelmim-Oued Noun	train
+Béni Mellal-Khénifra	validation
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Oriental	test
+Fès-Meknès	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Guelmim-Oued Noun	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Laayoune-Sakia El Hamra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	test
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Marrakech-Safi	validation
+Fès-Meknès	train
+Casablanca-Settat	test
+Fès-Meknès	train
+Fès-Meknès	validation
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	validation
+Tanger-Tetouan-Al Hoceima	train
+Oriental	validation
+Fès-Meknès	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	validation
+Tanger-Tetouan-Al Hoceima	test
+Rabat-Salé-Kénitra	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Oriental	train
+Souss-Massa	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	test
+Oriental	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	validation
+Souss-Massa	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	validation
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	validation
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Oriental	train
+Oriental	validation
+Oriental	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	train
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	test
+Guelmim-Oued Noun	validation
+Marrakech-Safi	test
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Oriental	test
+Oriental	test
+Souss-Massa	validation
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Oriental	validation
+Oriental	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	validation
+Souss-Massa	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Oriental	train
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Marrakech-Safi	test
+Fès-Meknès	train
+Oriental	test
+Casablanca-Settat	train
+Béni Mellal-Khénifra	validation
+Oriental	test
+Fès-Meknès	validation
+Oriental	validation
+Oriental	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Oriental	train
+Casablanca-Settat	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Souss-Massa	validation
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	test
+Béni Mellal-Khénifra	train
+Oriental	train
+Fès-Meknès	validation
+Casablanca-Settat	test
+Laayoune-Sakia El Hamra	test
+Fès-Meknès	train
+Oriental	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Drâa-Tafilalet	train
+Casablanca-Settat	validation
+Casablanca-Settat	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	validation
+Casablanca-Settat	test
+Casablanca-Settat	test
+Drâa-Tafilalet	validation
+Oriental	train
+Casablanca-Settat	train
+Souss-Massa	train
+Souss-Massa	train
+Oriental	train
+Fès-Meknès	train
+Oriental	validation
+Laayoune-Sakia El Hamra	validation
+Oriental	train
+Casablanca-Settat	train
+Fès-Meknès	test
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	validation
+Oriental	train
+Oriental	train
+Oriental	validation
+Marrakech-Safi	train
+Casablanca-Settat	test
+Oriental	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Oriental	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Oriental	test
+Casablanca-Settat	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	test
+Laayoune-Sakia El Hamra	test
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Oriental	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Oriental	train
+Souss-Massa	train
+Casablanca-Settat	test
+Oriental	test
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	test
+Drâa-Tafilalet	train
+Tanger-Tetouan-Al Hoceima	train
+Rabat-Salé-Kénitra	train
+Oriental	test
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Fès-Meknès	test
+Fès-Meknès	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Oriental	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Casablanca-Settat	validation
+Oriental	train
+Casablanca-Settat	test
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	train
+Oriental	train
+Oriental	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	validation
+Casablanca-Settat	train
+Oriental	validation
+Béni Mellal-Khénifra	train
+Fès-Meknès	validation
+Casablanca-Settat	validation
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	validation
+Oriental	train
+Fès-Meknès	train
+Oriental	train
+Oriental	test
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	validation
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	test
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	validation
+Oriental	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	test
+Oriental	validation
+Oriental	validation
+Fès-Meknès	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Souss-Massa	train
+Fès-Meknès	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	test
+Oriental	train
+Fès-Meknès	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	validation
+Tanger-Tetouan-Al Hoceima	train
+Fès-Meknès	train
+Marrakech-Safi	validation
+Marrakech-Safi	train
+Souss-Massa	train
+Rabat-Salé-Kénitra	train
+Oriental	test
+Rabat-Salé-Kénitra	validation
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	validation
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	train
+Oriental	test
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	test
+Fès-Meknès	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Fès-Meknès	validation
+Oriental	train
+Oriental	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Marrakech-Safi	test
+Marrakech-Safi	train
+Fès-Meknès	validation
+Casablanca-Settat	train
+Fès-Meknès	validation
+Marrakech-Safi	test
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Oriental	train
+Oriental	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	test
+Oriental	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	train
+Marrakech-Safi	test
+Fès-Meknès	train
+Fès-Meknès	validation
+Oriental	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Casablanca-Settat	test
+Souss-Massa	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Oriental	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Casablanca-Settat	train
+Oriental	train
+Souss-Massa	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Drâa-Tafilalet	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	validation
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	validation
+Fès-Meknès	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Casablanca-Settat	train
+Oriental	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	test
+Souss-Massa	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Casablanca-Settat	validation
+Tanger-Tetouan-Al Hoceima	validation
+Casablanca-Settat	test
+Marrakech-Safi	train
+Rabat-Salé-Kénitra	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Oriental	train
+Marrakech-Safi	test
+Drâa-Tafilalet	train
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	train
+Souss-Massa	validation
+Marrakech-Safi	train
+Souss-Massa	train
+Oriental	test
+Rabat-Salé-Kénitra	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	train
+Fès-Meknès	validation
+Rabat-Salé-Kénitra	validation
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Oriental	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Souss-Massa	train
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	test
+Guelmim-Oued Noun	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Guelmim-Oued Noun	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Guelmim-Oued Noun	train
+Oriental	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	train
+Tanger-Tetouan-Al Hoceima	test
+Marrakech-Safi	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Drâa-Tafilalet	validation
+Rabat-Salé-Kénitra	train
+Oriental	train
+Tanger-Tetouan-Al Hoceima	validation
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Oriental	train
+Fès-Meknès	validation
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Casablanca-Settat	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Eddakhla-Oued Eddahab	test
+Béni Mellal-Khénifra	train
+Laayoune-Sakia El Hamra	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	test
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	test
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	validation
+Béni Mellal-Khénifra	train
+Drâa-Tafilalet	validation
+Drâa-Tafilalet	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Tanger-Tetouan-Al Hoceima	train
+Marrakech-Safi	train
+Béni Mellal-Khénifra	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Souss-Massa	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Rabat-Salé-Kénitra	validation
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Casablanca-Settat	validation
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Fès-Meknès	validation
+Guelmim-Oued Noun	train
+Guelmim-Oued Noun	train
+Drâa-Tafilalet	test
+Drâa-Tafilalet	train
+Fès-Meknès	validation
+Drâa-Tafilalet	train
+Guelmim-Oued Noun	test
+Fès-Meknès	train
+Fès-Meknès	train
+Fès-Meknès	validation
+Souss-Massa	train
+Fès-Meknès	test
+Béni Mellal-Khénifra	train
+Souss-Massa	train
+Oriental	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Casablanca-Settat	train
+Marrakech-Safi	train
+Fès-Meknès	test
+Marrakech-Safi	train
+Marrakech-Safi	train
+Drâa-Tafilalet	validation
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Fès-Meknès	train
+Drâa-Tafilalet	train
+Guelmim-Oued Noun	validation
+Fès-Meknès	train
+Casablanca-Settat	train
+Rabat-Salé-Kénitra	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Marrakech-Safi	test
+Marrakech-Safi	test
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Tanger-Tetouan-Al Hoceima	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Laayoune-Sakia El Hamra	validation
+Laayoune-Sakia El Hamra	validation
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Tanger-Tetouan-Al Hoceima	train
+Drâa-Tafilalet	train
+Marrakech-Safi	validation
+Rabat-Salé-Kénitra	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Rabat-Salé-Kénitra	validation
+Guelmim-Oued Noun	validation
+Rabat-Salé-Kénitra	validation
+Casablanca-Settat	validation
+Tanger-Tetouan-Al Hoceima	validation
+Oriental	validation
+Guelmim-Oued Noun	train
+Rabat-Salé-Kénitra	train
+Drâa-Tafilalet	train
+Oriental	train
+Casablanca-Settat	train
+Béni Mellal-Khénifra	test
+Oriental	test
+Rabat-Salé-Kénitra	train
+Rabat-Salé-Kénitra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	test
+Béni Mellal-Khénifra	train
+Béni Mellal-Khénifra	train
+Oriental	train
+Fès-Meknès	test
+Marrakech-Safi	test
+Marrakech-Safi	test
+Tanger-Tetouan-Al Hoceima	train
+Béni Mellal-Khénifra	test
+Marrakech-Safi	train
+Béni Mellal-Khénifra	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Fès-Meknès	train
+Fès-Meknès	train
+Marrakech-Safi	train
+Marrakech-Safi	train
+Guelmim-Oued Noun	train
+Drâa-Tafilalet	test
+Marrakech-Safi	train
+Drâa-Tafilalet	train
+Drâa-Tafilalet	train
+Marrakech-Safi	train
+Oriental	train
+Casablanca-Settat	train
+Fès-Meknès	train
+Fès-Meknès	test
+Fès-Meknès	train
+Tanger-Tetouan-Al Hoceima	train
+Casablanca-Settat	validation
+Fès-Meknès	validation
+Fès-Meknès	validation
+Fès-Meknès	validation
+Fès-Meknès	train
+Béni Mellal-Khénifra	train
+Casablanca-Settat	train
+Fès-Meknès	validation
+Tanger-Tetouan-Al Hoceima	train
