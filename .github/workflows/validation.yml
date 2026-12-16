@@ -1,0 +1,49 @@
+name: Dini Meak checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  clients:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: node scripts/check-native-text.cjs
+      - run: npm run build:web
+      - run: npm run check:mobile
+      - run: npm run lint -w @dini/mobile
+  api:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          python-version: '3.12'
+      - name: Test alerts with synthetic signals
+        run: docker run --rm --network none --entrypoint /bin/promtool -v "$PWD/ops:/checks:ro" prom/prometheus:v3.5.0 test rules /checks/alerts.test.yml
+      - name: Start disposable database and run application tests
+        working-directory: services/api
+        run: |
+          export POSTGRES_PASSWORD="$(openssl rand -hex 24)"
+          export JWT_SECRET="$(openssl rand -hex 32)"
+          docker run -d --rm --name checks -p 127.0.0.1:55432:5432 -e POSTGRES_PASSWORD postgis/postgis:17-3.5
+          trap 'docker stop checks' EXIT
+          for attempt in {1..45}; do
+            if docker exec checks pg_isready -h 127.0.0.1 -U postgres; then break; fi
+            sleep 1
+          done
+          export DATABASE_URL="postgresql+psycopg://postgres:${POSTGRES_PASSWORD}@127.0.0.1:55432/postgres"
+          uv run --frozen alembic upgrade head
+          # These two integration tests need private DVC snapshots and run locally.
+          uv run --frozen pytest -q --ignore=tests/test_ml_inference.py --ignore=tests/test_monitoring.py
+          docker build -f Dockerfile -t dini-api:check ../..
+      - name: Check recorded release policy and CLI scripts
+        run: |
+          python -m compileall -q scripts ml/men
+          python scripts/check-release.py
