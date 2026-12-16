@@ -1,8 +1,8 @@
 @import '@fontsource-variable/manrope';
 :root {
   font-family: Inter, ui-sans-serif, system-ui, sans-serif;
-  color: #18261d;
-  background: #f4f4eb;
+  color: #141D32;
+  background: #F5F7FC;
   font-synthesis: none;
 }
 * {
@@ -17,9 +17,9 @@ input {
 }
 button {
   cursor: pointer;
-  border: 1px solid #b8c9b8;
+  border: 1px solid #DBE1EE;
   background: #fff;
-  color: #173c2a;
+  color: #141D32;
   border-radius: 12px;
   padding: 12px 17px;
   font-weight: 650;
@@ -29,7 +29,7 @@ button:disabled {
   cursor: wait;
 }
 button:hover:not(:disabled) {
-  border-color: #276b4b;
+  border-color: #244EDB;
 }
 .shell {
   max-width: 1100px;
@@ -41,18 +41,18 @@ header {
   justify-content: space-between;
   align-items: center;
   padding-bottom: 28px;
-  border-bottom: 1px solid #d9dfd3;
+  border-bottom: 1px solid #DBE1EE;
 }
 .brand {
   font-size: 24px;
   letter-spacing: -0.05em;
 }
 .brand span {
-  color: #248a57;
+  color: #244EDB;
 }
 small,
 .eyebrow {
-  color: #56806a;
+  color: #556179;
 }
 .hero {
   padding: 64px 0 38px;
@@ -72,11 +72,11 @@ small,
 .hero p:last-child {
   font-size: 18px;
   line-height: 1.6;
-  color: #5a665c;
+  color: #556179;
 }
 .card {
   background: #fff;
-  border: 1px solid #e3e8de;
+  border: 1px solid #DBE1EE;
   border-radius: 24px;
   padding: 30px;
   max-width: 560px;
@@ -93,9 +93,9 @@ small,
 }
 .tabs .selected,
 .primary {
-  background: #1d6e45;
+  background: #244EDB;
   color: #fff;
-  border-color: #1d6e45;
+  border-color: #244EDB;
 }
 form {
   display: grid;
@@ -114,9 +114,9 @@ label {
 input:not([type='checkbox']) {
   width: 100%;
   padding: 13px 14px;
-  border: 1px solid #c8d5c8;
+  border: 1px solid #DBE1EE;
   border-radius: 10px;
-  background: #fbfcf8;
+  background: #F5F7FC;
 }
 input:focus {
   outline: 2px solid #62a980;
@@ -128,7 +128,7 @@ input:focus {
   font-weight: 500;
 }
 .check input {
-  accent-color: #1d6e45;
+  accent-color: #244EDB;
 }
 .identity {
   display: flex;
@@ -143,13 +143,13 @@ input:focus {
   margin: 8px 0;
 }
 .roles {
-  color: #1d6e45;
+  color: #244EDB;
   font-weight: 750;
 }
 .message {
   padding: 12px;
   border-radius: 10px;
-  background: #eef7ee;
+  background: #EAF0FF;
 }
 .card h3 {
   margin: 8px 0;
@@ -159,7 +159,7 @@ input:focus {
   line-height: 1.8;
 }
 footer {
-  color: #69766b;
+  color: #556179;
   margin-top: 36px;
   font-size: 13px;
 }
@@ -193,7 +193,7 @@ footer {
 }
 .ride-box {
   background: #fff;
-  border: 1px solid #e3e8de;
+  border: 1px solid #DBE1EE;
   border-radius: 22px;
   padding: 26px;
   margin: 18px 0;
@@ -212,7 +212,7 @@ footer {
   max-width: 700px;
 }
 .position {
-  border: 1px solid #d9dfd3;
+  border: 1px solid #DBE1EE;
   border-radius: 14px;
   padding: 16px;
   margin: 0;
@@ -229,26 +229,26 @@ footer {
 .quote-card,
 .ride-item,
 .availability {
-  border: 1px solid #dce6d9;
+  border: 1px solid #DBE1EE;
   border-radius: 16px;
   padding: 16px;
   margin-top: 18px;
-  background: #fbfcf8;
+  background: #F5F7FC;
 }
 .quote-card h4 {
   font-size: 22px;
-  color: #1d6e45;
+  color: #244EDB;
 }
 .steps {
   max-height: 180px;
   overflow: auto;
-  color: #55675a;
+  color: #556179;
   line-height: 1.6;
 }
 .tag {
   display: inline-block;
-  background: #e4f2e8;
-  color: #1d6e45;
+  background: #EAF0FF;
+  color: #244EDB;
   border-radius: 40px;
   padding: 4px 9px;
   font-size: 12px;
@@ -262,13 +262,13 @@ footer {
 .availability select {
   width: 100%;
   padding: 12px;
-  border: 1px solid #c8d5c8;
+  border: 1px solid #DBE1EE;
   border-radius: 10px;
   background: white;
 }
 .ride-item details {
   margin-top: 16px;
-  color: #506451;
+  color: #556179;
 }
 .ride-item summary {
   cursor: pointer;
@@ -294,7 +294,7 @@ footer {
   align-items: center;
   gap: 12px;
   padding: 10px 0;
-  border-bottom: 1px solid #e3e8de;
+  border-bottom: 1px solid #DBE1EE;
 }
 .activity-choice {
   display: block;
@@ -305,9 +305,9 @@ footer {
 .activity-message,
 .receipt {
   padding: 12px;
-  border: 1px solid #dce6d9;
+  border: 1px solid #DBE1EE;
   border-radius: 12px;
-  background: #fbfcf8;
+  background: #F5F7FC;
 }
 .admin-form {
   margin-top: 20px;
@@ -318,9 +318,9 @@ footer {
 .ride-box textarea {
   width: 100%;
   padding: 12px;
-  border: 1px solid #c8d5c8;
+  border: 1px solid #DBE1EE;
   border-radius: 10px;
-  background: #fbfcf8;
+  background: #F5F7FC;
   font: inherit;
 }
 .state-error {
@@ -356,12 +356,12 @@ footer {
 }
 
 :root {
-  --pine: #123c35;
-  --lime: #d6f36a;
-  --paper: #f7f8f2;
-  --ink: #172823;
-  --muted: #53665d;
-  --line: #dde5dd;
+  --pine: #244EDB;
+  --lime: #BFD4FF;
+  --paper: #F5F7FC;
+  --ink: #141D32;
+  --muted: #556179;
+  --line: #DBE1EE;
   font-family: 'Manrope Variable', system-ui;
   color: var(--ink);
   background: var(--paper);
@@ -489,7 +489,7 @@ button:hover:not(:disabled) {
   box-shadow: inset 0 0 0 1px var(--pine);
 }
 :focus-visible {
-  outline: 3px solid #176e61;
+  outline: 3px solid #244EDB;
   outline-offset: 2px;
 }
 .place button {
@@ -530,7 +530,7 @@ button:hover:not(:disabled) {
 }
 .welcome header,
 .welcome .hero {
-  background: #e6f2e6;
+  background: #EAF0FF;
   padding-inline: clamp(24px, 4vw, 76px);
   margin: 0;
   width: 100%;
@@ -572,7 +572,7 @@ nav button,
   font-size: 15px;
   font-weight: 750;
   margin: 0;
-  color: #286a58;
+  color: #244EDB;
 }
 .welcome .hero h1 {
   font-size: clamp(62px, 6.5vw, 104px);
@@ -581,11 +581,11 @@ nav button,
   margin: 18px 0;
 }
 .hero h1 span {
-  color: #228460;
+  color: #244EDB;
 }
 .hero h1 + p {
   margin: 0 0 24px;
-  color: #34564e;
+  color: #556179;
   max-width: 395px;
   line-height: 1.55;
   font-size: 17px;
@@ -635,7 +635,7 @@ nav button,
 .welcome .tabs,
 .timing {
   display: flex;
-  background: #f0f4ef;
+  background: #F5F7FC;
   border-radius: 16px;
   padding: 5px;
   gap: 4px;
@@ -730,7 +730,7 @@ nav button[aria-current] svg {
   padding: 28px;
   gap: 18px;
   scrollbar-width: thin;
-  scrollbar-color: #c8d5cd transparent;
+  scrollbar-color: #DBE1EE transparent;
 }
 .title {
   margin: 0;
@@ -783,7 +783,7 @@ nav button[aria-current] svg {
 }
 .action.add {
   margin-top: -14px;
-  color: #286653;
+  color: #244EDB;
   justify-self: start;
 }
 .action.recent,
@@ -794,7 +794,7 @@ nav button[aria-current] svg {
   gap: 14px;
 }
 .action.suggestion.primary {
-  background: #e8f5bf;
+  background: #EAF0FF;
 }
 .action.edit {
   padding: 14px;
@@ -810,9 +810,9 @@ nav button[aria-current] svg {
 }
 .journey {
   gap: 0;
-  border: 1px solid #cfddd5;
+  border: 1px solid #DBE1EE;
   border-radius: 18px;
-  background: #fafcf9;
+  background: #F5F7FC;
 }
 .journey .place + .place {
   border-top: 1px solid var(--line);
@@ -827,7 +827,7 @@ nav button[aria-current] svg {
   position: relative;
   display: block;
   padding: 12px 14px 12px 42px;
-  color: #526c5f;
+  color: #556179;
   font-size: 12px;
   font-weight: 750;
   cursor: text;
@@ -836,7 +836,7 @@ nav button[aria-current] svg {
   position: absolute;
   left: 15px;
   top: calc(50% - 7px);
-  color: #197258;
+  color: #244EDB;
 }
 .address svg.lucide-square {
   color: var(--pine);
@@ -852,11 +852,11 @@ nav button[aria-current] svg {
   outline: none;
 }
 .address:focus-within {
-  outline: 2px solid #197258;
+  outline: 2px solid #244EDB;
   border-radius: 14px;
 }
 .address input::placeholder {
-  color: #61716a;
+  color: #556179;
   font-weight: 500;
 }
 .vehicles button {
@@ -873,10 +873,10 @@ nav button[aria-current] svg {
   flex: 1;
 }
 .fare {
-  background: #f2f7ed;
+  background: #F5F7FC;
   padding: 20px;
   border-radius: 18px;
-  color: #34564e;
+  color: #556179;
   font-size: 14px;
   gap: 10px;
 }
@@ -1048,7 +1048,7 @@ button:disabled {
 .activity-message {
   width: fit-content;
   max-width: 88%;
-  background: #f1f5f1;
+  background: #F5F7FC;
   border: 0;
   border-radius: 16px 16px 16px 4px;
   line-height: 1.6;
@@ -1056,7 +1056,7 @@ button:disabled {
 }
 .activity-message.own {
   margin-left: auto;
-  background: #eff9cf;
+  background: #EAF0FF;
   border-radius: 16px 16px 4px 16px;
 }
 .metrics {
@@ -1102,8 +1102,8 @@ button:disabled {
 
 .dm.progress {display:flex;gap:6px}
 .dm.progress .dm {flex:1;height:6px;background:#dae5dc;border-radius:6px}
-.dm.progress .done {background:#23816b;animation:progress-in .32s ease-out;transform-origin:left}
-.dm.skeleton .dm {height:24px;border-radius:14px;background:linear-gradient(100deg,#edf3ed 25%,#fafcf8 50%,#edf3ed 75%);background-size:300% 100%;animation:placeholder-in 1.4s infinite}
+.dm.progress .done {background:#244EDB;animation:progress-in .32s ease-out;transform-origin:left}
+.dm.skeleton .dm {height:24px;border-radius:14px;background:linear-gradient(100deg,#EAF0FF 25%,#F5F7FC 50%,#EAF0FF 75%);background-size:300% 100%;animation:placeholder-in 1.4s infinite}
 @keyframes progress-in {from{transform:scaleX(0)}}
 @keyframes placeholder-in {to{background-position:100% 0}}
 @media(prefers-reduced-motion:reduce) {.dm.progress .done,.dm.skeleton .dm {animation:none}}
@@ -1114,24 +1114,24 @@ button:disabled {
 .vehicles img {flex:none}
 @media(max-width:420px){.vehicles button{gap:8px;font-size:15px;padding:12px 10px}.vehicles img{width:53px}}
 @media(prefers-color-scheme:dark) {
-  .account {--pine:#d5f4db;--paper:#182b27;--ink:#eef9f1;--muted:#bfd2cb;background:#10221e;color:#eef9f1;color-scheme:dark}
-  .account :is(header,nav,.panel,.card,.fare,.action,.journey,.place,.timing,label,input,select,textarea,.handle,button) {background:#182b27;color:#e9f6ef;border-color:#406257}
+  .account {--pine:#BFD4FF;--paper:#15233D;--ink:#EAF0FF;--muted:#bfd2cb;background:#15233D;color:#EAF0FF;color-scheme:dark}
+  .account :is(header,nav,.panel,.card,.fare,.action,.journey,.place,.timing,label,input,select,textarea,.handle,button) {background:#15233D;color:#EAF0FF;border-color:#406257}
   .account :is(.title,.caption,.strong,.amount,small,.action small,.address input,.brand,.fare,.action svg) {color:#daefe6}
   .account input::placeholder {color:#aac7bd}
-  .account :is(button.primary,button[aria-current=page],.timing button.primary,.vehicles button.primary) {background:#27584d;color:#ecffb3;border-color:#b4d577}
+  .account :is(button.primary,button[aria-current=page],.timing button.primary,.vehicles button.primary) {background:#27584d;color:#BFD4FF;border-color:#BFD4FF}
   .account .notice {color:#f6f5db;background:#554333}
 }
 
 .admin-switch {display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:10px 0}
-.admin-switch button[aria-pressed=true] {background:#153e35;color:#efffc8;border-color:#153e35}
+.admin-switch button[aria-pressed=true] {background:#141D32;color:#EAF0FF;border-color:#141D32}
 .account #principal>.dm.row {margin:18px auto 0;max-width:1080px;justify-content:center}
-.metrics div:first-child {background:#153e35}
-.metrics div:first-child dt,.metrics div:first-child dd {color:#dbf68f}
+.metrics div:first-child {background:#141D32}
+.metrics div:first-child dt,.metrics div:first-child dd {color:#BFD4FF}
 
 /* Booking and navigation — large controls with room for text zoom */
 .account {
-  --muted: #465f56;
-  --line: #cddbd4;
+  --muted: #556179;
+  --line: #DBE1EE;
   font-size: 17px;
   line-height: 1.48;
   max-width: 1680px;
@@ -1143,7 +1143,7 @@ button:disabled {
 .account nav button {font-size:16px;min-height:50px;padding:10px 14px;gap:8px}
 .account button, .welcome button, .account summary {min-height:48px;cursor:pointer}
 .account :is(input,textarea,select):not([type=checkbox]), .welcome :is(input,select):not([type=checkbox]) {font-size:17px;min-height:50px}
-.account :is(button,summary):focus-visible, .welcome button:focus-visible {outline:3px solid #14755b;outline-offset:3px}
+.account :is(button,summary):focus-visible, .welcome button:focus-visible {outline:3px solid #244EDB;outline-offset:3px}
 .account button:disabled {cursor:not-allowed}
 .account label,.welcome label {font-size:16px;line-height:1.4}
 .account .action, .account .ride-box button {font-size:17px;font-weight:720;min-height:54px;line-height:1.35}
@@ -1159,7 +1159,7 @@ button:disabled {
 .account .title {font-size:clamp(27px,2.35vw,34px);letter-spacing:-.04em;line-height:1.16}
 .account .caption {font-size:15px;letter-spacing:0;text-transform:none}
 .account .steps {gap:7px;padding-inline-end:54px}
-.account .steps .caption {color:#196850}
+.account .steps .caption {color:#244EDB}
 .account .steps .progress {height:6px;gap:5px}
 .account .handle {min-width:48px;min-height:48px;top:15px}
 .account .steps+.title {padding:0}
@@ -1168,25 +1168,25 @@ button:disabled {
 .account .timing .action.primary {background:var(--pine);color:white}
 .account .timing .primary svg {color:var(--lime)}
 .account .timing .action .lucide-arrow-right {display:none}
-.account .journey {border:1.5px solid #afc6b9;background:#fafcf9}
-.account .address {padding:12px 13px 10px 46px;font-weight:800;font-size:15px;color:#285849}
+.account .journey {border:1.5px solid #afc6b9;background:#F5F7FC}
+.account .address {padding:12px 13px 10px 46px;font-weight:800;font-size:15px;color:#244EDB}
 .account .address input:not([type=checkbox]) {font-size:18px;min-height:33px;padding-top:3px;width:100%}
-.account .address:focus-within {outline:3px solid #187056;outline-offset:-1px}
-.account .address input::placeholder {color:#54675f}
+.account .address:focus-within {outline:3px solid #244EDB;outline-offset:-1px}
+.account .address input::placeholder {color:#556179}
 .account .address svg {left:17px}
-.account .action.locate,.account .campusLink .action {background:#e5f4eb;color:#134b3c;border:0}
+.account .action.locate,.account .campusLink .action {background:#EAF0FF;color:#244EDB;border:0}
 .account .action.recent,.account .action.suggestion {padding:12px 4px;line-height:1.3}
-.account .action.recent svg,.account .action.suggestion svg {color:#1e6952;width:22px;height:22px}
+.account .action.recent svg,.account .action.suggestion svg {color:#244EDB;width:22px;height:22px}
 .account .action.add {margin-top:-7px}
 .account .panel>.action.primary:not(.suggestion) {font-size:18px;min-height:58px;background:var(--pine);color:white}
 .account .panel>.action.primary svg {color:var(--lime)}
 .account .fold {gap:8px}
 .account .disclosure {justify-content:space-between;text-align:start;background:transparent;padding:14px 15px}
-.account .disclosure[aria-expanded=true] {color:#14503e;background:#eaf4ee;border-color:#96b7aa}
+.account .disclosure[aria-expanded=true] {color:#244EDB;background:#EAF0FF;border-color:#96b7aa}
 .account .revealed {padding:5px 3px;gap:14px}
 .account .dm.fare {padding:18px;gap:10px}
 .account .fare .amount {font-size:34px;letter-spacing:-.03em}
-.account .notice {background:#e7f4e9;color:#174c39;border-radius:15px;line-height:1.5;padding:14px}
+.account .notice {background:#EAF0FF;color:#244EDB;border-radius:15px;line-height:1.5;padding:14px}
 .account .accountEdit summary {font-size:17px;font-weight:700;padding:14px 0}
 .accountEdit form {padding-top:15px}
 .account .ride-box,.account .card {overflow-wrap:anywhere;min-width:0}
@@ -1203,8 +1203,8 @@ button:disabled {
  .account header nav {position:fixed;inset:auto 0 0;z-index:50;background:white;display:flex;justify-content:center;flex-wrap:wrap;gap:0;box-shadow:0 -4px 20px #103d3614;padding:6px 4px calc(6px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
  .account nav button {display:flex;flex-direction:column;flex:1 1 auto;gap:5px;padding:8px 4px;font-size:14px;line-height:1.2;border-radius:14px;min-height:60px}
  .account nav button svg {width:22px;height:22px}
- .account nav button[aria-current] {color:#124935;background:#e6f4e9}
- .account nav button[aria-current] svg {color:#14664b}
+ .account nav button[aria-current] {color:#244EDB;background:#EAF0FF}
+ .account nav button[aria-current] svg {color:#244EDB}
  .account :is(.workspace,.quietWorkspace) {grid-template-columns:minmax(0,1fr);gap:12px}
  .account :is(.workspace,.quietWorkspace)>.panel {grid-area:auto;max-height:none;overflow:visible;padding:19px;gap:15px}
  .account .quietWorkspace>.city {height:0;min-height:0;position:absolute;visibility:hidden}
@@ -1237,24 +1237,24 @@ button:disabled {
  .account {padding-bottom:155px}
 }
 @media(prefers-color-scheme:dark){
- .account {--muted:#c4d8cf;--line:#49675c}
- .account .steps .caption,.account .notice {color:#d5f7e5}
- .account .notice {background:#194236}
- .account .address input::placeholder {color:#cddecf}
+ .account {--muted:#c4d8cf;--line:#556179}
+ .account .steps .caption,.account .notice {color:#BFD4FF}
+ .account .notice {background:#141D32}
+ .account .address input::placeholder {color:#DBE1EE}
  .account .action.locate,.account .campusLink .action,.account .disclosure[aria-expanded=true] {background:#214b3c;color:#edfff1}
- .account :focus-visible {outline-color:#d5f871!important}
+ .account :focus-visible {outline-color:#BFD4FF!important}
 }
 .shell .textSize {font-size:15px;min-height:48px;min-width:50px;display:flex;align-items:baseline;gap:2px;padding:9px 12px;border:1px solid #bacdc2}
 .shell .textSize b {font-size:21px}
-.shell .textSize[aria-pressed=true] {background:#123d35;color:white}
+.shell .textSize[aria-pressed=true] {background:#244EDB;color:white}
 .account header .textSize {order:2;margin-inline-start:6px}
 .account .language {margin:0}
 .account .steps+.title {padding-inline-end:0}
 .account .dm.steps {min-height:42px}
 .account .dm .dm.fold {min-width:0}
 .account .action.edit {text-align:start}
-.account .dm.card .action.primary {background:#123d35;color:white}
-.account .dm.card .action.primary svg {color:#d6f871}
+.account .dm.card .action.primary {background:#244EDB;color:white}
+.account .dm.card .action.primary svg {color:#BFD4FF}
 .shell.large :is(.action,.action span,.dm>div:not(.title,.amount,.workspace,.panel),.ride-box,form,label,input,select,textarea,.card p,.accountEdit summary) {font-size:20px!important;line-height:1.45}
 .shell.large :is(.caption,.action small,small,.address,label.address) {font-size:17px!important}
 .shell.large .action {min-height:60px}
@@ -1294,12 +1294,12 @@ button:disabled {
 
 /* One surface for forms and lists. Reserve filled buttons for the next step. */
 :root:has(.shell), .shell {
-  --ink:#172329; --pine:#17272c; --muted:#52616b; --line:#dce2e5;
-  --paper:#f6f7f8; --surface:#fff; --accent:#096353; --wash:#e7f2ef;
+  --ink:#141D32; --pine:#244EDB; --muted:#556179; --line:#DBE1EE;
+  --paper:#F5F7FC; --surface:#fff; --accent:#244EDB; --wash:#EAF0FF;
   --lime:#fff; background:var(--paper); color:var(--ink);
 }
-.shell.welcome :is(header,.hero) {background:#eff3f4}
-.welcome .scene {filter:saturate(.48)}
+.shell.welcome :is(header,.hero) {background:#F5F7FC}
+.welcome .scene {filter:grayscale(1) contrast(.95)}
 .account :is(.panel,.card,.ride-box,nav) {background:var(--surface);color:var(--ink);border-color:var(--line);box-shadow:none}
 .account :is(.workspace,.quietWorkspace)>.panel,.account .simple>.panel,.account .card,.account .ride-box {
   box-shadow:none;border-radius:18px;border-color:var(--line)
@@ -1351,8 +1351,8 @@ button:disabled {
 }
 @media(prefers-color-scheme:dark) {
   :root:has(.account),.shell.account {
-    --paper:#141a1f;--surface:#1b2329;--ink:#f6f8fa;--muted:#bdcad2;
-    --accent:#a2e3d2;--wash:#223f3b;--pine:#176854;--line:#405058;
+    --paper:#15233D;--surface:#15233D;--ink:#f6f8fa;--muted:#bdcad2;
+    --accent:#BFD4FF;--wash:#15233D;--pine:#244EDB;--line:#405058;
   }
   .account :is(header,button,input,label,textarea,select) {background:var(--surface);color:var(--ink)}
   .account .brand {color:var(--ink)}
@@ -1460,3 +1460,29 @@ button:disabled {
 
 .account .action.weekDate {justify-content:flex-start;text-align:start}
 .account .action.weekDate.primary svg{display:none}
+
+/* Shared cobalt controls. Keep native select keyboard semantics. */
+.shell select,.shell.account header select.language:not([aria-pressed=true]) {
+  appearance:none; font:inherit; min-height:46px; padding:10px 36px 10px 14px;
+  border:1px solid var(--line); border-radius:12px; color:var(--ink);
+  background:var(--surface,#fff) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%236679a8' stroke-width='1.7' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 11px center;
+  cursor:pointer
+}
+.shell.account header select.language {
+  width:auto;max-width:136px;min-height:44px;font-size:15px;font-weight:700;
+  padding:8px 31px 8px 12px;color:var(--accent);border-color:transparent;
+  background-color:var(--wash);background-position:right 9px center
+}
+.shell :is(select,button,input,summary,a):focus-visible{outline:3px solid var(--accent,#244edb);outline-offset:3px}
+.account header nav button {border-radius:12px;min-height:46px}
+.shell .connection {grid-column:1/-1;background:var(--wash,#eaf0ff);color:var(--ink);padding:12px 16px;border-radius:12px}
+.account .dm .journey:focus-within {box-shadow:0 0 0 2px var(--accent)}
+.account .journey input:focus-visible {outline:none}
+.account .panel .action.primary:not(.suggestion,.disclosure,[aria-pressed]):hover {background:#193dbd}
+.account .workspace .city {border:1px solid var(--line)}
+@media(max-width:440px){
+ .account header .brand {font-size:19px;letter-spacing:-.6px;gap:6px}
+ .account header .brand img{width:34px}
+ .shell.account header select.language {font-size:14px;max-width:116px}
+}
+@media(forced-colors:active){.shell select{appearance:auto}}

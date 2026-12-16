@@ -1,6 +1,6 @@
 export const html = `<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css" integrity="sha256-Q8HYhrX98KrE5xNb1vhLgj2fSCg6ZIASZl+b5SwBOJ8=" crossorigin="">
-<style>body,#map{margin:0;height:100vh;background:#e8eee5}b{display:grid;place-items:center;width:30px;height:30px;border:3px solid white;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#123c35;color:white;box-shadow:0 2px 6px #123c3533}i{transform:rotate(45deg);font:800 15px system-ui}.end{background:#d6f36a;color:#123c35}.car{background:#ae4821} .vehicle{width:40px;height:40px;filter:drop-shadow(0 2px 3px #0006);z-index:3;pointer-events:none}.vehicle svg{display:block;width:100%;height:100%} .maplibregl-ctrl-attrib{font-size:11px;padding:2px 20px;line-height:15px}</style>
+<style>body,#map{margin:0;height:100vh;background:#EEF1F8}b{display:grid;place-items:center;width:30px;height:30px;border:3px solid white;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#244EDB;color:white;box-shadow:0 2px 6px #244EDB33}i{transform:rotate(45deg);font:800 15px system-ui}.end{background:#141D32;color:white}.car{background:#244EDB} .vehicle{width:40px;height:40px;filter:drop-shadow(0 2px 3px #0006);z-index:3;pointer-events:none}.vehicle svg{display:block;width:100%;height:100%} .maplibregl-ctrl-attrib{font-size:11px;padding:2px 20px;line-height:15px}</style>
 <div id="map">Carte indisponible. Vérifiez la connexion et WebGL 2.</div>
 <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js" integrity="sha256-FSX5cSI9gfFp8EnxzlAIPm8WQ6prDqBxZlOlUNLVf8I=" crossorigin=""></script>
 <script>
@@ -26,9 +26,9 @@ function play(motion,line){
   box.setAttribute('role','img')
   box.setAttribute('aria-label','Position simulée du conducteur')
   const bike=motion.category==='moto'
-  const paint=motion.category==='taxi'?'#2164ae':'#123e38'
+  const paint=motion.category==='taxi'?'#2164ae':'#141D32'
   box.innerHTML='<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="19" fill="#ffffff" stroke="#a4b9b4"/>'+
-    (bike?'<path d="M20 7V33" stroke="#142f30" stroke-width="6" stroke-linecap="round"/><path d="M10 12H30" stroke="#123e38" stroke-width="4"/><ellipse cx="20" cy="21" rx="6" ry="9" fill="#1b8a77"/><circle cx="20" cy="16" r="5" fill="#ffb84a"/>':
+    (bike?'<path d="M20 7V33" stroke="#142f30" stroke-width="6" stroke-linecap="round"/><path d="M10 12H30" stroke="#141D32" stroke-width="4"/><ellipse cx="20" cy="21" rx="6" ry="9" fill="#1b8a77"/><circle cx="20" cy="16" r="5" fill="#ffb84a"/>':
     '<rect x="11" y="4" width="18" height="32" rx="6" fill="'+paint+'"/><path d="M13 11Q20 8 27 11L25 16H15Z M15 26H25L27 30H13Z" fill="#c7e8ed"/><path d="M13 8h4m6 0h4" stroke="#ffda76" stroke-width="2"/><path d="M13 33h4m6 0h4" stroke="#fa6755" stroke-width="2"/>')+'</svg>'
   const marker=new maplibregl.Marker({element:box}).setLngLat(line[0]).addTo(map)
   vehicle={marker,key:motion.key,end:motion.end}
@@ -99,8 +99,20 @@ try{
  map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right')
  map.on('error',()=>send({error:true}))
  map.on('load',()=>{
+   // Keep labels and attribution intact. Recolour the base before adding the route.
+   for(const layer of map.getStyle().layers){
+     const id=layer.id.toLowerCase()
+     if(layer.type==='background')map.setPaintProperty(layer.id,'background-color','#F3F5FA')
+     if(layer.type==='fill' && !layer.paint?.['fill-pattern']){
+       const fill=/water|ocean/.test(id)?'#C2D9F6':/park|wood|green/.test(id)?'#DEE9E8':
+         /building/.test(id)?'#DFE4EF':'#EEF1F6'
+       map.setPaintProperty(layer.id,'fill-color',fill)
+     }
+     if(layer.type==='line' && /road|motorway|highway|street/.test(id))
+       map.setPaintProperty(layer.id,'line-color',/case|casing|outline/.test(id)?'#D2D9E6':'#FFFFFF')
+   }
    map.addSource('route',{type:'geojson',data:{type:'FeatureCollection',features:[]}})
-   for(const [id,color,width] of [['outline','#fff',9],['path','#123c35',5]]){
+   for(const [id,color,width] of [['outline','#fff',9],['path','#244EDB',5]]){
      map.addLayer({id,type:'line',source:'route',layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':color,'line-width':width}})
    }
    ready=true

@@ -1,9 +1,12 @@
+import {SvgXml} from 'react-native-svg'
+import {ChevronDown} from 'lucide-react-native'
+import {languages, choices, preference, useConnection, interruption, brandMark, palette} from '../../packages/contracts/src/appearance'
 import {useKit, translate, type Language} from '../../packages/contracts/src/locale'
 /* eslint-disable react-hooks/refs -- session refs are read only when an action runs */
 import { pilotNotice, pilotConsent } from '../../packages/contracts/src/pilot'
 import { useEffect, useRef, useState } from 'react'
 import {
-  ActivityIndicator,
+  ActivityIndicator, Modal,
   Alert,
   KeyboardAvoidingView,
   Platform,
@@ -42,9 +45,14 @@ export default function App() {
   const [moderation,setModeration]=useState(false)
   const [night,setNight]=useState(false)
   const [language,setLanguage]=useState<Language>('fr')
+  const [menu,showMenu]=useState(false)
+  useEffect(()=>{
+    let active=true
+    SecureStore.getItemAsync('dm-language').then(value=>{if(active)setLanguage(preference(value))}).catch(()=>{})
+    return ()=>{active=false}
+  },[])
+  const lost=useConnection(url)
   const localized=useKit(kit,language)
-  const nextLanguage=()=>setLanguage(language==='fr'?'ar':language==='ar'?'darija':'fr')
-  const languageName=language==='fr'?'العربية':language==='ar'?'الدارجة':'Français'
   const [tokens, setTokens] = useState<Tokens | null>(null)
   const tokensRef = useRef<Tokens | null>(null)
   const refreshing = useRef<Promise<Tokens> | null>(null)
@@ -121,7 +129,7 @@ export default function App() {
           }
         }
       } catch (error) {
-        if (error instanceof ApiError && error.status === 0)
+        if (error instanceof ApiError && error.status !== 401)
           setMessage(error.message)
         else if (live) {
           await save(null)
@@ -154,6 +162,8 @@ export default function App() {
           refreshing.current = api
             .refresh(latest.refresh_token)
             .then(async (value) => {
+              if (tokensRef.current?.refresh_token !== latest.refresh_token)
+                throw new ApiError(401,'Session modifiée')
               await save(value)
               return value
             })
@@ -162,9 +172,10 @@ export default function App() {
             })
         try {
           next = await refreshing.current
-        } catch {
-          await save(null)
-          throw new ApiError(401, 'Session expirée. Reconnectez-vous.')
+        } catch (error) {
+          if (error instanceof ApiError && error.status===401 &&
+              tokensRef.current?.refresh_token===latest.refresh_token) await save(null)
+          throw error
         }
       }
       return operation(next.access_token)
@@ -375,7 +386,7 @@ export default function App() {
     </>
   )
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: '#F6F7F8' }}>
+    <SafeAreaView style={{ flex: 1, backgroundColor: palette.paper }}>
       <KeyboardAvoidingView
         style={styles.screen}
         behavior={Platform.OS === 'ios' ? 'padding' : undefined}
@@ -388,19 +399,35 @@ export default function App() {
           keyboardShouldPersistTaps="handled"
         >
           <View style={styles.header}>
-            <Image
-              source={require('./assets/dini.png')}
-              style={{ width: 42, height: 42, borderRadius: 12 }}
-            />
+            <SvgXml xml={brandMark} width={38} height={38}/>
             <Text style={styles.brand}>Dini Meak</Text>
             {user && <Pressable onPress={()=>setNight(!night)} accessibilityRole="button" accessibilityLabel="Mode sombre du panneau" style={{padding:10}}><Text style={styles.muted}>{night?'Clair':'Nuit'}</Text></Pressable>}
-            {user ? <Pressable onPress={nextLanguage} accessibilityRole="button" style={{padding:10}}><Text style={styles.muted}>{languageName}</Text></Pressable> : <Text style={styles.muted}>Rabat · Salé</Text>}
+            {user ? <Pressable accessibilityRole="button" accessibilityLabel={'Langue, '+languages[language]}
+              accessibilityState={{expanded:menu}} onPress={()=>showMenu(true)}
+              style={styles.language}><Text style={styles.languageText}>{languages[language]}</Text>
+              <ChevronDown size={16} color={palette.blue}/></Pressable> : <Text style={styles.muted}>Rabat · Salé</Text>}
           </View>
+          {lost && <Text accessibilityRole="alert" style={styles.connection}>{interruption}</Text>}
+          <Modal visible={menu} transparent animationType="fade" onRequestClose={()=>showMenu(false)}>
+            <View style={styles.scrim}>
+              <Pressable style={StyleSheet.absoluteFill} accessibilityLabel="Fermer" onPress={()=>showMenu(false)}/>
+              <View style={styles.chooser} accessibilityViewIsModal>
+                <Text style={styles.roles}>Langue · اللغة</Text>
+                {choices.map(code=><Pressable key={code} accessibilityRole="radio"
+                  accessibilityState={{checked:language===code}} style={[styles.choice,code===language && {backgroundColor:palette.soft}]}
+                  onPress={()=>{setLanguage(code);showMenu(false);SecureStore.setItemAsync('dm-language',code).catch(()=>setMessage('Langue non enregistrée'))}}>
+                  <Text style={styles.languageText}>{languages[code]}</Text>
+                  {language===code && <Text style={styles.languageText}>✓</Text>}
+                </Pressable>)}
+                <Pressable style={styles.choice} accessibilityRole="button" onPress={()=>showMenu(false)}><Text style={styles.muted}>Fermer</Text></Pressable>
+              </View>
+            </View>
+          </Modal>
           {!user ? (
             <>
               <View
                 style={{
-                  backgroundColor: '#EDF3F3',
+                  backgroundColor: palette.soft,
                   borderRadius: 24,
                   overflow: 'hidden',
                   marginBottom: 14,
@@ -411,7 +438,7 @@ export default function App() {
                     marginTop: 20,
                     marginHorizontal: 20,
                     fontWeight: '700',
-                    color: '#286a58',
+                    color: palette.blue,
                   }}
                 >
                   Ton trajet. En confiance.
@@ -461,7 +488,7 @@ export default function App() {
             </Text>
           )}
           {booting ? (
-            <ActivityIndicator color="#17272C" />
+            <ActivityIndicator color="#141D32" />
           ) : !user ? (
             <View style={styles.card}>
               <Text style={styles.heading}>
@@ -493,7 +520,7 @@ export default function App() {
                 onChangeText={setEmail}
                 accessibilityLabel="Adresse e-mail"
                 placeholder="vous@exemple.ma"
-                placeholderTextColor="#61716a"
+                placeholderTextColor="#556179"
                 keyboardType="email-address"
                 autoCapitalize="none"
                 autoComplete="email"
@@ -520,7 +547,7 @@ export default function App() {
                   }
                   style={{ padding: 12 }}
                 >
-                  <Text style={{ fontWeight: '700', color: '#17272C' }}>
+                  <Text style={{ fontWeight: '700', color: palette.ink }}>
                     {showPassword ? 'Masquer' : 'Voir'}
                   </Text>
                 </Pressable>
@@ -533,7 +560,7 @@ export default function App() {
                   <Switch
                     value={driver}
                     onValueChange={setDriver}
-                    trackColor={{ true: '#17272C' }}
+                    trackColor={{ true: palette.ink }}
                   />
                 </View>
               )}
@@ -658,17 +685,17 @@ export default function App() {
                       paddingHorizontal: 14,
                       paddingVertical: 4,
                       borderRadius: 16,
-                      backgroundColor: active ? '#DCEDE9' : 'transparent',
+                      backgroundColor: active ? palette.soft : 'transparent',
                     }}
                   >
-                    <Icon size={21} color={active ? '#17272C' : '#61716a'} />
+                    <Icon size={21} color={active ? palette.blue : palette.muted} />
                   </View>
                   <Text
                     style={{
                       fontSize: 12,
                       textAlign: 'center',
                       fontWeight: '700',
-                      color: '#17272C',
+                      color: palette.ink,
                     }}
                   >
                     {translate(language,i ? p : 'Accueil')}
@@ -684,36 +711,42 @@ export default function App() {
 }
 
 const styles = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: '#F6F7F8' },
+  screen: { flex: 1, backgroundColor: palette.paper },
   content: { padding: 14, paddingTop: 12, paddingBottom: 60 },
+  scrim:{flex:1,justifyContent:'center',padding:20,backgroundColor:'rgba(14,23,48,0.38)'},
+  chooser:{backgroundColor:palette.white,borderRadius:20,padding:18,width:'100%',maxWidth:420,alignSelf:'center'},
+  language:{flexDirection:'row',alignItems:'center',gap:5,minHeight:44,paddingHorizontal:10,borderRadius:12,backgroundColor:palette.soft},
+  languageText:{color:palette.blue,fontWeight:'600',fontSize:15},
+  choice:{flexDirection:'row',alignItems:'center',justifyContent:'space-between',minHeight:52,paddingHorizontal:12,borderRadius:12},
+  connection:{color:palette.ink,backgroundColor:palette.soft,padding:12,marginBottom:10},
   header: {
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
     paddingBottom: 12,
     borderBottomWidth: 1,
-    borderColor: '#d9dfd3',
+    borderColor: palette.border,
     marginBottom: 16,
   },
   brand: {
     fontSize: 24,
     fontWeight: '800',
     letterSpacing: -1,
-    color: '#17272C',
+    color: palette.ink,
     flex: 1,
     marginLeft: 8,
   },
-  accent: { color: '#248a57' },
-  muted: { color: '#52616B' },
+  accent: { color: palette.blue },
+  muted: { color: palette.muted },
   eyebrow: {
     fontSize: 11,
     fontWeight: '800',
     letterSpacing: 2,
-    color: '#52616B',
+    color: palette.muted,
   },
   title: {
     fontSize: 40,
-    color: '#17272C',
+    color: palette.ink,
     marginHorizontal: 20,
     lineHeight: 45,
     fontWeight: '800',
@@ -723,7 +756,7 @@ const styles = StyleSheet.create({
   intro: {
     fontSize: 17,
     lineHeight: 25,
-    color: '#5a665c',
+    color: palette.muted,
     marginTop: 15,
     marginBottom: 28,
   },
@@ -732,7 +765,7 @@ const styles = StyleSheet.create({
     borderRadius: 22,
     padding: 22,
     borderWidth: 1,
-    borderColor: '#e3e8de',
+    borderColor: palette.border,
     gap: 10,
   },
   row: { flexDirection: 'row', gap: 8, marginBottom: 12 },
@@ -740,19 +773,19 @@ const styles = StyleSheet.create({
     padding: 13,
     borderRadius: 11,
     borderWidth: 1,
-    borderColor: '#b8c9b8',
+    borderColor: palette.border,
     alignItems: 'center',
     marginTop: 8,
   },
-  primary: { backgroundColor: '#17272C', borderColor: '#17272C' },
-  buttonText: { fontWeight: '700', color: '#173c2a' },
+  primary: { backgroundColor: palette.blue, borderColor: palette.blue },
+  buttonText: { fontWeight: '700', color: palette.ink },
   primaryText: { color: '#fff' },
   disabled: { opacity: 0.55 },
   label: { fontSize: 14, fontWeight: '700', marginTop: 8 },
   input: {
     borderWidth: 1,
-    borderColor: '#c8d5c8',
-    backgroundColor: '#F6F7F8',
+    borderColor: palette.border,
+    backgroundColor: palette.paper,
     padding: 12,
     borderRadius: 10,
     fontSize: 16,
@@ -763,14 +796,14 @@ const styles = StyleSheet.create({
     alignItems: 'center',
   },
   heading: { fontSize: 24, fontWeight: '800', marginTop: 5 },
-  roles: { color: '#17272C', fontWeight: '800', marginBottom: 12 },
+  roles: { color: palette.ink, fontWeight: '800', marginBottom: 12 },
   list: { paddingVertical: 5 },
   message: {
-    backgroundColor: '#eef7ee',
+    backgroundColor: palette.soft,
     padding: 12,
     borderRadius: 10,
     marginTop: 20,
   },
   error: { color: '#ab2b2b', marginBottom: 20 },
-  footer: { fontSize: 12, color: '#69766b', marginTop: 32 },
+  footer: { fontSize: 12, color: palette.muted, marginTop: 32 },
 })

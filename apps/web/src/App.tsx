@@ -1,3 +1,4 @@
+import {languages, choices, preference, useConnection, interruption} from '../../../packages/contracts/src/appearance'
 import {useKit, translate, type Language} from '../../../packages/contracts/src/locale'
 import {
   pilotNotice,
@@ -24,10 +25,9 @@ const key = pilot ? 'dini-meak-pilot-session' : 'dini-meak-session'
 
 export function App() {
   const [moderation,setModeration]=useState(false)
-  const [language,setLanguage]=useState<Language>('fr')
+  const [language,setLanguage]=useState<Language>(()=>preference(localStorage.getItem('dm-language')))
+  const lost=useConnection(backendUrl)
   const localized=useKit(kit,language)
-  const nextLanguage=()=>setLanguage(language==='fr'?'ar':language==='ar'?'darija':'fr')
-  const languageName=language==='fr'?'العربية':language==='ar'?'الدارجة':'Français'
   const [tokens, setTokens] = useState<Tokens | null>(() => {
     try {
       return JSON.parse(localStorage.getItem(key) || 'null') as Tokens | null
@@ -336,7 +336,11 @@ export function App() {
         </button>
         {user ? (
           <>
-          <button className="language" onClick={nextLanguage}>{languageName}</button>
+          <select className="language" aria-label="Langue" value={language} onChange={event=>{
+            const code=preference(event.target.value)
+            localStorage.setItem('dm-language',code)
+            setLanguage(code)
+          }}>{choices.map(code=><option key={code} value={code}>{languages[code]}</option>)}</select>
           <nav aria-label="Navigation principale">
             {pages.map((p) => {
               const Icon = glyph(p)
@@ -358,6 +362,7 @@ export function App() {
           </small>
         )}
       </header>
+      {lost && <div role="alert" className="connection">{interruption}</div>}
       {!user && (
         <section className="hero">
           <p className="eyebrow">Ton trajet. En confiance.</p>

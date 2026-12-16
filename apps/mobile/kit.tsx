@@ -1,3 +1,4 @@
+import {palette} from '../../packages/contracts/src/appearance'
 import {illustration} from '../../packages/contracts/src/art'
 import {SvgXml} from 'react-native-svg'
 import {
@@ -86,23 +87,23 @@ import { WebView } from 'react-native-webview'
 import * as Location from 'expo-location'
 import { html } from '../../packages/contracts/src/map'
 import type { Kit } from '../../packages/contracts/src/Mobility'
-const green = '#17272C',
-  lime = '#DCEDE9',
-  line = '#DFE4E7'
+const green = palette.ink,
+  lime = palette.soft,
+  line = palette.border
 const source = { html, baseUrl: 'https://dini-meak.local/' }
 export const Night = createContext(false)
 const SheetMotion = createContext<Animated.Value | null>(null)
 function usePalette(){
   const dark=useContext(Night)
-  return {dark, ink:dark?'#E8F6ED':green, muted:dark?'#BBCFC5':'#52616B',
-    card:dark?'#1B2329':'white', border:dark?'#47625A':line}
+  return {dark, ink:dark?'#E8F6ED':green, muted:dark?palette.border:palette.muted,
+    card:dark?'#15233D':'white', border:dark?palette.muted:line}
 }
 import {Image as ProofImage} from 'react-native'
 import * as DocumentPhoto from 'expo-image-picker'
 
 export const kit: Kit = {
   CarArt:({category,alternate})=><SvgXml width={64} height={40}
-    xml={illustration(category).replace('#178773',alternate?'#476493':'#178773')}/>,
+    xml={illustration(category).replace(palette.blue,alternate?'#476493':palette.blue)}/>,
   Slides:function OfferSlides({pages,index,select}){
     const [width,setWidth]=useState(0)
     const ref=useRef<React.ComponentRef<typeof ScrollView>>(null)
@@ -188,7 +189,7 @@ export const kit: Kit = {
         { gap: 12 },
         kind === 'offerNav' && {flexDirection:'row',alignItems:'center',justifyContent:'space-between',gap:3},
         kind === 'offerCard' && {borderWidth:1,borderColor:line,padding:14,borderRadius:18,gap:16},
-        kind === 'journeyClock' && {backgroundColor:dark?'#243537':'#edf5f3',borderRadius:15,padding:13,gap:4},
+        kind === 'journeyClock' && {backgroundColor:dark?palette.ink:palette.soft,borderRadius:15,padding:13,gap:4},
         kind === 'driverLine' && {flexDirection:'row',gap:14,alignItems:'center'},
         kind === 'driverInfo' && {flex:1,gap:2},
         kind === 'ratingRow' && {flexDirection:'row',gap:1},
@@ -198,7 +199,7 @@ export const kit: Kit = {
           gap: 4,
           padding: 4,
           borderRadius: 16,
-          backgroundColor: '#F2F4F6',
+          backgroundColor: palette.paper,
         },
         kind === 'journey' && {
           gap: 2,
@@ -207,7 +208,7 @@ export const kit: Kit = {
           padding: 1,
         },
         kind === 'place' && {
-          backgroundColor: '#F6F7F8',
+          backgroundColor: palette.paper,
           borderRadius: 15,
           gap: 6,
         },
@@ -224,7 +225,7 @@ export const kit: Kit = {
           padding: 14,
         },
         kind === 'fare' && {
-          backgroundColor: '#F4F6F7',
+          backgroundColor: palette.paper,
           borderRadius: 16,
           padding: 16,
         },
@@ -233,10 +234,10 @@ export const kit: Kit = {
         kind === 'revealed' && {gap:12,paddingHorizontal:4},
         kind === 'recents' && { gap: 4 },
         kind === 'progress' && { flexDirection:'row',gap:5 },
-        (kind === 'done'||kind==='next') && {height:6,borderRadius:6,flex:1,backgroundColor:kind==='done'?'#228269':line},
+        (kind === 'done'||kind==='next') && {height:6,borderRadius:6,flex:1,backgroundColor:kind==='done'?palette.blue:line},
         dark && ['panel','card'].includes(kind||'') && {backgroundColor:card},
-        dark && ['fare','timing','place','journey'].includes(kind||'') && {backgroundColor:'#222E33'},
-        kind === 'skeleton' && {height:58,backgroundColor:'#edf3ed',borderRadius:15},
+        dark && ['fare','timing','place','journey'].includes(kind||'') && {backgroundColor:'#15233D'},
+        kind === 'skeleton' && {height:58,backgroundColor:palette.soft,borderRadius:15},
       ]}
     >
       {children}
@@ -271,7 +272,7 @@ export const kit: Kit = {
         fontWeight: kind ? '800' : '400',
         color: kind === 'caption' ? muted : green,
         ...(kind === 'notice'
-          ? { padding: 12, backgroundColor: dark?'#2c4b42':'#F2F4F6', borderRadius: 12 }
+          ? { padding: 12, backgroundColor: dark?'#15233D':palette.paper, borderRadius: 12 }
           : {}),
       }}
     >
@@ -289,8 +290,8 @@ export const kit: Kit = {
     const timing = ['Maintenant','Programmer'].includes(String(variant || children))
     const vehicle = ['voiture', 'taxi', 'moto'].includes(variant)
     const quiet = ['prevOffer','nextOffer','recent', 'add', 'suggestion', 'menu', 'back', 'schedule', 'disclosure'].includes(variant)
-    const main = primary && !Icon
-    const color = main ? 'white' : ink
+    const main = (primary && !Icon) || variant==='locate'
+    const color = main || (dark && primary) ? 'white' : primary ? palette.blue : ink
     return (
       <Pressable
         accessibilityRole="button"
@@ -317,17 +318,17 @@ export const kit: Kit = {
           borderRadius: quiet ? 5 : 14,
           borderWidth: timing || quiet ? 0 : 1,
           borderBottomWidth: quiet ? 1 : timing ? 0 : 1,
-          borderColor: dark ? (primary?lime:'#47625a') : main ? green : primary ? '#40826c' : line,
+          borderColor: dark ? (primary?lime:palette.muted) : main ? palette.blue : primary ? palette.blue : line,
           opacity: disabled ? 0.5 : pressed ? 0.7 : 1,
           transform: [{ scale: pressed ? 0.98 : 1 }],
-          backgroundColor: dark ? (primary?'#296451':card) : main
-            ? green
+          backgroundColor: dark ? (main || primary?palette.blue:card) : main
+            ? palette.blue
             : timing
               ? primary
                 ? 'white'
                 : 'transparent'
               : primary
-                ? '#E3F1ED'
+                ? palette.soft
                 : 'white',
         })}
       >
@@ -348,7 +349,7 @@ export const kit: Kit = {
             {children}
           </Text>
           {!!note && (
-            <Text style={{ color: muted, fontSize: 15, marginTop: 3 }}>
+            <Text style={{ color: main ? 'white' : muted, fontSize: 15, marginTop: 3 }}>
               {note}
             </Text>
           )}
@@ -376,7 +377,7 @@ export const kit: Kit = {
           (label === 'Destination' ? (
             <Square size={13} fill={green} color={green} />
           ) : (
-            <Circle size={15} color="#197258" strokeWidth={4} />
+            <Circle size={15} color="#244EDB" strokeWidth={4} />
           ))}
         <View style={{ flex: 1 }}>
           <Text style={{ fontWeight: '700', color: muted, fontSize: 15 }}>

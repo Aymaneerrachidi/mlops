@@ -76,7 +76,7 @@ import {
 import { createApi } from '@dini/contracts'
 export const kit: Kit = {
   CarArt:({category,alternate})=><img alt="" width="64" height="40"
-    src={'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(illustration(category).replace('#178773',alternate?'#476493':'#178773'))}/>,
+    src={'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(illustration(category).replace('#244EDB',alternate?'#476493':'#244EDB'))}/>,
   Slides:function OfferSlides({pages,index,select}){
     const ref=useRef<HTMLDivElement>(null)
     useEffect(()=>{
