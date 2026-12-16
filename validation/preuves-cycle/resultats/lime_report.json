@@ -1,0 +1,47 @@
+{
+  "version": "1",
+  "address": "02 rue ait baha commune sidi belyout",
+  "region": "Casablanca-Settat",
+  "perturbations": 127,
+  "score": 0.31986498320198475,
+  "surrogate": 0.34429539235204554,
+  "r2_local": 0.9384115859277807,
+  "intercept": -0.6179962887465864,
+  "tokens": [
+    {
+      "word": "belyout",
+      "index": 6,
+      "weight": 1.0892218013282866
+    },
+    {
+      "word": "ait",
+      "index": 2,
+      "weight": -0.5113580725090124
+    },
+    {
+      "word": "rue",
+      "index": 1,
+      "weight": 0.3564234176579388
+    },
+    {
+      "word": "commune",
+      "index": 4,
+      "weight": -0.27762675089440086
+    },
+    {
+      "word": "baha",
+      "index": 3,
+      "weight": 0.1988510090711888
+    },
+    {
+      "word": "sidi",
+      "index": 5,
+      "weight": 0.13154538448138925
+    },
+    {
+      "word": "02",
+      "index": 0,
+      "weight": -0.024765108036758132
+    }
+  ]
+}

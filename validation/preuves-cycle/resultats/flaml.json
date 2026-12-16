@@ -1,0 +1,10 @@
+{
+  "model": "rf",
+  "config": {
+    "n_estimators": 6,
+    "max_features": 0.10770240609744311,
+    "max_leaves": 8,
+    "criterion": "entropy"
+  },
+  "val_f1_macro": 0.2128682557448386
+}

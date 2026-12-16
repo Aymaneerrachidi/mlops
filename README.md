@@ -1,5 +1,9 @@
 # Dini Meak — socle technique
 
+[Présentation PDF](soutenance/Atelier/Dini-Meak-Soutenance.pdf) · [Vidéo de l’application](soutenance/Atelier/Dini-Meak-App.mp4) · [Vidéo détaillée](soutenance/Soutenance/Dini-Meak.mp4)
+
+[Preuves MLOps](validation/preuves-cycle/) · [Workflows Orange et données](soutenance/Atelier/Orange.zip) · [Dossier de soutenance](soutenance/Atelier/Dini-Meak-Complet.zip)
+
 [Essai privé avec deux volontaires](PILOTE.md) · port 5180, invitations individuelles, sans paiement.
 
 Le déploiement Docker Compose, la surveillance, la sauvegarde et le scénario de soutenance sont documentés dans [DEPLOIEMENT.md](DEPLOIEMENT.md). La matrice exigences/preuves et les limites vérifiées figurent dans [PREUVES_DEPLOIEMENT.md](PREUVES_DEPLOIEMENT.md).

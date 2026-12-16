@@ -1,0 +1,39 @@
+{
+  "threshold": 0.65,
+  "versions": [
+    {
+      "algorithm": "svc",
+      "seconds": 0.9054478999751154,
+      "f1_macro": 0.6970599672578549,
+      "precision_macro": 0.7484220864341529,
+      "recall_macro": 0.6788662854621196,
+      "run": "7dbfc73dcbbf40769cf87bbe959c05be",
+      "version": 5,
+      "accepted": true
+    },
+    {
+      "algorithm": "svc_simple",
+      "seconds": 0.8124338999914471,
+      "f1_macro": 0.6962539248804664,
+      "precision_macro": 0.7430393917248302,
+      "recall_macro": 0.6810523652361075,
+      "run": "cc953a0934b944099d961ea433c1d9eb",
+      "version": 6,
+      "accepted": true
+    }
+  ],
+  "history": [
+    {
+      "version": 5,
+      "prediction": "Casablanca-Settat"
+    },
+    {
+      "version": 6,
+      "prediction": "Casablanca-Settat"
+    },
+    {
+      "version": 5,
+      "prediction": "Casablanca-Settat"
+    }
+  ]
+}
