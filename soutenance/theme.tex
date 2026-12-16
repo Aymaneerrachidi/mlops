@@ -1,0 +1,49 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usepackage{fontspec,tikz,graphicx}
+\IfFontExistsTF{Segoe UI}{\setsansfont{Segoe UI}}{\setsansfont{Latin Modern Sans}}
+\usefonttheme{professionalfonts}
+\definecolor{ink}{HTML}{103D36}
+\definecolor{leaf}{HTML}{00735F}
+\definecolor{light}{HTML}{D6F871}
+\definecolor{paper}{HTML}{F8F9F3}
+\definecolor{muted}{HTML}{445E59}
+\hyphenpenalty=10000\exhyphenpenalty=10000
+\definecolor{line}{HTML}{C8D9CE}
+\definecolor{rust}{HTML}{A74725}
+\setbeamercolor{normal text}{fg=ink,bg=paper}
+\setbeamercolor{background canvas}{bg=paper}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=8mm,text margin right=8mm}
+\hypersetup{pdftitle={Dini Meak | Mobilité solidaire et MLOps},pdfauthor={Dini Meak}}
+\newcommand{\sz}[2]{\fontsize{#1}{#2}\selectfont}
+\newsavebox{\titreboite}
+\newcommand{\fithead}[1]{\sbox{\titreboite}{#1}\ifdim\wd\titreboite>14.35cm\resizebox{14.35cm}{!}{\usebox{\titreboite}}\else\usebox{\titreboite}\fi}
+\newcommand{\slide}[4]{\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay,x=1cm,y=-1cm,shift={(current page.north west)}]
+\node[anchor=west,inner sep=0,leaf,font=\sz{8}{9}\bfseries] at (.8,.55) {DINI MEAK\quad / \quad #1};
+\node[anchor=east,inner sep=0,muted,font=\sz{8}{9}] at (15.2,.55) {RABAT — SALÉ\quad \textbf{\insertframenumber}};
+\node[anchor=west,inner sep=0,font=\sz{19}{22}\bfseries] at (.8,1.39) {\fithead{#2}};
+\draw[line] (.8,2.05)--(15.2,2.05);
+\node[anchor=west,inner sep=0,text width=14.4cm,font=\sz{11}{14}] at (.8,5.02) {#3};
+\draw[line] (.8,8)--(15.2,8);
+\fill[leaf] (.8,8.39) circle (.06);
+\node[anchor=west,inner sep=0,text width=14cm,muted,font=\sz{8}{10}] at (1.05,8.40) {#4};
+\end{tikzpicture}
+\end{frame}}
+\newcommand{\duo}[2]{\begin{minipage}[c]{6.65cm}\raggedright #1\end{minipage}\hfill\begin{minipage}[c]{6.65cm}\raggedright #2\end{minipage}}
+\newcommand{\topic}[2]{\par{\color{leaf}\bfseries\sz{12}{14}#1\par}\vspace{1.1mm}{\sz{10.5}{13.5}#2\par}\vspace{3mm}}
+\newcommand{\bigval}[1]{{\color{leaf}\bfseries\sz{27}{30}#1\par}\vspace{2mm}}
+\newcommand{\shot}[2]{\begin{minipage}[c]{9.42cm}\centering\includegraphics[width=9.42cm,height=5.52cm,keepaspectratio]{figures/#1.png}\end{minipage}\hfill\begin{minipage}[c]{4.52cm}\raggedright\renewcommand{\topic}[2]{\par{\color{leaf}\bfseries\sz{11.4}{13}##1\par}\vspace{1mm}{\sz{10}{12.5}##2\par}\vspace{2mm}}#2\end{minipage}}
+\newcommand{\meter}[4]{\par\noindent\makebox[3.25cm][l]{\sz{10}{12}#1}\begin{tikzpicture}[baseline=-2pt]\fill[line] (0,0) rectangle (8,.25);\fill[#4] (0,0) rectangle (#2,.25);\end{tikzpicture}\hspace{4mm}\textbf{#3}\par\vspace{3.7mm}}
+\newcommand{\band}[2]{\par\noindent\begin{minipage}[c]{3.4cm}\raggedright\sz{10}{12}\color{leaf}\bfseries #1\end{minipage}\begin{minipage}[c]{10.7cm}\raggedright\sz{10.5}{13}#2\end{minipage}\par\vspace{4.3mm}}
+\newcommand{\cover}[4]{\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay,x=1cm,y=-1cm,shift={(current page.north west)}]
+\fill[ink](0,0) rectangle (16,9);
+\draw[leaf,line width=14pt,rounded corners=20pt] (10,-1)--(10,1.5)--(12,3.5)--(12,6.5)--(15,9.5);
+\draw[light,line width=4pt,rounded corners=18pt] (17,1)--(14,1)--(11,4)--(11,6)--(14,6)--(14,10);
+\foreach \x/\y in {14/1,11/4.4,13.65/6}{\fill[ink,draw=light,line width=2pt](\x,\y) circle(.17);}
+\node[anchor=west,light,font=\sz{9}{11}\bfseries] at (.85,.9) {#1};
+\node[anchor=west,text width=9.1cm,white,font=\sz{34}{37}\bfseries] at (.8,3.22) {#2};
+\node[anchor=west,text width=8.85cm,white,font=\sz{15}{19}] at (.85,5.45) {#3};
+\node[anchor=west,text width=9.6cm,light,font=\sz{9}{12}] at (.85,8) {#4};
+\end{tikzpicture}\end{frame}}

@@ -55,7 +55,7 @@ La sauvegarde utilise `pg_dump -Fc` dans le conteneur puis `docker cp`, ce qui c
 ## Scénario de soutenance
 
 1. Ouvrir web sur le PC avec le compte passager de démo ; montrer le devis Rabat–Salé (distance/durée OSRM théoriques, montant calculé en MAD et mention « estimation non officielle »), puis créer la demande.
-2. Ouvrir Expo Go sur le téléphone avec le compte conducteur de démo ; vérifier la disponibilité, accepter la course, annoncer l'arrivée, démarrer, terminer. Revenir au web pour historique, messages, évaluation et récapitulatif sans preuve de paiement.
+2. Ouvrir Expo Go sur le téléphone avec le compte conducteur de démo ; vérifier la disponibilité, accepter la course, annoncer l'arrivée, saisir le PIN du passager, démarrer, terminer puis confirmer les espèces. Revenir au web pour historique, messages, évaluation et récapitulatif sans preuve de paiement.
 3. Rechercher l'annonce Rabat–Salé simulée, demander une place avec le passager, puis accepter dans le mobile conducteur. Montrer la place restante, l'annulation et la contribution de partage des frais distincte du devis de course.
 4. Depuis `/docs`, avec un jeton, appeler `/ml/nyc-duration/estimate` et montrer domaine `NYC_TLC`, version, `prediction_id`, explication et éventuel repli explicite. Ne pas présenter ce modèle comme validé pour le Maroc. Avec le compte admin, consulter `/admin/monitoring` et expliquer pourquoi la MAE ou la dérive peuvent être indisponibles.
 5. Ouvrir MLflow local : `uv run --project ml mlflow ui --backend-store-uri sqlite:///ml/mlflow.db --host 127.0.0.1 --port 5000`, puis `http://localhost:5000`. Montrer runs et registre de l'expérience NYC. Le fichier SQLite et les artefacts doivent être présents localement ; sinon cette partie est à préparer avec `ml/README.md`.
@@ -63,4 +63,4 @@ La sauvegarde utilise `pg_dump -Fc` dans le conteneur puis `docker cp`, ce qui c
 
 ## Limites connues
 
-Le routeur OSRM public peut être indisponible ; aucune garantie de routage hors ligne. Le web/Expo utilisent HTTP sur le LAN pour la démonstration, sans TLS ni publication Internet. Les notifications sont internes à l'application, actualisées à la demande. Il n'y a pas de paiement intégré, de course programmée ni de modèle de durée validé Rabat–Salé. La recherche de covoiturage utilise la proximité des extrémités, sans calcul de détour. Les durées observées et le suivi GPS réel doivent être collectés et gouvernés avant une évaluation locale. Le scénario sur téléphone et les clics du navigateur exigent un essai manuel avec les appareils disponibles.
+Voir [Mobilité et validation](MOBILITE.md) pour les dépendances et les limites actualisées. HTTP local, notifications internes, confirmation manuelle des espèces et estimation OSRM. Les essais sur téléphone et la validation du modèle au Maroc restent à faire.

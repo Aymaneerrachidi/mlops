@@ -1,0 +1,13 @@
+\slide{ARCHITECTURE}{Deux interfaces partagent les mêmes règles}{
+\centering\begin{tikzpicture}[x=1cm,y=1cm,box/.style={draw=line,rounded corners=4pt,fill=white,minimum width=3.65cm,minimum height=1.53cm,align=center,font=\sz{10}{13}},edge/.style={line width=1.2pt,leaf,latex-latex}]
+\node[box] (web) at (0,1.22) {\textbf{Web}\\React · TypeScript};
+\node[box] (mobile) at (0,-1.22) {\textbf{Mobile}\\React Native · Expo};
+\node[box,fill=ink,text=white,minimum height=3.98cm,minimum width=4.12cm] (serveur) at (5.1,0) {\textcolor{light}{\bfseries\sz{15}{18}FastAPI}\\[3mm]Identité et permissions\\Devis et réservations\\Pass étudiant\\Accès aux modèles};
+\node[box] (db) at (10.2,1.22) {\textbf{PostgreSQL · PostGIS}\\Transactions et distances};
+\node[box] (route) at (10.2,-1.22) {\textbf{OSRM}\\Itinéraires et durées};
+\draw[edge] (web.east)--(serveur.west |- web.east);
+\draw[edge] (mobile.east)--(serveur.west |- mobile.east);
+\draw[edge] (db.west)--(serveur.east |- db.west);
+\draw[edge] (route.west)--(serveur.east |- route.west);
+\end{tikzpicture}
+}{Contrat TypeScript partagé • Migrations Alembic • Stockage en UTC et affichage en Africa/Casablanca}

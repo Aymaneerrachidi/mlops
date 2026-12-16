@@ -1,0 +1,17 @@
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay,x=1cm,y=-1cm,shift={(current page.north west)}]
+\fill[white] (0,0) rectangle (16,9);
+\node[anchor=west] at (.7,.85) {\includegraphics[width=4.8cm]{figures/emsi.png}};
+\node[anchor=east] at (15.35,.85) {\includegraphics[width=2.5cm]{figures/honoris.png}};
+\fill[ink] (0,1.7) rectangle (16,6.55);
+\draw[leaf,line width=13pt,rounded corners=17pt] (11,1.96)--(11,3)--(13,5)--(13,6.3);
+\draw[light,line width=3pt,rounded corners=14pt] (15.4,2.4)--(13.8,2.4)--(11,5.2)--(11,5.9)--(15.4,5.9);
+\foreach \x/\y in {15.4/2.4,12.4/3.8,11.05/5.2,15.4/5.9}{\fill[ink,draw=light,line width=2pt](\x,\y) circle(.14);}
+\node[anchor=west,light,font=\sz{9}{11}\bfseries] at (.75,2.41) {PROJET MLOPS\quad / \quad RABAT — SALÉ};
+\node[anchor=west,white,font=\sz{38}{40}\bfseries] at (.67,3.58) {Dini Meak};
+\node[anchor=west,text width=9.6cm,white,font=\sz{14}{17}] at (.77,5.25) {Covoiturage solidaire et estimation des temps de trajet\\[1.5mm]\sz{10.5}{13}De la donnée au service de mobilité};
+\node[anchor=west,leaf,font=\sz{8}{9}\bfseries] at (.75,7.19) {RÉALISÉ PAR};
+\node[anchor=west,font=\sz{10}{12}\bfseries] at (.75,7.94) {Aymane Er-Rachidi\quad Oussama Essalhi\quad Yousser Deraoui};
+\node[anchor=west,leaf,font=\sz{8}{9}\bfseries] at (11.1,7.19) {ENCADRÉ PAR};
+\node[anchor=west,font=\sz{10}{12}\bfseries] at (11.1,7.94) {Pr. El Mehdi El Graoui};
+\end{tikzpicture}\end{frame}

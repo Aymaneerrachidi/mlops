@@ -1,0 +1,37 @@
+﻿00:00:00   DINI MEAK   Bienvenue dans Dini Meak, une application de mobilité pensée pour Rabat et Salé.
+
+00:00:06   PASSAGER   Le passager part de la gare de Rabat Ville et rejoint celle de Salé Tabriquet. Il peut partir maintenant ou programmer sa course.
+
+00:00:15   PASSAGER   L’application compare les véhicules, leur capacité et leur disponibilité. Ici, seule la voiture a un conducteur en ligne.
+
+00:00:25   DEVIS   Le trajet proposé fait six kilomètres et demi. Le calcul routier estime la durée à huit minutes.
+
+00:00:33   DEVIS   La base, la distance et le temps donnent un total de vingt-quatre dirhams et soixante-douze centimes. Ce prix reste indicatif.
+
+00:00:42   RÉSERVATION   Le passager confirme le devis avant son expiration. Sa demande est maintenant en attente d’un conducteur.
+
+00:00:50   CONDUCTEUR   La demande apparaît dans son espace. Il consulte le trajet et le montant avant de décider de l’accepter ou de la refuser.
+
+00:00:59   SUIVI   Le passager retrouve le conducteur et son véhicule. Pour cette démonstration, les comptes et les positions sont simulés.
+
+00:01:07   MESSAGERIE   Pour éviter un malentendu, le passager précise le point de rendez-vous. Il attend devant la gare, côté avenue Mohammed cinq.
+
+00:01:17   PRISE EN CHARGE   Avant de démarrer, le conducteur saisit le code communiqué par le passager. Ce code reste confidentiel.
+
+00:01:25   EN ROUTE   La course passe en cours. À destination, le conducteur la termine et peut confirmer séparément la réception des espèces.
+
+00:01:34   REÇU   Le récapitulatif reprend le trajet et le devis. On peut l’imprimer. Le paiement en espèces est déclaré par le conducteur.
+
+00:01:44   PASS ÉTUDIANT   Pour rejoindre son université gratuitement, l’étudiant choisit son campus dans son profil et joint la photo de sa carte ou de son attestation.
+
+00:01:53   VÉRIFICATION   L’administration vérifie le campus et le document. Ici, le logo remplace une vraie pièce. La photo est retirée du dossier après la décision.
+
+00:02:05   SOLIDARITÉ   Le conducteur choisit librement d’offrir toutes les places de son départ. La contribution passe à zéro dirham.
+
+00:02:13   ÉTUDIANT   Voici une offre pour le campus de démonstration à Agdal. Le pass donne droit à une demande par départ, pour une seule place.
+
+00:02:23   CONDUCTEUR   Le conducteur accepte. Le serveur vérifie le pass, la capacité et une arrivée à cinq cents mètres au plus du campus validé.
+
+00:02:32   CONFIRMATION   Dans son historique, l’étudiant retrouve le départ de huit heures trente, accepté et gratuit. Aucun paiement n’est demandé.
+
+00:02:41   DINI MEAK   De la course à la demande au covoiturage solidaire, Dini Meak réunit passagers et conducteurs autour d’un même trajet. Merci pour votre attention.

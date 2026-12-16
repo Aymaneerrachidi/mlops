@@ -1,5 +1,7 @@
 # Matrice exigences et preuves — 14 décembre 2026
 
+Les preuves de la nouvelle interface et des nouvelles routes figurent dans [MOBILITE.md](MOBILITE.md). Cette matrice antérieure reste un historique.
+
 | Exigence | Preuve vérifiée dans ce dépôt | Limite |
 |---|---|---|
 | Déploiement reproductible | `docker compose -f compose.deploy.yaml config --quiet`, construction des images web/API et `up -d --no-build` réussis ; `db` et `api` sains, web HTTP 200 | Images de base Docker référencées par tags ; verrouiller les digests pour une reproduction stricte à long terme |

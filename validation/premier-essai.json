@@ -1,0 +1,41 @@
+{
+  "valid_http": 200,
+  "invalid_http": 400,
+  "rejected_run": "f4374e02eeb44129a0d5d72ee584e2e0",
+  "promoted_and_restored": [
+    {
+      "version": 1,
+      "prediction": "Casablanca-Settat"
+    },
+    {
+      "version": 2,
+      "prediction": "Casablanca-Settat"
+    },
+    {
+      "version": 1,
+      "prediction": "Casablanca-Settat"
+    }
+  ],
+  "runs": [
+    {
+      "algorithm": "svc",
+      "seconds": 0.9404957999940962,
+      "f1_macro": 0.6970599672578549,
+      "precision_macro": 0.7484220864341529,
+      "recall_macro": 0.6788662854621196,
+      "run": "0ff9332e56f546c9b4d3d57c61af4919",
+      "version": 1,
+      "accepted": true
+    },
+    {
+      "algorithm": "svc_simple",
+      "seconds": 0.9387217999974382,
+      "f1_macro": 0.6962539248804664,
+      "precision_macro": 0.7430393917248302,
+      "recall_macro": 0.6810523652361075,
+      "run": "63b9fc7067514f72b16f77654e1f4071",
+      "version": 2,
+      "accepted": true
+    }
+  ]
+}

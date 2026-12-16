@@ -1,0 +1,147 @@
+﻿1
+00:00:00,000 --> 00:00:06,500
+Bienvenue dans Dini Meak, une application de mobilité pensée pour Rabat et Salé.
+
+2
+00:00:06,500 --> 00:00:10,833
+Le passager part de la gare de Rabat Ville et rejoint celle de
+
+3
+00:00:10,833 --> 00:00:15,542
+Salé Tabriquet. Il peut partir maintenant ou programmer sa course.
+
+4
+00:00:15,542 --> 00:00:20,208
+L’application compare les véhicules, leur capacité et leur
+
+5
+00:00:20,208 --> 00:00:25,292
+disponibilité. Ici, seule la voiture a un conducteur en ligne.
+
+6
+00:00:25,292 --> 00:00:29,167
+Le trajet proposé fait six kilomètres et demi.
+
+7
+00:00:29,167 --> 00:00:33,375
+Le calcul routier estime la durée à huit minutes.
+
+8
+00:00:33,375 --> 00:00:37,917
+La base, la distance et le temps donnent un total de vingt-quatre
+
+9
+00:00:37,917 --> 00:00:42,208
+dirhams et soixante-douze centimes. Ce prix reste indicatif.
+
+10
+00:00:42,208 --> 00:00:46,125
+Le passager confirme le devis avant son expiration.
+
+11
+00:00:46,125 --> 00:00:50,250
+Sa demande est maintenant en attente d’un conducteur.
+
+12
+00:00:50,250 --> 00:00:54,708
+La demande apparaît dans son espace. Il consulte le trajet et
+
+13
+00:00:54,708 --> 00:00:59,167
+le montant avant de décider de l’accepter ou de la refuser.
+
+14
+00:00:59,167 --> 00:01:02,875
+Le passager retrouve le conducteur et son véhicule.
+
+15
+00:01:02,875 --> 00:01:07,833
+Pour cette démonstration, les comptes et les positions sont simulés.
+
+16
+00:01:07,833 --> 00:01:13,292
+Pour éviter un malentendu, le passager précise le point de rendez-vous.
+
+17
+00:01:13,292 --> 00:01:17,417
+Il attend devant la gare, côté avenue Mohammed cinq.
+
+18
+00:01:17,417 --> 00:01:21,333
+Avant de démarrer, le conducteur saisit le code
+
+19
+00:01:21,333 --> 00:01:25,958
+communiqué par le passager. Ce code reste confidentiel.
+
+20
+00:01:25,958 --> 00:01:30,167
+La course passe en cours. À destination, le conducteur la
+
+21
+00:01:30,167 --> 00:01:34,833
+termine et peut confirmer séparément la réception des espèces.
+
+22
+00:01:34,833 --> 00:01:40,208
+Le récapitulatif reprend le trajet et le devis. On peut l’imprimer.
+
+23
+00:01:40,208 --> 00:01:44,625
+Le paiement en espèces est déclaré par le conducteur.
+
+24
+00:01:44,625 --> 00:01:49,250
+Pour rejoindre son université gratuitement, l’étudiant choisit son campus
+
+25
+00:01:49,250 --> 00:01:53,625
+dans son profil et joint la photo de sa carte ou de son attestation.
+
+26
+00:01:53,625 --> 00:01:59,458
+L’administration vérifie le campus et le document. Ici, le logo remplace
+
+27
+00:01:59,458 --> 00:02:05,000
+une vraie pièce. La photo est retirée du dossier après la décision.
+
+28
+00:02:05,000 --> 00:02:09,333
+Le conducteur choisit librement d’offrir toutes les places
+
+29
+00:02:09,333 --> 00:02:13,292
+de son départ. La contribution passe à zéro dirham.
+
+30
+00:02:13,292 --> 00:02:17,750
+Voici une offre pour le campus de démonstration à Agdal.
+
+31
+00:02:17,750 --> 00:02:23,083
+Le pass donne droit à une demande par départ, pour une seule place.
+
+32
+00:02:23,083 --> 00:02:27,875
+Le conducteur accepte. Le serveur vérifie le pass, la capacité
+
+33
+00:02:27,875 --> 00:02:32,625
+et une arrivée à cinq cents mètres au plus du campus validé.
+
+34
+00:02:32,625 --> 00:02:38,083
+Dans son historique, l’étudiant retrouve le départ de huit heures trente,
+
+35
+00:02:38,083 --> 00:02:41,958
+accepté et gratuit. Aucun paiement n’est demandé.
+
+36
+00:02:41,958 --> 00:02:46,792
+De la course à la demande au covoiturage solidaire, Dini Meak réunit
+
+37
+00:02:46,792 --> 00:02:52,875
+passagers et conducteurs autour d’un même trajet. Merci pour votre attention.

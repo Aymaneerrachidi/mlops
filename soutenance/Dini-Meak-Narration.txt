@@ -1,0 +1,79 @@
+﻿00:00:00   DINI MEAK   Bienvenue dans Dini Meak, une application de mobilité pensée pour Rabat et Salé.
+
+00:00:06   CONNEXION   Chacun se connecte à son compte. Pour suivre les deux côtés de la réservation, nous utilisons deux sessions web séparées.
+
+00:00:15   PASSAGER   Nous allons suivre une course, du choix du départ jusqu’au reçu, puis réserver une place solidaire pour un étudiant.
+
+00:00:23   PLANIFICATION   Pour réserver à l’avance, on choisit Programmer puis la date et l’heure de Casablanca. Pour cet exemple, nous partons tout de suite.
+
+00:00:32   PASSAGER   Le passager part de la gare de Rabat Ville et rejoint celle de Salé Tabriquet. Il peut partir maintenant ou programmer sa course.
+
+00:00:41   PASSAGER   L’application compare les véhicules, leur capacité et leur disponibilité. Ici, seule la voiture a un conducteur en ligne.
+
+00:00:51   DEVIS   Le trajet proposé fait six kilomètres et demi. Le calcul routier estime la durée à huit minutes.
+
+00:00:59   DEVIS   La base, la distance et le temps donnent un total de vingt-quatre dirhams et soixante-douze centimes. Ce prix reste indicatif.
+
+00:01:08   RÉSERVATION   Le passager confirme le devis avant son expiration. Sa demande est maintenant en attente d’un conducteur.
+
+00:01:16   CONDUCTEUR   Passons au compte conducteur. Il choisit son véhicule, indique sa disponibilité et peut consulter son activité du jour ou de la semaine.
+
+00:01:26   CONDUCTEUR   La demande apparaît dans son espace. Il consulte le trajet et le montant avant de décider de l’accepter ou de la refuser.
+
+00:01:35   SUIVI   Le passager retrouve le conducteur et son véhicule. Pour cette démonstration, les comptes et les positions sont simulés.
+
+00:01:43   NOTIFICATIONS   Chaque changement d’état crée une notification. Dans Messages, on retrouve aussi les conversations associées aux réservations.
+
+00:01:52   MESSAGERIE   Pour éviter un malentendu, le passager précise le point de rendez-vous. Il attend devant la gare, côté avenue Mohammed cinq.
+
+00:02:02   CONDUCTEUR   Côté conducteur, on peut ouvrir un itinéraire dans Google Maps ou Waze. Une fois sur place, on signale son arrivée.
+
+00:02:11   PRISE EN CHARGE   Avant de démarrer, le conducteur saisit le code communiqué par le passager. Ce code reste confidentiel.
+
+00:02:20   EN ROUTE   La course passe en cours. À destination, le conducteur la termine et peut confirmer séparément la réception des espèces.
+
+00:02:28   HISTORIQUE   Dans Activité, les filtres distinguent les trajets à venir, en cours, terminés et annulés. Voici notre course terminée.
+
+00:02:38   ÉVALUATION   Le passager peut maintenant donner une note et laisser un commentaire sur cette course.
+
+00:02:44   REÇU   Le récapitulatif reprend le trajet et le devis. On peut l’imprimer. Le paiement en espèces est déclaré par le conducteur.
+
+00:02:54   COVOITURAGE   En covoiturage, le conducteur propose son propre trajet. Il choisit le véhicule, les places et, s’il le souhaite, une répétition chaque semaine.
+
+00:03:05   PARTAGE DES FRAIS   Ici, le conducteur déclare ses frais et fixe une contribution par place. Le serveur vérifie le plafond de partage avant la publication.
+
+00:03:15   RECHERCHE   Le passager cherche des départs proches. Le calcul du détour compare deux itinéraires, avec et sans sa prise en charge, dans un ordre fixe.
+
+00:03:26   TRAJETS RÉCURRENTS   Pour un déplacement régulier, une seule action permet de demander plusieurs dates. Chaque départ conserve sa propre capacité.
+
+00:03:35   RÉSERVATIONS   Le conducteur décide pour chaque date. En cas d’annulation, une place acceptée redevient disponible si le trajet est encore ouvert.
+
+00:03:45   PASS ÉTUDIANT   Pour rejoindre son université gratuitement, l’étudiant choisit son campus dans son profil et joint la photo de sa carte ou de son attestation.
+
+00:03:54   VÉRIFICATION   L’administration vérifie le campus et le document. Ici, le logo remplace une vraie pièce. La photo est retirée du dossier après la décision.
+
+00:04:05   PASS ÉTUDIANT   Une fois approuvé, le pass est valable cent quatre-vingts jours. Dans le profil, le bilan compte les trajets solidaires terminés.
+
+00:04:15   SOLIDARITÉ   Le conducteur choisit librement d’offrir toutes les places de son départ. La contribution passe à zéro dirham.
+
+00:04:23   ÉTUDIANT   Voici une offre pour le campus de démonstration à Agdal. Le pass donne droit à une demande par départ, pour une seule place.
+
+00:04:33   CONDUCTEUR   Le conducteur accepte. Le serveur vérifie le pass, la capacité et une arrivée à cinq cents mètres au plus du campus validé.
+
+00:04:42   CONFIRMATION   Dans son historique, l’étudiant retrouve le départ de huit heures trente, accepté et gratuit. Aucun paiement n’est demandé.
+
+00:04:52   LANGUES   Le français est la langue principale. Certains écrans de réservation sont également disponibles en arabe et en darija.
+
+00:05:00   ADMINISTRATION   Dans le tableau de bord, l’administrateur consulte les comptes, les véhicules, les réservations et les relevés de carburant.
+
+00:05:09   ADMINISTRATION   L’onglet Tarifs regroupe les paramètres de démonstration. Les devis déjà émis conservent la version utilisée lors du calcul.
+
+00:05:18   ASSISTANCE   Les contrôles et l’assistance sont séparés. Une activité inhabituelle peut être examinée sans déclencher de sanction automatique.
+
+00:05:27   INTELLIGENCE ARTIFICIELLE   Une aide expérimentale suggère une région à partir d’une adresse en caractères latins. Le passager garde la main sur le lieu exact.
+
+00:05:36   MLOPS   Dans M L Flow, on compare les expériences de classification entraînées sur des adresses d’écoles marocaines. Le modèle retenu est versionné.
+
+00:05:46   ÉTUDE DE DURÉE   Pour la durée, la forêt aléatoire obtient huit virgule zéro huit minutes d’erreur moyenne absolue à New York. Ce résultat ne mesure pas la précision au Maroc.
+
+00:05:58   DINI MEAK   De la course à la demande au covoiturage solidaire, Dini Meak réunit passagers et conducteurs autour d’un même trajet. Merci pour votre attention.
